@@ -5,7 +5,7 @@ foretak_orgnr: 922 633 924
 regnskapsår: 2025 (balansedag 31.12.2025)
 foretakskategori: Lite foretak (jf. regnskapsloven § 1-5 annet ledd)
 regnskapsstandard: NRS 8 God regnskapsskikk for små foretak, utfyllende NRS(F) Nedskrivning av anleggsmidler og NRS 4 Offentlige tilskudd
-utarbeidet: 2026-07-16
+utarbeidet: 2026-08-26
 mottaker: Revisor
 header-includes:
   - \usepackage{etoolbox}
@@ -25,7 +25,7 @@ Sunlit Sea AS legger med dette frem en samlet informasjonspakke som dekker de re
 2. Reversering av avskrivninger på utviklingsaktiveringer på konto 1005 og tilhørende periodisering av utsatt inntekt på konto 2160, fra og med 1. januar 2024. Reverseringen omfatter samtlige aktiveringer på konto 1005 — både 2021-basisen og Surewave-aktiveringene for 2022, 2023 og 2024 — fordi hele restbeholdningen støtter gen 2-utviklingen som ennå ikke er tatt i bruk.
 3. Etablering og bruk av ny konto 7794 «Korreksjoner tidligere år» for resultatvirkningen av korreksjonene som tilhører 2024.
 4. Referanse til tidligere gjennomført omklassifisering av pressverktøy til konto 1205 i 2024.
-5. Nedskrivingstest av foretakets samlede balanseførte utviklingsverdier per 31.12.2025.
+5. Nedskrivingstest av foretakets samlede balanseførte utviklingsverdier — utført ved to tidspunkter, per 31.12.2024 og per 31.12.2025, som følge av at prinsippendringen har virkning fra 1. januar 2024.
 
 Vi ber revisor gjennomgå og bekrefte disposisjonene forut for endelig avleggelse av 2025-regnskapet.
 
@@ -301,7 +301,7 @@ Etter NRS 8 pkt. 6.1.1.2 kan små foretak unnlate å balanseføre utsatt skattef
 
 Fordi gen 2-utviklingen ikke er tatt i bruk enda, vil den midlertidige forskjellen fra aktiveringen først begynne å reversere når avskrivning påbegynnes. Posisjonen er inntil videre hvilende.
 
-## 12. Nedskrivingstest per 31.12.2025
+## 12. Nedskrivingstest — vurderinger per 31.12.2024 og 31.12.2025
 
 ### 12.1 Formål og hjemmel
 
@@ -315,9 +315,33 @@ Etter NRS(F) pkt. 4.1 bestemmes vurderingsenheten av det laveste nivået hvor de
 
 Sunlit Sea AS har ett forretningsområde: utvikling, produksjon og kommersialisering av flytende solkraftverk. Som beskrevet i seksjon 3 er all FoU-aktivitet i foretakets historie rettet mot samme produktfamilie, og gen 1 og gen 2 er suksessive versjoner av det samme produktet.
 
-Vurderingsenhet: foretakets samlede utviklingsplattform for flytende solkraftverk (jf. seksjon 3.3). Omfatter både 2021-basisen, Surewave-aktiveringene og de nye SuRE 2024/2025-aktiveringene. Nedskrivningsplikten vurderes for hele enheten under ett.
+Vurderingsenhet: foretakets samlede utviklingsplattform for flytende solkraftverk (jf. seksjon 3.3). Omfatter både 2021-basisen, Surewave-aktiveringene og de nye SuRE 2024/2025-aktiveringene. Nedskrivningsplikten vurderes for hele enheten under ett, og samme vurderingsenhet gjelder for begge de to tidspunktsvurderingene som beskrives i pkt. 12.5-12.8.
 
-### 12.3 Indikatorvurdering — de syv minimumsindikatorene
+### 12.3 Metodikk for de to tidspunktsvurderingene
+
+Prinsippendringen (jf. pkt. 4) og reverseringen av avskrivninger fra 1. januar 2024 (jf. pkt. 9) medfører at balanseført utviklingsverdi endres materielt både per 31.12.2024 og per 31.12.2025. Det gjennomføres derfor to selvstendige nedskrivingsvurderinger — én per 31.12.2024 og én per 31.12.2025. Hver vurdering benytter samme metodikk (indikator-basert vurdering etter NRS(F) pkt. 3), men er bygget på det informasjonsgrunnlaget som forelå ved det aktuelle tidspunktet.
+
+For 31.12.2024-vurderingen er primærkildene dokumenter som forelå per balansedagen, herunder løypemeldingene fra januar, april og oktober 2024. Senere løypemeldinger (2025 og 2026) er kun brukt i den grad de gir retrospektiv narrativ om hendelser som faktisk fant sted i 2024. Etterfølgende utvikling i 2025 og 2026 — herunder DNV-standardoppdatering i mai 2026, BayWa r.e.-uttrekning fra SuRE høsten 2025, invitasjonen fra SINTEF til EIC Transition-søknad, og selskapets indikative verdivurdering på om lag 5 millioner EUR som ligger til grunn for den planlagte 2026-emisjonen — er ikke brukt som selvstendig evidens i 2024-vurderingen. Denne cutoff-disiplinen sikrer at 2024-vurderingen ikke lener seg på hindsight som ikke var tilgjengelig ved balansedagen.
+
+For 31.12.2025-vurderingen benyttes full 2025- og 2026-informasjon frem til rapportdato, i tråd med prinsippet om at etterfølgende hendelser kan trekkes inn i den grad de bekrefter forhold som eksisterte ved balansedagen.
+
+### 12.4 Balanseført utviklingsverdi ved de to tidspunktene
+
+Prinsippendringen (jf. pkt. 4) og reverseringen av avskrivninger (jf. pkt. 9) gir følgende balanseførte utviklingsverdier på konto 1005:
+
+| Beskrivelse | Beløp (tusen kr) |
+|---|---|
+| Balanseført per 31.12.2023 (utgangspunkt) | 19 866 |
+| + Aktivering av SuRE 2024-utgifter | +1 018 |
+| **Balanseført per 31.12.2024 etter prinsippendring** | **20 884** |
+| + Aktivering av SuRE 2025-utgifter | +818 |
+| **Balanseført per 31.12.2025 etter prinsippendring** | **21 702** |
+
+31.12.2025-tallet svarer direkte til sum-linjen i pkt. 11.1. 31.12.2024-tallet svarer til bokført saldo per 31.12.2024 (12 211 tusen kr, jf. avstemmingstabell i pkt. 9.2) tillagt reverserte 2024-avskrivninger på konto 1005 (7 655 tusen kr) og aktiveringen av SuRE 2024-utgifter (1 018 tusen kr). Nedskrivingsvurderingene i pkt. 12.5-12.8 gjelder disse balanseførte verdiene.
+
+### 12.5 Indikatorvurdering per 31.12.2024
+
+Kildegrunnlag: løypemeldinger fra 29. januar, 28. april og 1. oktober 2024, samt kontrakts- og finansieringsdokumentasjon som forelå per balansedagen. Retrospektiv narrativ om 2024-hendelser i senere løypemeldinger (2025-2026) er benyttet der den beskriver forhold som eksisterte per 31.12.2024.
 
 **Indikator 1 — Vesentlig markedsverdifall på anleggsmidlet ut over normalt slit/elde.**
 
@@ -325,7 +349,47 @@ Vurderingsenheten er egenutviklet immateriell teknologi uten observerbar markeds
 
 **Indikator 2 — Vesentlig negativ endring i teknologiske, markedsmessige, økonomiske eller juridiske rammebetingelser.**
 
-Utviklingen har gått motsatt vei gjennom 2025 og inn i 2026. Det globale FPV-markedet vokser med anslått 12% CAGR mot 2036 og var verdsatt til om lag 7,9 mrd USD i 2026. Klassifiseringsselskapet Det Norske Veritas (DNV) utvidet sitt rammeverk for flytende solkraft i mai 2026 med to nye støttestandarder (DNV-ST-C108 og DNV-ST-E309) i tillegg til en oppdatert versjon av DNV-RP-0584, som Sunlit Seas designmetodikk har vært verifisert til siden 2022. Det utvidede standardverket hever inngangsbarrieren for nye konkurrenter og styrker verdien av foretakets tidlige verifisering. Ingen utslag.
+Rammebetingelsene per 31.12.2024 var stabile til positive. Selskapets DNV-RP-0584-verifisering fra 2022 var fortsatt gyldig. Planlagt norsk lovendring fra 2025 om direkte salg av solstrøm mellom naboer ble omtalt som en positiv strukturell mulighet for utvidelse av Skiftestjørna-anlegget. Ingen vesentlig negativ endring i teknologiske, markedsmessige, økonomiske eller juridiske rammebetingelser var observert. Ingen utslag.
+
+**Indikator 3 — Vesentlig økning i markedsrenter eller andre markedsbaserte avkastningskrav.**
+
+Norges Banks styringsrente og alternative lånerenter for norske utviklingsforetak endret seg ikke vesentlig i løpet av 2024. Endring i diskonteringsrente var ikke en aktuell verdifallsdriver for vurderingsenheten. Ingen utslag.
+
+**Indikator 4 — Markedsverdi av egenkapitalen lavere enn balanseført egenkapital.**
+
+Emisjonspris ble opprettholdt på 573,67 kr per aksje gjennom 2024. Ved den rettede emisjonen i oktober 2024 (mål 4 000 tusen kr for å kvalifisere for Eurostars-støtte) forpliktet KodeWorks AS seg for 2 000 tusen kr og Kamin Eiendom AS for 720 tusen kr på denne kursen. Reelle investorer priset dermed foretaket på et nivå som lå over balanseført egenkapital, også med den justerte balansen som prinsippendringen gir per 31.12.2024. Ingen utslag.
+
+**Indikator 5 — Observert ukurans eller fysisk skade.**
+
+Fysisk skade er ikke aktuelt for immateriell teknologi. Ukurans er den sentrale vurderingen. Utviklingsplattformen per 31.12.2024 er kumulativ: gen 2-arbeidet som var igangsatt i 2024 (redesign av flottøren for standard-solpaneler, dypere aluminium-forming med programvare-optimalisering, lisensavtale med Emrgy med milepælbasert produktbestilling) bygger direkte på det teknologi-grunnlaget som gen 1-utviklingen etablerte. FoU knyttet til gen 1 ble på det tidspunktet eksplisitt karakterisert som appliserbar FoU for neste generasjons produkt. Ingen aktivert utviklingsverdi er ukurant. Ingen utslag.
+
+**Indikator 6 — Vesentlige endringer med negative konsekvenser for bruk eller forventet bruk, herunder planer om avvikling eller restrukturering.**
+
+Situasjonen per 31.12.2024 var motsatt av avviklings- eller restruktureringssignaler. Selskapet var i aktiv videreutvikling av gen 2, med en målrettet 6-månedersplan og ambisjon om å ansette to ingeniører for å styrke utviklingskapasiteten. Ingen restrukturering eller avvikling forelå eller var besluttet per balansedagen. Ingen utslag.
+
+**Indikator 7 — Intern rapportering som tilsier dårligere avkastning enn forventet.**
+
+Prosjektpipelinen per 1. oktober 2024 omfattet 15 prosjekter i ulike modenhetsfaser, inkludert leveransefase-prosjekter (Haugaland Næringspark Skiftestjørna 105 kW installert oktober 2024, Magdeburg 60 kW planlagt desember 2024, Oregon Canal Emrgy-pilot april 2025) og gen 2-orienterte prosjekter i tidligere faser (Eden Project UK 100 kW, Larnaca offshore Cypern 490 kW, Dynea Lillestrøm 500 kW, Hærøya Industripark 3 MW). Lisensavtalen med Emrgy — som omfattet trinnvise forpliktelser på 50/250/700 kW modul-bestillinger med milepælskopling til gen 2-utviklingen — var i sluttfasen av forhandlingene. På finansieringssiden var 500 tusen € fra Horizon Europe-prosjektet SuRE bekreftet (75 % utbetalt), og selskapet gjennomførte i oktober 2024 en rettet emisjon som kvalifiserte det for videre behandling av potensielt tilsagn på ytterligere 500 tusen € fra Eurostars. Ingen intern rapportering tilsa dårligere avkastning enn forventet på vurderingsenheten. Ingen utslag.
+
+### 12.6 Sammendrag, bruksverdi og konklusjon per 31.12.2024
+
+Ingen av de syv minimumsindikatorene i NRS(F) pkt. 3 og NRS 8 pkt. 4.3.2.2 slår ut for vurderingsenheten per 31.12.2024. Etter NRS(F) pkt. 3 siste avsnitt er det forsvarlig å unnlate videre undersøkelse av verdifall. Beregning av gjenvinnbart beløp er ikke påkrevd.
+
+Kvalitativ bruksverdi-vurdering per 31.12.2024: vurderingsenheten på 20 884 tusen kr støttes av en bred prosjektpipeline med både kontraherte leveranser i inneværende og påfølgende år og en aktiv utviklingsplan for gen 2 med milepælbaserte kundeforpliktelser via Emrgy-lisensavtalen. Kombinasjonen av dokumentert kommersiell interesse (15 prosjekter i pipelinen), bekreftet EU-finansiering (SuRE-tilskuddet med 75 % utbetalt) og reelle investorforpliktelser på uendret aksjekurs taler for at bruksverdien overstiger balanseført verdi per 31.12.2024.
+
+Konklusjon: Ingen nedskrivning påkrevd per 31.12.2024. Balanseført verdi 20 884 tusen kr videreføres.
+
+### 12.7 Indikatorvurdering per 31.12.2025
+
+Kildegrunnlag: full 2025- og 2026-informasjon frem til rapportdato, herunder løypemeldinger fra 7. oktober 2025 (styrets beslutning om avvikling av gen 1-produksjon og fabrikk, oppstart av Storavatnet-forprosjekt), 17. november 2025 (P3-prototypeevaluering i Kina og TRL 5-6-vurdering) og 8. juli 2026 (nåværende teknologi- og prosjektstatus, DNV-standardoppdatering, EIC Transition-invitasjon).
+
+**Indikator 1 — Vesentlig markedsverdifall på anleggsmidlet ut over normalt slit/elde.**
+
+Vurderingsenheten er egenutviklet immateriell teknologi uten observerbar markedspris. Indikatoren er ikke meningsfull for denne typen eiendel. Ingen utslag.
+
+**Indikator 2 — Vesentlig negativ endring i teknologiske, markedsmessige, økonomiske eller juridiske rammebetingelser.**
+
+Utviklingen har gått motsatt vei gjennom 2025 og inn i 2026. Det globale FPV-markedet vokser med anslått 12 % CAGR mot 2036 og var verdsatt til om lag 7,9 mrd USD i 2026. Klassifiseringsselskapet Det Norske Veritas (DNV) utvidet sitt rammeverk for flytende solkraft i mai 2026 med to nye støttestandarder (DNV-ST-C108 og DNV-ST-E309) i tillegg til en oppdatert versjon av DNV-RP-0584, som Sunlit Seas designmetodikk har vært verifisert til siden 2022. Det utvidede standardverket hever inngangsbarrieren for nye konkurrenter og styrker verdien av foretakets tidlige verifisering. Ingen utslag.
 
 **Indikator 3 — Vesentlig økning i markedsrenter eller andre markedsbaserte avkastningskrav.**
 
@@ -341,7 +405,7 @@ Fysisk skade er ikke aktuelt for immateriell teknologi. Ukurans er den sentrale 
 
 **Indikator 6 — Vesentlige endringer med negative konsekvenser for bruk eller forventet bruk, herunder planer om avvikling eller restrukturering.**
 
-Situasjonen er motsatt. Foretaket er i aktiv videreutvikling mot kommersialisering. Gen 2 prototype 3 er testet gjennom UV- og bølgetankforsøk, prototype 4 er under støping med reviderte designelementer, og egne støpetester i Norge er startet. Planlagt gen 2-lansering er i 2027. Ingen restrukturering eller avvikling foreligger. Prosjektpipelinen som gen 2 skal betjene omtales under indikator 7. Ingen utslag.
+I oktober 2025 besluttet styret å avvikle videre produksjon av gen 1 og nedlegge fabrikken i Askim. Beslutningen er ikke en negativ verdifallsindikator for vurderingsenheten. Utviklingsplattformen omfatter ett kumulativt teknologi-grunnlag (jf. seksjon 3.3) — nedleggelsen av gen 1-produksjonsapparatet frigjør driftskapital og fokuserer selskapet på gen 2-utviklingen, som er selve grunnlaget for den fremtidige bruksverdien av vurderingsenheten. Foretaket er i aktiv videreutvikling mot kommersialisering: gen 2 prototype 3 er testet gjennom UV- og bølgetankforsøk, prototype 4 er under støping med reviderte designelementer, og egne støpetester i Norge er startet. Planlagt gen 2-lansering er i 2027. Ingen restrukturering eller avvikling av utviklingsvirksomheten foreligger. Prosjektpipelinen som gen 2 skal betjene omtales under indikator 7. Ingen utslag.
 
 **Indikator 7 — Intern rapportering som tilsier dårligere avkastning enn forventet.**
 
@@ -360,23 +424,13 @@ Ekstern validering av teknologiplattformen i 2025-2026:
 
 Ingen av disse invitasjonene eller innstillingene ville vært mulig uten at foretakets teknologi er kommet så langt i utviklingen at fagkyndige prosjektpartnere har konkret tillit til leveringsevnen. Ingen vesentlig overskridelse mot budsjett foreligger. Ingen utslag.
 
-### 12.4 Sammendrag av indikatorvurderingen
+### 12.8 Sammendrag, bruksverdi og konklusjon per 31.12.2025
 
-Ingen av de syv minimumsindikatorene i NRS(F) pkt. 3 og NRS 8 pkt. 4.3.2.2 slår ut for vurderingsenheten per 31.12.2025. Det er heller ingen andre eiendeler i foretaket som har indikatorutslag som kunne trukket vurderingsenheten inn i en utvidet vurdering.
+Ingen av de syv minimumsindikatorene i NRS(F) pkt. 3 og NRS 8 pkt. 4.3.2.2 slår ut for vurderingsenheten per 31.12.2025. Det er heller ingen andre eiendeler i foretaket som har indikatorutslag som kunne trukket vurderingsenheten inn i en utvidet vurdering. Etter NRS(F) pkt. 3 siste avsnitt er det forsvarlig å unnlate videre undersøkelse av verdifall. Beregning av gjenvinnbart beløp er ikke påkrevd.
 
-Etter NRS(F) pkt. 3 siste avsnitt er det derfor forsvarlig å unnlate videre undersøkelse av verdifall. Beregning av gjenvinnbart beløp er ikke påkrevd.
+Kvalitativ bruksverdi-vurdering per 31.12.2025: vurderingsenheten på 21 702 tusen kr støttes av den norske prosjektpipelinen som gen 2 skal betjene — tre bekreftede prosjekter med samlet installert effekt på om lag 6,75 MWp, og Storavatnet-lokalitetens langtidspotensial på 30-50 MW som betydelig oppside. Gen 2 er priset for å konkurrere i det globale EPC-markedet for solkraftverk, med Sunlit Seas del av produksjonskosten under 70 EUR/kWp på toppen av panelkostnaden — konkurransedyktig i en bred del av EPC-prisspennet globalt (300-1800 EUR/kWp avhengig av marked). Markedets verdivurdering av foretaket (jf. indikator 4) og de pågående EU-prosjekt-utvidelsene (jf. indikator 7) er samtidig eksterne verdi-signaler på selve teknologiplattformen. Bruksverdi vurderes klart å overstige balanseført verdi.
 
-### 12.5 Kvalitativ bruksverdi-vurdering
-
-Selv om formell bruksverdi-beregning ikke er påkrevd, gis kort kvalitativ vurdering av at balanseført verdi er dekket av forventet fremtidig bruksverdi.
-
-Etter prinsippendringen består vurderingsenheten av 21 702 tusen kr balanseført utviklingsverdi. Den norske prosjektpipelinen som gen 2 skal betjene består av tre bekreftede prosjekter med samlet installert effekt på om lag 6,75 MWp, med Storavatnet-lokalitetens langtidspotensial på 30-50 MW som betydelig oppside. Gen 2 er priset for å konkurrere i det globale EPC-markedet for solkraftverk, med Sunlit Seas del av produksjonskosten under 70 EUR/kWp på toppen av panelkostnaden — konkurransedyktig i en bred del av EPC-prisspennet globalt (300-1800 EUR/kWp avhengig av marked).
-
-Markedets verdivurdering av foretaket (jf. indikator 4) og de pågående EU-prosjekt-utvidelsene (jf. indikator 7) er samtidig eksterne verdi-signaler på selve teknologiplattformen. Bruksverdi vurderes klart å overstige balanseført verdi.
-
-### 12.6 Konklusjon nedskrivingstest
-
-Ingen nedskrivning gjennomføres i 2025-regnskapet. Balanseført verdi på vurderingsenheten videreføres uendret etter prinsippendringen og reverserte avskrivninger.
+Konklusjon: Ingen nedskrivning påkrevd per 31.12.2025. Balanseført verdi 21 702 tusen kr videreføres uendret etter prinsippendringen og reverserte avskrivninger.
 
 ## 13. Foreslått notetekst
 
@@ -395,9 +449,9 @@ Linjen «Korreksjoner tidligere år» (konto 7794) i resultatregnskapet utgjør 
 | Reversering av tilhørende periodisering av utsatt inntekt for 2024 (konto 2160) | -6 450 |
 | **Netto resultatvirkning for 2024 ført i 2025** | **2 223** |
 
-### 13.3 Note om avskrivninger av aktiverte utviklingsverdier
+### 13.3 Note om avskrivninger og nedskrivningsvurdering av aktiverte utviklingsverdier
 
-Balanseførte utviklingsverdier på konto 1005 avskrives ikke før eiendelen er tatt i bruk. Gen 2-produktet som utviklingsplattformen er rettet mot, er under aktiv utvikling med planlagt lansering i 2027. Avskrivning påbegynnes fra faktisk bruksdato, ikke fra estimert lansering. Inntil eiendelen er tatt i bruk gjennomføres årlig nedskrivningsvurdering.
+Balanseførte utviklingsverdier på konto 1005 avskrives ikke før eiendelen er tatt i bruk. Gen 2-produktet som utviklingsplattformen er rettet mot, er under aktiv utvikling med planlagt lansering i 2027. Avskrivning påbegynnes fra faktisk bruksdato, ikke fra estimert lansering. Inntil eiendelen er tatt i bruk gjennomføres årlig nedskrivningsvurdering. For 2025-regnskapet er nedskrivningsvurdering gjennomført ved to tidspunkter — per 31.12.2024 og per 31.12.2025 — som følge av at prinsippendringen har virkning fra 1. januar 2024 og medfører at balanseført utviklingsverdi endres materielt ved begge tidspunkter. Ingen av vurderingene ga indikatorutslag, og ingen nedskrivning er gjennomført.
 
 ### 13.4 Note om utsatt skatt
 
@@ -415,7 +469,7 @@ Sunlit Sea AS ber revisor bekrefte følgende disposisjoner i forbindelse med avl
 6. Direkte-korreksjon av 2025-posteringer på konto 1005 og konto 2160 for 2025-korreksjonene.
 7. At konto 1205 «Pressverktøy» (bokført 4 226 tusen kr, omklassifisert fra konto 1005 i 2024) ikke berøres av prinsippendringen (jf. pkt. 10).
 8. At utsatt skatt ikke balanseføres, etter NRS 8 pkt. 6.1.1.2-adgangen for små foretak (jf. pkt. 11.5 og notetekst i pkt. 13.4).
-9. Nedskrivingstest gjennomført med konklusjon: ingen nedskrivning (jf. pkt. 12).
+9. Nedskrivingstest gjennomført ved to tidspunkter — per 31.12.2024 (balanseført utviklingsverdi 20 884 tusen kr) og per 31.12.2025 (balanseført utviklingsverdi 21 702 tusen kr) — begge med konklusjon: ingen nedskrivning (jf. pkt. 12).
 
 Netto resultateffekt av alle disposisjonene: resultatøkning 3 153 tusen kr i 2025 (fordelt 2 223 tusen kr mot konto 7794 for 2024-del, og 930 tusen kr direkte i 2025). Foreløpig årsresultat 2025 etter korreksjonene: underskudd 3 282 tusen kr. Egenkapital etter korreksjonene: positiv 1 455 tusen kr.
 
