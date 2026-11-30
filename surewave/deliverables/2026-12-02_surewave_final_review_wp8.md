@@ -18,23 +18,23 @@ I am Eirik Larsen from Sunlit Sea, the leader of work package 8 on dissemination
 | WP8 objective | Status at project end |
 |---|---|
 | O1 Raise awareness of the project, its results and benefits | Fully achieved |
-| O2 Disseminate results in appropriate and impactful channels | Achieved; 5 papers deposited open access after publication |
+| O2 Disseminate results in appropriate and impactful channels | Achieved; 7 papers deposited open access after publication |
 | O3 Identify and engage critical stakeholders | Fully achieved |
 | O4 Develop exploitation strategies for long-lasting impact | Fully achieved |
 
 - Contribution: carries the results of WP2–WP7 to industry, research and the public, and sets out how each partner exploits them
 
 ::: notes
-WP8 has four specific objectives in the Grant Agreement. Three are fully achieved. The second, dissemination, is achieved with one shortfall: five peer-reviewed papers were deposited in an open repository after publication instead of at publication. I come back to that under deviations.
+WP8 has four specific objectives in the Grant Agreement. Three are fully achieved. The second, dissemination, is achieved with one shortfall: seven peer-reviewed papers were deposited in an open repository after publication instead of at publication. I come back to that under deviations.
 
-Awareness: the project appeared at 14 conferences, in 15 presentations, in seven journalistic articles and nine interviews, and the LinkedIn page has 694 followers. Dissemination: ten publications, five preprints, public deliverables and datasets on Zenodo, and the technical brochure. Stakeholders: the Advisory Board, the societal needs assessment with IFEU, and joint events with other EU projects. Exploitation: seven Key Exploitable Results, each with an owner, an exploitation route and a four-year action plan, and a business plan for the integrated system.
+Awareness: the project appeared at 14 conferences, in 15 presentations, in seven journalistic articles and nine interviews, and the LinkedIn page has 694 followers. Dissemination: ten publications, nine of them peer reviewed, six preprints, public deliverables and datasets on Zenodo, and the technical brochure. Stakeholders: the Advisory Board, the societal needs assessment with IFEU, and joint events with other EU projects. Exploitation: seven Key Exploitable Results, each with an owner, an exploitation route and a four-year action plan, and a business plan for the integrated system.
 
 The contribution to the project objectives is that WP8 takes what WP2 to WP7 produced to the people who can use it, and sets out who uses which result after the project.
 :::
 
 ## WP8 – Work Carried Out in RP2
 
-- Ten publications at project end: six journal articles, four conference papers
+- Ten publications at project end: six journal articles, four conference papers; nine peer reviewed
 - Events: CINEA clustering event (April 2024), Stakeholder Advisory Board (SAB) webinar (November 2024), joint webinar with NaturSea-PV (February 2026), final workshop in Trondheim and online (30 September 2026)
 - Communication: website, LinkedIn, videos, interviews, articles, press release on the Gijón prototype (October 2024)
 - Societal engagement (Task 8.1, IFEU): needs and SWOT analysis with the SAB and partners (D8.2)
@@ -99,7 +99,7 @@ Task 8.5 covered all communication channels and products.
 
 - Task 8.1: needs assessment and SWOT analysis completed; D8.2 used in the social and integrated assessments (D7.5, D7.6)
 - Task 8.2: indicators monitored with Matomo and LinkedIn statistics; every indicator checked against publisher records, Crossref, OpenAIRE and Zenodo
-- Task 8.3: ten publications, five preprints, 14 conferences, 15 presentations; brochure D8.3
+- Task 8.3: ten publications, six preprints, 14 conferences, 15 presentations; brochure D8.3
 - Task 8.4: KERs set through a written input round and the WP8 lead's screening; seven KERs; KER1 business plan with the Horizon Results Booster
 - Task 8.5: 694 LinkedIn followers; more than 50,000 website visits; five newsletters
 
@@ -110,7 +110,7 @@ Task 8.1: IFEU completed the needs assessment and SWOT analysis; D8.2 fed the so
 
 Task 8.2: website traffic was monitored with Matomo and LinkedIn through its own statistics. In September to November 2026 I collected the partners' records and checked each indicator against publisher records, Crossref, OpenAIRE, Zenodo and the website.
 
-Task 8.3: ten publications, five preprints and two submitted journal manuscripts; partners presented at 14 conferences and in 15 presentations.
+Task 8.3: ten publications, six preprints and two submitted journal manuscripts; partners presented at 14 conferences and in 15 presentations.
 
 Task 8.4: the definitive KERs were set through a written input round and my screening and mapping of the results. On 29 September 2026 I sent the partners a template with seven candidate KERs. Five partners replied with written exploitation summaries within a week; ACCIONA and Clement Germany had sent theirs earlier. Sunlit Sea prepared the business plan for the integrated system with the Horizon Results Booster.
 
@@ -121,7 +121,7 @@ Task 8.5: the LinkedIn page has 694 followers against a target of more than 500,
 
 | Indicator | Target | Achieved |
 |---|---|---|
-| Scientific publications | 10 | 10 (7 with stated peer review) |
+| Scientific publications | 10 | 10 (9 peer reviewed) |
 | Conferences | 5 | 14 |
 | Presentations | More than 10 | 15 |
 | Posters | 1 | 3 |
@@ -136,7 +136,7 @@ Task 8.5: the LinkedIn page has 694 followers against a target of more than 500,
 ::: notes
 This is the table of targets against actuals that you asked for, first for dissemination. The targets come from the Grant Agreement, from the master plan D8.5, and, for five indicators that these name without a number, conferences, posters, web events, roll-ups and LinkedIn posts, from the WP8 key performance indicator monitoring. They are counted like the others.
 
-Ten scientific publications against a target of ten; seven of them state peer review. 14 conferences against 5, 15 presentations against more than 10, three posters, four web events, three joint events with other EU projects. Three conference workshops: the CINEA clustering event in April 2024, the joint webinar with NaturSea-PV in February 2026 and the final workshop in September 2026. Two Advisory Board workshops. And the technical brochure.
+Ten scientific publications against a target of ten; nine of them are peer reviewed. 14 conferences against 5, 15 presentations against more than 10, three posters, four web events, three joint events with other EU projects. Three conference workshops: the CINEA clustering event in April 2024, the joint webinar with NaturSea-PV in February 2026 and the final workshop in September 2026. Two Advisory Board workshops. And the technical brochure.
 :::
 
 ## Communication: Targets and Actuals
@@ -163,38 +163,39 @@ Together, all 21 output targets are met.
 
 ## Reach and Impact Targets
 
-- 22 targets in the Grant Agreement and D8.5: 18 met, 2 partly met, 2 not met
+- 22 targets in the Grant Agreement and D8.5: 18 met, 3 partly met, 1 post-project target
 - Partly met:
-  - Citations: 41 in Crossref against more than 140; two of the seven peer-reviewed papers appeared in 2026
-  - Final conference: 27 guests invited to the final workshop, open invitation, against more than 100 stakeholders
-- Not met:
-  - A new PhD completed within the project
-  - A separate replication guide; its content is in D7.6, D8.3 and D8.4
+  - Citations: 41 in Crossref against more than 140, for the seven papers with a DOI; two of them appeared in 2026
+  - Final conference: 40 guests invited to the final workshop, open invitation, against more than 100 stakeholders
+  - Replication guide: no separate guide; its content is in D7.6, D8.3 and D8.4
+- Post-project target: 300 social actors engaged by 2032
 
 ::: notes
-Beyond outputs, the Grant Agreement and D8.5 set 22 targets for reach and impact. 18 are met, among them publications reaching academics, new research and development lines, events, training, digital reach, media reach and two new partnerships that adopt SUREWAVE results.
+Beyond outputs, the Grant Agreement and D8.5 set 22 targets for reach and impact. 18 are met, among them a new PhD, with two SUREWAVE-funded PhDs at Ceit, publications reaching academics, new research and development lines, events, training, digital reach, media reach and two new partnerships that adopt SUREWAVE results.
 
-Two are partly met. Citations: 41 in Crossref against more than 140. Two of the seven peer-reviewed papers were published in 2026. The final conference: the final workshop on 30 September 2026 invited 27 guests and was open to a wider audience online, against a target of more than 100 stakeholders.
+Three are partly met. Citations: 41 in Crossref against more than 140, counted for the seven papers with a DOI; two of them were published in 2026. The final conference: the final workshop on 30 September 2026 invited 40 guests and was open to a wider audience online, against a target of more than 100 stakeholders.
 
-Two are not met. No doctoral thesis was completed within the project. And the separate sustainability and replication guide was not produced as its own document: its content, deployment conditions and replication, is covered by the integrated sustainability assessment D7.6, the technical brochure D8.3 and the exploitation plan D8.4.
+The third is the sustainability and replication guide, which was not produced as its own document: its content, deployment conditions and replication, is covered by the integrated sustainability assessment D7.6, the technical brochure D8.3 and the exploitation plan D8.4.
+
+One target runs after the project: 300 social actors engaged by 2032. Communication continues on LinkedIn, the project website and partner channels, and progress is monitored in the exploitation period.
 :::
 
 ## Publications, Preprints and Open Science
 
-- 10 publications: 6 journal articles, 4 conference papers
-- Open access of the 7 peer-reviewed papers:
+- 10 publications: 6 journal articles, 4 conference papers; 9 peer reviewed
+- Open access of the 9 peer-reviewed papers:
   - 1 in a trusted repository at publication (Sensors, PubMed Central)
-  - 5 deposited on Zenodo after publication (1 done, 4 in progress)
+  - 7 deposited on Zenodo after publication (1 done, 6 in progress)
   - MARINE 2025 paper: deposit depends on the publisher's agreement
-- 5 preprints (October–November 2026), among them the D7.4 economic assessment (doi 10.20944/preprints202611.2292.v1)
+- 6 preprints, 5 posted in October–November 2026, among them the D7.4 economic assessment (doi 10.20944/preprints202611.2292.v1)
 - Public deliverables and datasets in the SUREWAVE Zenodo community
 
 ::: notes
-Open science. The ten publications are six journal articles and four conference papers.
+Open science. The ten publications are six journal articles and four conference papers; nine are peer reviewed, the six articles and three of the conference papers.
 
-The Grant Agreement asks for peer-reviewed papers to be in a trusted repository at the time of publication. Of the seven papers with stated peer review, one met this: the Sensors paper, through PubMed Central. Five are being deposited on Zenodo after publication: Ceit has deposited its fatigue paper, and the partners are depositing four papers published under a CC BY licence. For the MARINE 2025 paper, MARIN deposits the accepted manuscript under CC BY if its publishing agreement with the conference publisher allows it.
+The Grant Agreement asks for peer-reviewed papers to be in a trusted repository at the time of publication. Of the nine peer-reviewed papers, one met this: the Sensors paper, through PubMed Central. Seven are being deposited on Zenodo after publication: Ceit has deposited its fatigue paper, the partners are depositing four papers published under a CC BY licence, and Ceit its two papers in the journal of the Spanish Fracture Group. For the MARINE 2025 paper, MARIN deposits the accepted manuscript under CC BY if its publishing agreement with the conference publisher allows it.
 
-Early sharing: five preprints were posted in October and November 2026, among them the economic assessment D7.4 by Sunlit Sea and SINTEF.
+Early sharing: six preprints were prepared, five of them posted in October and November 2026, among them the economic assessment D7.4 by Sunlit Sea and SINTEF.
 
 For reproducibility, the public deliverables and datasets are in the SUREWAVE community on Zenodo, so the methods and data behind the results can be reused.
 :::
@@ -332,32 +333,41 @@ Milestone 7, successful societal engagement, led by Sunlit Sea, is verified by k
 
 ## WP8 – Use of resources
 
-| Partner | WP8 planned person-months (PM) |
-|---|---|
-| Sunlit Sea (lead) | 10.0 |
-| IFEU (Task 8.1 lead) | 4.0 |
-| Clement Germany | 3.6 |
-| ACCIONA | 3.0 |
-| Ceit | 2.0 |
-| SINTEF | 1.0 |
-| MARIN | 0.6 |
-| Total WP8 | 24.2 |
+| Partner | Planned PM | Reported RP1 | Reported RP2 | Deviation |
+|---|---|---|---|---|
+| Sunlit Sea (lead) | 10.0 | 7.8 | 2.3 | +0.9 % |
+| IFEU (Task 8.1 lead) | 4.0 | 0.0 | 2.2 | −45.5 % |
+| Clement Germany | 3.6 | 1.8 | 1.8 | 0.0 % |
+| ACCIONA | 3.0 | 0.8 | 2.7 | +15.0 % |
+| Ceit | 2.0 | 1.0 | 0.0 | −50.0 % |
+| SINTEF | 1.0 | 1.1 | 1.5 | +164.0 % |
+| MARIN | 0.6 | 0.5 | 1.2 | +176.7 % |
+| Total WP8 | 24.2 | 13.0 | 11.6 | +1.7 % |
 
-- Sunlit Sea, whole project: 40.5 of 46.0 PM reported (−12 %); budget of €500,000 claimed in full
-- Cost of the 12-month extension above the budget carried by Sunlit Sea, not claimed
+- SINTEF (+164 %), MARIN (+177 %): co-authored brochure D8.3 (SINTEF) and the basin-test and modelling papers; small planned shares; work completed, results strengthened
+- IFEU (−45.5 %): stakeholder work in Task 8.1 shared with the social assessment D7.5; work completed, no impact
+- Ceit (−50 %): dissemination delivered with less effort than planned; no impact on results or scope
+- Budget: not distributed per WP; reported per partner in the coordinator's overview
 
 ::: notes
-The table gives the planned person-months, PM, for WP8 from the Grant Agreement: 24.2 PM in total, 10 for Sunlit Sea as leader and 4 for IFEU as leader of the societal engagement, with the rest spread over the partners, since every partner disseminates its own results.
+The table gives the effort per partner in WP8: planned person-months, PM, from the Grant Agreement, reported in the first and second reporting periods, and the deviation from plan. WP8 as a whole used 24.6 of 24.2 PM, 1.7 per cent above plan.
 
-Effort and costs are reported per beneficiary. For Sunlit Sea: 40.5 person-months reported over the project against 46 planned, 12 per cent below plan, and the full budget of 500,000 euro claimed. Sunlit Sea's costs exceeded the budget, mainly through the 12-month extension; Sunlit Sea carried the excess itself and did not claim it. The audit of the first reporting period corrected Sunlit Sea's costs, not the effort declared per work package. The other partners' use of resources is presented by the coordinator.
+Four partners deviate by more than 20 per cent. SINTEF and MARIN had small allocations, 1 and 0.6 PM, and reported 2.6 and 1.7 PM: SINTEF co-wrote the technical brochure D8.3 with Sunlit Sea and co-authored publications, among them the D7.4 preprint; MARIN wrote the basin-test and modelling papers and presented them at conferences. The extra effort was covered within their overall budgets and strengthened the dissemination results.
+
+IFEU reported 2.2 of 4 PM. The needs assessment and SWOT analysis in Task 8.1 drew on the same stakeholder work as the social assessment in WP7, D7.5, so less effort was needed in WP8; D8.2 was delivered and fed D7.5 and D7.6. Ceit reported 1 of 2 PM; its dissemination outputs, papers and conference contributions, were delivered with less effort than planned. In all four cases the work was completed, and the results and scope of WP8 are unaffected.
+
+The budget is not distributed per work package at consortium level; costs are reported per partner and presented by the coordinator. For Sunlit Sea: 40.5 person-months reported over the project against 46 planned, 12 per cent below plan, and the full budget of 500,000 euro claimed. Sunlit Sea's costs exceeded the budget, mainly through the 12-month extension; Sunlit Sea carried the excess itself and did not claim it.
 :::
 
 ## WP8 – Delays, Deviations and Corrective Actions
 
-- Timeline: WP8 work continued after month 36 within the extended project; no effect on the project end or objectives
-- Exploitation route: the proposal's 25 MW offshore pilot (2025–2027) replaced by a staged route through sheltered sites; objective met, scope unchanged
-- Open access: 5 papers deposited after publication instead of at publication; deposits on Zenodo under way, MARIN seeks the publisher's agreement
-- Reach targets: 2 partly met, 2 not met; replication content in D7.6, D8.3 and D8.4; communication continues after the project
+| What changed | Why | Impact | Mitigation | Scope and objectives |
+|---|---|---|---|---|
+| WP8 work ran past month 36 | Project extensions | None on project end | Work within extended project | Unchanged |
+| 25 MW offshore pilot replaced by staged route via sheltered sites | Buyers and lenders ask for an operating record; D7.4 shows Mediterranean first | Later open-sea pilot | Business plan with staged sites from 2027 | Objective met, scope unchanged |
+| 7 papers deposited after publication | Publisher terms at publication | Delayed open access | Zenodo deposits under way; MARIN seeks publisher's agreement | Unchanged |
+| 3 reach targets partly met, 1 post-project | Targets depend on uptake after the project | Partial reach in project period | Content in D7.6, D8.3, D8.4; communication continues | Unchanged |
+| Effort shifted between partners | See Use of resources | None | None needed | Unchanged |
 
 ::: notes
 Delays and deviations, as you asked.
@@ -366,15 +376,17 @@ Timeline: the WP8 tasks were planned to end in month 36. With the project extens
 
 A technical deviation in exploitation: the proposal planned a 25 MW offshore pilot in 2025 to 2027, plants of about 50 MWp and 1,240 MW by 2032. The business plan replaces that with plants of 0.3 to 10 MWp from 2027, about 28 MWp by 2031, and an open-sea pilot after field experience at an exposed site: from sheltered coastal sites through breakwater-protected exposed sites to the open-sea plant. The reason is the market: buyers and lenders ask for an operating record first, and the D7.4 results show the open-sea plant is viable first in the Mediterranean. The objective of a business plan for the global solution is met and the scope is unchanged.
 
-Open access is a deviation from the Grant Agreement: five peer-reviewed papers are deposited after publication instead of at publication. The corrective action is the deposit on Zenodo, which is under way, and for the MARINE paper MARIN seeks the publisher's agreement.
+Open access is a deviation from the Grant Agreement: seven peer-reviewed papers are deposited after publication instead of at publication. The corrective action is the deposit on Zenodo, which is under way, and for the MARINE paper MARIN seeks the publisher's agreement.
 
-The reach targets: two are partly met and two not met, as shown before. The replication content is delivered in other documents, and communication continues after the project on LinkedIn, on the website and in partner channels.
+The reach targets: three are partly met and one is a post-project target, as shown before. The replication content is delivered in other documents, and communication continues after the project on LinkedIn, on the website and in partner channels.
+
+Finally, effort shifted between partners, as shown on the resources slide; the work package as a whole stayed within 2 per cent of plan.
 :::
 
 ## Results Achieved during RP2
 
 - All 21 dissemination and communication output targets met
-- Ten publications and five preprints; public results on Zenodo
+- Ten publications, nine peer reviewed, and six preprints; public results on Zenodo
 - Technical brochure (D8.3) for industry stakeholders
 - Societal needs and SWOT analysis (D8.2)
 - Seven KERs with owners, routes and four-year action plans (D8.4)
@@ -382,7 +394,7 @@ The reach targets: two are partly met and two not met, as shown before. The repl
 - SUREWAVE results used in five projects (SuRE, MariSol, CIRCWIND, SFI BLUES, FlexiShape) and in an EIC Transition proposal
 
 ::: notes
-To summarise the results of the period. All 21 output targets for dissemination and communication are met. Ten publications and five preprints, with the public results on Zenodo. The technical brochure for industry. The societal needs assessment and SWOT analysis. Seven Key Exploitable Results, each with an owner, an exploitation route and a four-year action plan. And a business plan for the integrated system built in the Horizon Results Booster, which the Booster expert rated of very high quality. And SUREWAVE results used in five projects and in an EIC Transition proposal.
+To summarise the results of the period. All 21 output targets for dissemination and communication are met. Ten publications, nine of them peer reviewed, and six preprints, with the public results on Zenodo. The technical brochure for industry. The societal needs assessment and SWOT analysis. Seven Key Exploitable Results, each with an owner, an exploitation route and a four-year action plan. And a business plan for the integrated system built in the Horizon Results Booster, which the Booster expert rated of very high quality. And SUREWAVE results used in five projects and in an EIC Transition proposal.
 :::
 
 ## WP8 – Lessons Learned
@@ -400,7 +412,7 @@ First, indicators. Five indicators in the plan had no number, and some targets c
 
 Second, timing. Most publications appeared in the second reporting period, once the test and model results existed. A dissemination plan should follow the result timeline, with mid-term targets that reflect it.
 
-Third, open access. Five papers were deposited after publication. Repository and licence should be settled with the journal before submission, and the partners reminded at acceptance.
+Third, open access. Seven papers were deposited after publication. Repository and licence should be settled with the journal before submission, and the partners reminded at acceptance.
 
 Fourth, exploitation support. The Horizon Results Booster gave the business plan external review, canvases and a risk map. We brought it in at the end of the project; at mid-term there is time to act on its advice.
 

@@ -22,7 +22,7 @@ The second reporting period runs to the end of the project, 31 December 2026 (D8
 
 | # | KPI | Target (source) | Tracker 29 Sep | Proven (V + O) | Of which weak | Unproven items | Status vs target |
 |---|---|---|---|---|---|---|---|
-| 1 | Peer-reviewed publications | More than 10 (GA); 10 (D8.5) | 10 | 10 | 0 | 1 (EU PVSEC) | Met: the GA target is read as 10 or more publications, peer review not required (project lead's reading, Eirik 24 Nov 2026); 10 papers, of which 7 with stated peer review and 3 congress papers without (items 8–10) |
+| 1 | Peer-reviewed publications | More than 10 (GA); 10 (D8.5) | 10 | 10 | 0 | 1 (EU PVSEC) | Met: the GA target is read as 10 or more publications, peer review not required (project lead's reading, Eirik 24 Nov 2026); 10 papers, of which 9 peer reviewed: six journal articles (items 1–6) and three conference papers (items 7, 8 and 10), as counted by Balram Panjwani (SINTEF) in his D8.4 review of 25 Nov 2026; item 9 is the congress paper without peer review |
 | 2 | Conferences | 5 (tracker) | 4 | 11 | 3 | 3 (incl. DeepWind, P) | Met; D8.4 total 14 (11 proven + DeepWind, ISNRE, EU PVSEC) |
 | 3 | Presentations | 10 (D8.5) | 10 | 12 | 2 | 6 | Met; D8.4 total 15 (12 proven + ISNRE, EU PVSEC, PTEC) |
 | 4 | Brochure | 1 (tracker only) | 1 | covered by D8.3 | — | — | Met: the Grant Agreement, Annex 1 and D8.5 specify one brochure, the technical brochure D8.3 (see 18); no separate brochure is required (Eirik, 22 Nov 2026) |
@@ -36,7 +36,7 @@ The second reporting period runs to the end of the project, 31 December 2026 (D8
 | 12 | Videos | 2, an introduction and a final summary (GA); 2 (D8.5) | 2 | 5 produced + 2 recordings | 0 | 1 (Clement) | Met: the concept explainer is the introduction; the videos together constitute the final summary (Eirik 24 Nov 2026) |
 | 13 | Flyers | 1 (GA) | 2 | 1 (the project overview, also counted as a factsheet) | — | — | Met (double counting accepted, Eirik 22 Nov 2026) |
 | 14 | Journalistic articles | 6 (GA, D8.5) | 10 | 7 (SINTEF's project-start news and acciona.com counted as press releases) | 0 | 4 | Met |
-| 15 | Interviews | 9 (GA, D8.5) | 5 | 5 published (Nov 2026) + 4 held in 2024 (the ACCIONA interview is published on LinkedIn; the records show the recording, not the publication date, of the other three; D8.4 Annex A.14) | 0 | 4 | Met (9), accepted by Eirik 20 Nov 2026 |
+| 15 | Interviews | 9 (GA, D8.5) | 5 | 5 published (Nov 2026) + 4 held in 2024 (the ACCIONA interview is published on LinkedIn; the records show the recording, not the publication date, of the other three) | 0 | 4 | Met (9), accepted by Eirik 20 Nov 2026 |
 | 16 | Press releases | GA: start and milestones | 1 | 2 | 0 | 1 | Met: SINTEF's project-start news article (1 Nov 2022) at the start and ACCIONA's announcement (11 Oct 2024) at the prototype milestone (Eirik 24 Nov 2026) |
 | 17 | Webpage visits | 36,000 (D8.5, GA) | 50,000+ | 50,000+ (own Matomo record) | — | — | Met |
 | 18 | Technical brochure | 1 (GA) | 0 | 1 (written; delivered 18 Nov 2026, revised after the partner reviews of 18 and 19 Nov 2026) | — | — | Met (written counts as delivered, Eirik 22 Nov 2026) |
@@ -44,12 +44,12 @@ The second reporting period runs to the end of the project, 31 December 2026 (D8
 | 20 | Conference workshops | 3 (GA, read as 3 or more; Eirik 24 Nov 2026); 3 (D8.5) | — | 3 | 0 | — | Met (two SUREWAVE-hosted workshops counted here, Eirik 22 Nov 2026) |
 | 21 | SAB workshops | 2 (D8.5) | — | 2 | 0 | — | Met (second meeting confirmed by Eirik 20 Nov 2026) |
 | 22 | Newsletters | 5 (D8.5) | — | 5 (2 published, 3 written) | 0 | — | Met (written counts as delivered, Eirik 22 Nov 2026) |
-| 23 | Preprints (open science) | — | — | 5 (preprints.org records) | — | — | Reported separately from peer-reviewed publications (added 23 Nov 2026) |
-| 24 | Journal manuscripts submitted | — | — | 0 | — | 2 (SINTEF, P) | Reported separately; the first is the journal version of preprint 1 (same title), the second is on a machine-learning concrete model (D8.4 Annex A.3) |
+| 23 | Preprints (open science) | — | — | 5 (preprints.org records) | — | 1 (prepared, no DOI; S) | 6 counted in D8.4 version 1.0 and the final technical report (Balram Panjwani, 25 Nov 2026); reported separately from the publications |
+| 24 | Journal manuscripts submitted | — | — | 0 | — | 2 (SINTEF, P) | Reported separately; the first is the journal version of preprint 1 (same title), the second is on a machine-learning concrete model |
 
-D8.4 §2.5 headline: all 21 targets met (GA, D8.5 and WP8 tracker targets counted alike; publications read as 10 or more, peer review not required; Eirik 24 Nov 2026). The reach targets of the GA and D8.5 (citations, readership, webinars and workshops combined, media mentions, brochure distribution, web visits a year, contacts from joint events, final-conference attendance, social actors after the project, the new PhD, the four R&D lines, the two internal trainings, D8.5's goal-level targets, and D8.5's two new commercial agreements or partnerships, met for partnerships with SuRE and CIRCWIND, with no commercial agreement yet) are in the second table of D8.4 §2.5 with their status: of the 22, 18 are met, two partly met (citations, final-conference attendance) and two not met (new PhD, separate replication guide); statuses set by Eirik 24 Nov 2026, the PhD and guide rows to be checked with Balram Panjwani (SINTEF) (D8.4 §2.5 and executive summary). The item-by-item record of each indicator is in D8.4 Annex A, in the order of the first table of §2.5.
+D8.4 §2.5 headline: all 21 targets met (GA, D8.5 and WP8 tracker targets counted alike; publications read as 10 or more, peer review not required; Eirik 24 Nov 2026). The reach targets of the GA and D8.5 (citations, readership, webinars and workshops combined, media mentions, brochure distribution, web visits a year, contacts from joint events, final-conference attendance, social actors after the project, the new PhD, the four R&D lines, the two internal trainings, D8.5's goal-level targets, and D8.5's two new commercial agreements or partnerships, met for partnerships with SuRE and CIRCWIND, with no commercial agreement yet) are in the second table of D8.4 §2.5 with their status: of the 22, 18 are met, three partly met (citations, final-conference attendance, separate replication guide) and one is a post-project target (300 social actors by 2032); statuses after Balram Panjwani's (SINTEF) review of 25 Nov 2026, which set the new PhD to met (two SUREWAVE-funded PhDs at Ceit), the guide to partly met, the social-actors row to post-project and the final-workshop invitations to 40 (D8.4 version 1.0, §2.5 and executive summary). D8.4 version 1.0 has no Annex A; Balram removed it.
 
-## 1. Peer-reviewed publications — proven 10
+## 1. Publications — proven 10, of which 9 peer reviewed
 
 | # | Year | Venue | Title | Evidence | Level |
 |---|---|---|---|---|---|
@@ -64,7 +64,7 @@ D8.4 §2.5 headline: all 21 targets met (GA, D8.5 and WP8 tracker targets counte
 | 9 | 2024 | Materialen Zientzia eta Teknologia VI. Kongresua, Bilbao, 3–4 Jul 2024 | Hormigoi armatuaren errefortzua elementu finituen metodoaren bitartez simulatzeko baliabideen arteko konparaketa (Eibar, Dorronsoro, Martínez-Esnaola) | Collection of papers on mzt.mondragon.edu; acknowledgement names SUREWAVE and 101083342; programme lists Unai Eibar as speaker, 3 Jul 2024, 12:10–12:30 | V |
 | 10 | 2025 | Revista Española de Mecánica de la Fractura 9 (2025) p. 15; 41 Congreso GEF, Vitoria-Gasteiz, 26–28 Mar 2025 | Generation of Mode I Stress Intensity Factor Solutions for Narrow Elliptical-Shaped Cracks in Round Bars: A Finite Element Approach (Eibar, Dorronsoro, González, Alkorta, Martínez-Esnaola — five authors) | gef.es volume 9 PDF; acknowledgement names SUREWAVE and 101083342; DataCite record of the dataset 10.17632/sdxwvmrk3t.1 names GEF 2025 | V |
 
-Caveat on items 8–10: the proceedings do not state that the papers were peer reviewed.
+Items 8–10: the proceedings do not state that the papers were peer reviewed. Balram Panjwani (SINTEF) counts nine as peer reviewed in his review of D8.4 (25 Nov 2026): six journal articles (items 1–6) and three conference papers. D8.4 version 1.0 reads the three as item 7 (MARINE 2025) and the two papers in Revista Española de Mecánica de la Fractura (items 8 and 10), and says Ceit deposits those two on Zenodo.
 
 Excluded:
 
@@ -73,7 +73,7 @@ Excluded:
 
 ### Preprints (KPI 23) and submitted manuscripts (KPI 24)
 
-Counted separately from the peer-reviewed publications above, which stay at 10. Checked 23 Nov 2026 in Crossref and Europe PMC; preprints.org blocks automated access, so the funding statements were not read.
+Counted separately from the publications above (10, of which 9 peer reviewed). Checked 23 Nov 2026 in Crossref and Europe PMC; preprints.org blocks automated access, so the funding statements were not read.
 
 | # | Posted | Title | Authors (lead partner) | DOI | Level |
 |---|---|---|---|---|---|
@@ -83,9 +83,11 @@ Counted separately from the peer-reviewed publications above, which stay at 10. 
 | 4 | 17 Nov 2026 | Experimental Characterization of Critical Connections in an Offshore Floating Photovoltaic System | Delhaye, Panjwani (SINTEF) | 10.20944/preprints202611.1612.v1 | V (record) |
 | 5 | 23 Nov 2026 | Economic Assessment of Breakwater-Protected Offshore Floating Photovoltaics Across Three European Sea Basins (preprint of D7.4) | Larsen (Sunlit Sea), Panjwani (SINTEF) | 10.20944/preprints202611.2292.v1 | V (Crossref record, checked 24 Nov 2026) |
 
-All four are after RP2 (30 Sep 2026); number 1 was posted the day after. Number 1 is the SINTEF preprint Balram Panjwani asked to have counted on 23 Nov 2026; it was not in this record before. The report text says five preprints were prepared; four are found.
+| 6 | — (prepared, not deposited) | Layout Selection and Mooring Design of a Floating Breakwater Sheltering an Offshore Floating Photovoltaic Array: A Design Study for Mild, Moderate and Harsh European Seas | not given (listed by SINTEF) | none | S; listed in the final technical report §4 |
 
-Submitted journal manuscripts: 2, reported by SINTEF (Balram Panjwani, 23 Nov 2026) and in the final technical report working copy ("two journal manuscripts submitted"). Titles and journals not given (P). D8.4 Annex A.3 records the first as the journal version of preprint 1, with the same title, and the second as a manuscript on a machine-learning concrete model. Counting rule: each work is counted once per KPI; a submitted manuscript that is also a preprint is listed under both KPIs 23 and 24, which measure different steps, but is counted once as a publication, and only under KPI 1 once it is published.
+Numbers 1–5 are posted, all after RP2 (30 Sep 2026); number 1 was posted the day after. Number 1 is the SINTEF preprint Balram Panjwani asked to have counted on 23 Nov 2026. Number 6 is listed as prepared in the final technical report; D8.4 version 1.0 and the report count six preprints (Balram Panjwani, 25 Nov 2026).
+
+Submitted journal manuscripts: 2, reported by SINTEF (Balram Panjwani, 23 Nov 2026) and in the final technical report working copy ("two journal manuscripts submitted"). Titles and journals not given (P). The first is recorded as the journal version of preprint 1, with the same title, and the second as a manuscript on a machine-learning concrete model. Counting rule: each work is counted once per KPI; a submitted manuscript that is also a preprint is listed under both KPIs 23 and 24, which measure different steps, but is counted once as a publication, and only under KPI 1 once it is published.
 
 ## 2. Conferences — proven 11 (3 weak)
 
@@ -188,7 +190,7 @@ Neither the Grant Agreement nor D8.5 defines an infographic. D8.5 describes them
 | 4 | Animated visualisation of fatigue crack propagation in concrete, with cycle counter (Ceit modelling) | surewave.eu news "Concrete Crack Propagation", `images/crack.gif` | O |
 | 5 | CINEA clustering event poster, 25 Apr 2024: concept diagram of the breakwater ring and the project's building blocks, plus four captioned result images (also counted as a poster and a factsheet) | Distribution file (26 Apr 2024) in SINTEF's SUREWAVE Teams folder; described in `2024-04-26_surewave_cinea_clustering_poster.md` | O |
 
-The three cards were published by Sunlit Sea, which administers the project website (D8.5); who designed them is not recorded (D8.4 §2.5 and Annex A.16). The three cards belong to one carousel whose cover image is "The latest news in floating solar — the SUREWAVE project, with Virgile Delhaye, SINTEF". D8.5 reported 2 infographics at M18; which items those were is not recorded. Backup candidates for the sixth, not counted (Eirik, 22 Nov 2026): figures in the technical brochure D8.3 labelled as infographics, namely Fig 11 (modelling toolchain flow), Fig 19 (25-year climate benefit against a coal reference; rounded values not yet checked against D7.3) and Fig 2 (offshore floating PV market opportunity). Not counted: layout drawings ("Refining floating solar and wavebreaker system design"), breakwater renders ("SUREWAVE explanation video"), event photos and the "Meet the Speaker" post (29 Sep 2026).
+The three cards were published by Sunlit Sea, which administers the project website (D8.5); who designed them is not recorded (D8.4 §2.5). The three cards belong to one carousel whose cover image is "The latest news in floating solar — the SUREWAVE project, with Virgile Delhaye, SINTEF". D8.5 reported 2 infographics at M18; which items those were is not recorded. Backup candidates for the sixth, not counted (Eirik, 22 Nov 2026): figures in the technical brochure D8.3 labelled as infographics, namely Fig 11 (modelling toolchain flow), Fig 19 (25-year climate benefit against a coal reference; rounded values not yet checked against D7.3) and Fig 2 (offshore floating PV market opportunity). Not counted: layout drawings ("Refining floating solar and wavebreaker system design"), breakwater renders ("SUREWAVE explanation video"), event photos and the "Meet the Speaker" post (29 Sep 2026).
 
 ## 9, 13. Factsheets — 3; flyers — 1
 
@@ -300,11 +302,11 @@ Accepted figure: 50,000+ visits, read from the Matomo account (surewave.matomo.c
 
 Email evidence (O; provided by Eirik 19 Nov 2026): "Campaign is on", Eirik Larsen to Balram Panjwani, 29 May 2024, quoting a Matomo screenshot: "3 022 sidevisninger, 2 445 unike sidevisninger, +27 372,7 %", with "The 33K views will be reached for sure!". This shows that a promotion campaign started around 29 May 2024 and lifted traffic sharply (figures are page views, sidevisninger). Related emails: Matomo account surewave.matomo.cloud set up September 2023 (Christoffer Isdahl); weekly Matomo report for 11–17 Mar 2024 forwarded 6 Apr 2024; Matomo appendix to D8.5 (29 Apr 2024). Weekly Matomo report for surewave.eu, week 11–17 March 2024 (O; screenshot provided by Eirik 19 Nov 2026): 33 visits (besøk), 23 unique visitors, 57 actions/page views, 1.7 actions per visit, average visit 31 s, bounce rate 82 %. Its weekly visits chart (from week 21–27 Aug 2023, when Matomo tracking started, to March 2024) stays between 0 and about 35 visits a week, which fits D8.5's figure of about 800 visits at M18. The campaign from late May 2024 accounts for the rise from there to the recorded 50,000+.
 
-Yearly GA target of 12,000 visits (D8.4 §2.5 reach table and Annex A.22): 2023, measured from late August, far below; 2024, more than 49,000 of the 50,000+, above; 2025 and 2026 not measured after tracking stopped. Status: met in 2024; not met in 2023; not measured in 2025 and 2026.
+Yearly GA target of 12,000 visits (D8.4 §2.5 reach table): 2023, measured from late August, far below; 2024, more than 49,000 of the 50,000+, above; 2025 and 2026 not measured after tracking stopped. Status: met in 2024; not met in 2023; not measured in 2025 and 2026.
 
 ## 18. Technical brochure — 1
 
-D8.3 Technical Brochure, delivered 18 Nov 2026 (version 1 of 17 Nov 2026) and revised after Clement Germany's review of 18 Nov and MARIN's of 19 Nov 2026 (after RP2; D8.4 Annex A.20). Files in the repo (V).
+D8.3 Technical Brochure, delivered 18 Nov 2026 (version 1 of 17 Nov 2026) and revised after Clement Germany's review of 18 Nov and MARIN's of 19 Nov 2026 (after RP2). Files in the repo (V).
 
 ## 19. Joint events with other EU projects — proven 3
 
@@ -357,7 +359,7 @@ E: any further issues sent by mail only.
 
 OpenAIRE lists 37 SUREWAVE results. Besides the 18 records in the Zenodo community, three SUREWAVE records are on Zenodo outside it: D8.1 (10.5281/zenodo.8278574), an earlier D2.1 record (10.5281/zenodo.8278536) and the dataset *Wave basin tests of multi-body floating photovoltaics system and an external floating breakwater* (10.5281/zenodo.10960431, April 2024). OpenAIRE also lists from CORDIS the public deliverables D2.1, D2.4, D3.1, D3.3, D3.4, D4.3, D6.1, D6.2, D7.3, D7.5, D8.1, D8.2 and D8.5. IFEU publishes D7.3, D7.5 and D8.2 as PDFs on ifeu.de.
 
-Open access of the seven papers with stated peer review (D8.4 §2.5 and Annex A.23, 23 Nov 2026): two are in a trusted repository, Sensors 24(13) 4211 in PubMed Central and the Fatigue & Fracture of Engineering Materials & Structures article in the SUREWAVE Zenodo community; the four other MDPI papers (CC BY 4.0) and the MARINE 2025 paper (CC BY-NC-SA 3.0, Scipedia) are openly readable on the publishers' sites but not yet in a trusted repository. D8.4 states that the partners deposit them in the Zenodo community before D8.4 is submitted, the MARINE 2025 paper as its accepted manuscript under CC BY.
+Open access of the nine peer-reviewed papers (D8.4 version 1.0 §2.5.3; first checked 23 Nov 2026 for seven, the two Revista Española de Mecánica de la Fractura papers added 25 Nov 2026): two are in a trusted repository, Sensors 24(13) 4211 in PubMed Central and the Fatigue & Fracture of Engineering Materials & Structures article in the SUREWAVE Zenodo community; the four other MDPI papers (CC BY 4.0), Ceit's two Revista Española de Mecánica de la Fractura papers (open on gef.es) and the MARINE 2025 paper (CC BY-NC-SA 3.0, Scipedia) are openly readable on the publishers' sites but not yet in a trusted repository. D8.4 version 1.0 states that the partners deposit the four MDPI papers and Ceit its two Revista Española papers on Zenodo (seven deposited after publication in all), and that MARIN deposits the MARINE 2025 paper as its accepted manuscript under CC BY if CIMNE's agreement allows it.
 
 ## Counting rules (23 Nov 2026)
 

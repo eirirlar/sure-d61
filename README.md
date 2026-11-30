@@ -179,6 +179,7 @@ At the activity root:
 - `cinea_sellin_template.md` — reusable template for CINEA-facing project descriptions (used to rebuild the SuRE extension project description in T105).
 - `aktivering_reklassifisering.md`, `aktivering_regnskapsforer_mail.md`, `aktivering_regnskapsforer_mail2.md` — in-progress working notes and draft mails on the FoU-aktivering / reklassifisering line of work. No date prefix because they are drafts rather than filed outputs.
 - `1005 forskning og utvikling - oppdatert.md`, `2160 SUNLIT SEA AS_opptjente tilskudd - oppdatert avstemming.md` — accountant-sourced reconciliation reports for the FoU asset account and the deferred-grant liability. Un-prefixed names kept from the regnskapsfører's own filing.
+- `2026-11-25_enova2_prosjektsammenstilling.md` — derived working summary of ENOVA2 (Storavatnet FPV Utredning, Enova 25/30755), compiled from the originals in `../stotte/legacy/sunlitsea/enova2/` and `../stotte/data/sunlit_sea/`, with pointers to each. Lists the project activities by work package and budget category, current status (possible relocation to Gunneklevfjorden), and the basis for judging which costs, including pre-start costs, can be charged.
 - `2025-12-31_bilag_383_prinsippendring.md` — regnskapsfører's calculation note for Bilag 383 (2025) covering the FoU 2021 opening balance, cumulative depreciation 2021–2024, the equity-side reversal, the reclassification to konto 1205 (pressverktøy), and the full depreciation of the remaining FoU 2021 balance in 2025.
 
 `funding/deliverables/` — outbound funding documents authored by Sunlit Sea (letters, cover mails, auditor packs, tax-return attachments, board resolutions, grant-application text):
@@ -203,6 +204,8 @@ At the activity root:
 - `2026-10-09_genfors_sak_fullmakt_egne_aksjer.md` — generalforsamling case: styrefullmakt for erverv av egne aksjer.
 - `2026-10-09_styreprotokoll_svar_revisors_nummerert_brev_nr2_2025.md` + `.docx` — board resolution responding to the auditor's numbered letter no. 2 (2025).
 - `2026-10-09_vedlegg_skattemelding_2025_prinsippendring_kort.md` — short-form tax-return attachment on the 2025 accounting principle change.
+- `2026-11-27_sparebank1_svar_avdragsfrihet_epost.md` — plain-text reply to SpareBank 1 Østfold Akershus (T171): accepts the offered six months of extra interest-only period, proposes alternative terms instead of making the bank main bank (first request on financing the Skien havn plant and the Gunneklevfjorden project company, notice of major events affecting the loan), and includes the documentation the bank asked for (2025 accounts, preliminary 2026 result, 12-month liquidity budget, 2027 budget, grants, agreements, pipeline, Gen 2 status and capital need).
+- `2026-11-27_enova2_anmodning_kostnader_for_oppstart.md` — plain-text request to Enova (ENOVA2, Storavatnet FPV Utredning, 25/30755) to approve costs incurred before the agreed start of 03.11.2025: groundwork the pre-project builds on (Skiftestjørna data, Gen 2 maturation), planning in dialogue with Enova, the ENOVA1 inventory precedent of October 2023 and documentation offered. Built on `funding/enova2_budsjett.md`.
 
 `funding/background/` holds date-prefixed background material for the funding stream, plus the `nye/` inbox for unprocessed files. Per-application subfolders hold grouped material for a specific grant thread.
 

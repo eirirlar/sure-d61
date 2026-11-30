@@ -41,7 +41,8 @@ Working drafts and reference material at `funding/` root:
 Background inputs at `funding/background/`:
 
 - `2025-12-31_kto_1005_aktivert_utvikling.md`, `2025-12-31_kto_2160_opptjente_tilskudd.md` — ledger-side account specifications.
-- `2026-09-10_aarsoppgjor_2025.md`, `2026-09-10_saldobalanse_2025.csv/.xlsx` — årsoppgjør base.
+- `2026-09-10_saldobalanse_2025.csv/.xlsx` — saldobalanse 2025 with sluttposteringer (imported figures, closing entries, final 2025 and 2024 columns).
+- The signed annual accounts for 2025 are `generic/background/2026-10-13_arsregnskap_2025.md` (vedtatt 02.10.2026, signed 02.10 and 06.10.2026). The regnskapsfører's pre-final årsoppgjør package of 10.09.2026 was deleted on 2026-11-27 because it was superseded and had been used in error; the signed accounts are the only source for 2025 figures.
 - `2026-09-17_balanserapport_ytd.csv`, `2026-09-17_hovedbok_september.csv` — balance snapshot pre-dialogue with revisor.
 
 Outbound deliverables at `funding/deliverables/`:

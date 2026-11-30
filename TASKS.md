@@ -1697,4 +1697,164 @@ Steps:
   - These dates differ from the final technical report's submission dates for D8.2 (06 Oct 2025) and D8.3 (17 Nov 2026); the decks follow D8.4.
 - Use of resources limited to Sunlit Sea's responsibility (Eirik, 2026-11-24): the slides show the WP's planned PM per partner (GA) and Sunlit Sea's own figures (40.5 of 46.0 PM, the €500,000 budget claimed, extension cost carried). Other partners' effort and cost figures from report §5.2 are removed; the coordinator presents them.
 - Horizon Results Booster highlighted (Eirik, 2026-11-24): WP8 now has two Booster slides before KER1. They show the Go-to-Market timeline of 30 Sep – 23 Nov 2026 (application after the previous review's recommendation, training, canvases, the UVP workshop, the exploitation files, the expert review of 13 Nov, the business and financial plans) and what the Booster gave KER1 (BOSAT, the six value-proposition hypotheses, the 26-risk map with four action-zone risks, the four-scenario financial plan, the IP service from Jan 2027 and the Horizon Results Platform in Q1 2027). The Booster is also named in the work-carried-out and results slides. Sources: D8.4 2.3, 4.3.1, 4.7, 4.8, 7.4, 11; Booster session files; report 5.1. WP8 is now 22 slides.
+- Updated to D8.4 version 1.0 (Eirik, 2026-11-25): WP8 deck (objectives, overview, task, output-target, reach, publications, deviations, results and lessons slides, with their notes) now says ten publications, nine peer reviewed; six preprints, five posted; seven papers deposited after publication; reach and impact 18 met, three partly met (40 guests invited; replication guide), one post-project target (300 social actors), new PhD met (two Ceit PhDs). pptx and PDF rebuilt.
 - Final: WP2 15 slides (about 1,700 words of notes, 13 min); WP8 20 slides (about 2,850 words, 22 min). pptx and PDF rebuild with `python scripts/md_to_template_pptx.py <deck.md> --pdf`. `temp/t168/` deleted; no agents, no git.
+
+### T169 `[x]` [GENERIC] SUREWAVE Final Technical Report — merge SINTEF's later edits into Sunlit Sea's re-uploaded version
+
+Eirik downloaded the Final Technical Report at 12:14 on 2026-11-24, applied Sunlit Sea's edits and re-uploaded it under a new name. SINTEF then went on editing the original. Their edits made after 12:14 (from a diff of SINTEF's copy saved 2026-11-25 against the Markdown snapshot `surewave/background/2026-11-24_surewave_final_technical_report_working_copy.md`) are:
+
+1. §1.3 Impact, "Commercialisation Pathway": new "Large-scale pilot" paragraph after the six-step list (25 MW pilot not built; modular farm of two 10 MW and three 2 MW units, about 26 MW).
+2. §2 Follow-up of recommendations, row 1 (scientific publications): "five journal-style preprints" changed to "six" in the middle column. The status column and §4 still say five, and the §4 list has five entries.
+3. §4 preprint list, item 5 (economic assessment): DOI turned into a link.
+4. §5.2 Use of resources, "3CEIT": the empty entry now has Ceit's explanation of 15.6 PM above budget.
+
+Files: Sunlit Sea's version is `surewave/deliverables/2026-11-24_surewave_final_technical_report_sunlit_sea.docx` (the one Eirik re-uploaded); SINTEF's later copy is `temp/SUREWAVE _Final_Technical_report_v0.docx`. Markdown conversions of both and the diff are in `temp/techreport_sintef_edits/` (`ours.md`, `new.md`, `diff.txt`). The report is submitted on 2026-11-25.
+
+Deliverable: `surewave/deliverables/2026-11-25_surewave_final_technical_report_sunlit_sea.docx`, a copy of Sunlit Sea's version with the changes below applied in the docx itself (python-docx run-level text replacement, formatting kept), so Eirik can re-upload one file. Every change goes into the docx; Eirik makes no edits by hand. SINTEF has been told not to edit the online copy. When T169 is solved, Eirik deletes the file on SINTEF's Teams folder and uploads this one in its place, so it must hold everything: SINTEF's later edits, Sunlit Sea's edits and the D8.4 v1.0 alignment. If an edit cannot be made cleanly at run level (e.g. a new list item, a hyperlink), build it at XML level by copying a neighbouring paragraph's formatting. Verify by converting the result to Markdown and diffing it against `ours.md`: only the intended changes may appear.
+
+A. SINTEF's four edits above. Item 1 and item 4 go in verbatim, except "has also be taken" → "has also been taken" in Ceit's text. Item 2: write six preprints throughout (see B). Item 3: take the linked DOI.
+
+B. Align with D8.4 version 1.0 (T170, Balram's review, 2026-11-25). Sunlit Sea's version carries the D8.4 v0.1 figures, and in places it replaced SINTEF's "nine peer-reviewed" with "seven state peer review". The D8.4 v1.0 facts, now canonical in `docs/project_facts.md`:
+- Publications: ten, of which nine are peer reviewed (six journal articles, three conference papers); two submitted journal manuscripts. Replace every "seven (of them) with stated peer review" and "Five of the seven peer-reviewed papers" (WP8 progress §1.2.2, the KPI table in §1.3, §2 row 1 status column, open-access bullet).
+- Open access: of the nine, one deposited at publication (*Sensors* 24(13) 4211, PubMed Central), seven deposited after publication (the FFEMS article by Ceit, four CC BY 4.0 MDPI papers, Ceit's two *Revista Española de Mecánica de la Fractura* papers), MARINE 2025 subject to CIMNE's agreement.
+- Preprints: six. Update every "five preprints" (WP8 §1.2.2, §2 rows 1, 2, 5 and 6 and the text under the table, §4 list intro, the §4 closing paragraph, the reproducibility paragraph). The §4 list needs both "Layout Selection and Mooring Design…" (in SINTEF's list, no DOI) and "Numerical Simulation of the Dynamics of Modular Moored Keeled Breakwater Structures…" (10.20944/preprints202610.0011, which Sunlit Sea's version put in its place), giving six items.
+- Reach and impact (WP8 §1.2.2 bullet): of 22, 18 met, three partly met (citations 41 in Crossref against more than 140; final conference, 40 guests invited to the final workshop; separate replication guide, content covered by D7.6, D8.3 and D8.4), one post-project target (300 social actors by 2032). The new PhD is met: two SUREWAVE-funded PhDs at Ceit, Upeksha Chathurani Thibbotuwa Deniye Kankanamge and Unai Eibar Arambarri (the §1.3 KPI table spells the first name "Chathuran"; correct it to match D8.4).
+- D8.4 itself: version 1.0, submitted 25 November 2026 (deliverables table, if it has a submission-date cell). No lateness remarks (T146 rule).
+
+C. Final check: the result has no "seven peer", "five preprints" or "not met (a new PhD" left, the four SINTEF edits are present, and the counts agree with D8.4 v1.0 everywhere. Then delete `temp/techreport_sintef_edits/`.
+
+**Solved (2026-11-25).** New: `surewave/deliverables/2026-11-25_surewave_final_technical_report_sunlit_sea.docx`, a copy of the 24 Nov Sunlit Sea version with 34 new tracked changes by "Sunlit Sea (Eirik Larsen)" dated 2026-11-25, on top of the 526 Sunlit Sea changes from 24 Nov that are still pending. Built with the one-off scripts `temp/t169/apply.py` and `temp/t169/fix_hl.py` (python-docx/lxml: text replaced as tracked deletions and insertions, formatting taken from the surrounding runs).
+- A: Ceit's §5.2 text was already in the Sunlit Sea version; only "has also be" was corrected to "has also been". The "Large-scale pilot" paragraph was copied from SINTEF's file (with its formatting, bold lead-in included) after the six-step list in §1.3 Commercialisation Pathway. The economic-assessment DOI in the §4 list is now a hyperlink.
+- B: nine peer-reviewed publications and six preprints throughout (WP8 §1.2.2, the WP8 KPI table and its note, the §1.3 KPI table, §2 rows 1, 2, 5 and 8 and the text under the table, §4). Where "four conference papers" stands, "three of them peer reviewed" was added. Open access: one deposited at publication, seven after (one done, six in progress). The §4 list now has six items: the 24 Nov deletion of "Layout Selection and Mooring Design…" was reversed, and "Numerical Simulation…" is a separate inserted item 5. §2 row 5 lists six as well. Reach and impact: 18 met, three partly met (40 guests invited), one post-project target, PhD met. "Chathuran" corrected to "Chathurani". The empty D8.4 submission cell in the deliverables table is filled with 25 Nov 2026. SINTEF's own D8.4 lateness row in §5.1 was left as it is.
+- C: the result was converted to Markdown and diffed against the 24 Nov version. Only the changes above appear, and no "seven state peer review", "five preprints" or "not met (a new PhD" remains. Every XML part is well-formed.
+
+Eirik approved the result on 2026-11-25; the file replaces SINTEF's copy on Teams. Related mail, deleted 2026-11-25: Eirik's reply to Balram of 24 Nov ("RE: need urgent info on D&C – RP2 additions") gave the RP2 dissemination (16) and communication (13) rows for the portal. Its publications row said ten publications, seven with stated peer review, and five preprints; the report and D8.4 v1.0 now say nine peer reviewed and six preprints, so the portal row needs the same update if Balram entered it as sent. The mail also flagged two RP1 portal rows that differ from D8.4 (Seagriculture 2023: attended by Sunlit Sea, no SUREWAVE talk; no NaturSea-PV event in 2023, only the joint webinar of 2 Feb 2026), and left out Balram's EERA DeepWind poster because its year was unknown. Scratch folders `temp/t169/` and `temp/techreport_sintef_edits/` deleted. No agents used.
+
+### T170 `[x]` [GENERIC] SUREWAVE D8.4 — incorporate Balram Panjwani's review edits (v0.2) into the Markdown source
+
+Balram (SINTEF) returned D8.4 on 2026-11-25 with direct edits and no tracked changes or comments (`temp/SUREWAWE_D8.4_exploitation_pathways_business_plan.docx`, saved 2026-11-25 09:49Z). The edits were found by diffing it against the v0.1 docx sent on 2026-11-24 (`surewave/deliverables/2026-09-28_surewave_d8.4_exploitation_pathways_business_plan.docx`); the conversions and the diff are in `temp/d84_sintef_feedback/`. The Markdown source is the deliverable, so the edits go into the `.md`. Regenerate the docx only when Eirik orders it.
+
+Edits to bring in:
+
+1. Front matter: delivery date 25.11.2026; version history 0.1 Draft (Eirik Larsen, Sunlit Sea), 0.2 Review (Balram Panjwani, SINTEF, 24.11.2026), 1 Final (Eirik Larsen, Sunlit Sea, 25.11.2026); "OTHER" row removed from the dissemination-type table; Deliverable Review form removed; new paragraph after the summary that maps the content to the Description of Action items (i)–(iv).
+2. §1 Consortium and terms: sentence pointing to Annex A removed.
+3. §2.5.1 Scientific publications row: result "nine confirmed peer-reviewed publications (six journal articles, three peer-reviewed conference papers); six preprints prepared", Met.
+4. §2.5.2: One new PhD changed to Met (two SUREWAVE-funded PhDs at Ceit, Upeksha Chathurani Thibbotuwa Deniye Kankanamge and Unai Eibar Arambarri); final workshop 27 → 40 guests invited; 300 social actors rewritten and changed to "Ongoing post-project target"; replication guide changed to "Partially met", with the content mapped to D7.6, D8.3, §4.5.1 and §4.10.
+5. §2.5.3 Open access: closing sentence on the six preprints, reported separately from peer-reviewed papers.
+6. §4.1.1 changed from a heading to bold text.
+7. §4.5.1: new paragraph "Sustainability and replication guidance" after the first paragraph.
+8. Annex A (deliverables cited) deleted, and the EU funding disclaimer at the end of the document deleted with it.
+
+House-style points to settle while merging: bold in body text (replication-guide row, 300-social-actors status, §4.5.1 lead-in), "Partially met" next to "Partly met" elsewhere, the missing full stop at the end of the §4.5.1 paragraph. Also update `docs/project_facts.md` (reach and impact statuses), the KPI verification file and the D8.4 status in T150's companions where they quote 18 met / PhD and guide not met. Decisions (Eirik, 2026-11-25): accept the PhD row as Met; fix the obvious mistakes (bold, "Partly met", full stop, restore the §4.1.1 heading); restore the EU funding disclaimer; version 1 is final and is submitted on 2026-11-25. Annex A: Eirik has asked Balram whether the deletion was intentional; treat it as intentional (most likely reason: the date column exposed missing and late deliverables). Remove the annex and every reference to it. If Balram wants it back, offer a version with number, title and lead only.
+
+Check consistency with the Final Technical Report (T169): our records show six preprints (SINTEF's modular moored breakwater preprint, 202610.0011, plus the five listed in the report's §4).
+
+**Solved (2026-11-25).** Applied to `surewave/deliverables/2026-09-28_surewave_d8.4_exploitation_pathways_business_plan.md`: version line 1.0; Balram's Description of Action paragraph opens the executive summary; executive-summary and §2.5.2 counts now 18 met, three partly met, one post-project target (Balram left the old counts in both places); Annex A sentence in §1 and Annex A itself removed, EU disclaimer kept; §2.5.1 publications row; §2.5.2 PhD (Met), 40 guests, social actors (Ongoing post-project target), replication guide (Partly met, text tightened, "of D8.4" dropped); §2.5.3 preprint sentence and comma; §4.5.1 guidance paragraph with a plain lead-in and a final full stop. Bold removed throughout; §4.1.1 kept as a heading. Meta sidecar: delivery date 25.11.2026 and three-row version history (0.1 Draft, 0.2 Review, 1.0 Final). docx rebuilt with `uv run scripts/md_to_surewave_docx_from_delivered.py <md>` (the D7.4 shell wrapper used for v0.1), then the "OTHER" dissemination-type row and the Deliverable Review form removed with a one-off python-docx step (`temp/d84_sintef_feedback/strip_review.py`). Verified by converting the new docx back to Markdown and diffing against Balram's file: the only differences are the intended ones above plus the table of contents, which Word rebuilds on open. `check_deprecated_wording.py`: 0 hits; no bold or internal references in the body. Also updated `docs/project_facts.md` and `surewave/background/2026-11-19_surewave_wp8_kpi_verification.md`. Not updated: the WP8 review deck `surewave/deliverables/2026-12-02_surewave_final_review_wp8.md` still says 2 partly met / 2 not met and 27 guests. Peer-review count (Eirik, 2026-11-25: Balram's nine is the state): §2.5.3 now says nine of the ten are peer reviewed (six journal articles, three conference papers), with seven deposited after publication, adding Ceit's two Revista Española de Mecánica de la Fractura papers; the executive summary matches; the citations row says "seven papers with a DOI". The three conference papers are read as MARINE 2025 plus the two Revista Española papers (noted in the KPI file). docx rebuilt the same way. Eirik approved the docx on 2026-11-25. Scratch folder `temp/d84_sintef_feedback/` deleted. No agents used.
+
+### T171 `[~]` [FUND] SpareBank 1 Østfold Akershus — årsgjennomgang og tilbud om avdragsfrihet: svar og dokumentasjon, uten bytte av hovedbank
+
+SpareBank 1 Østfold Akershus (kundeansvarlig Frida El-Adawy) ba 24.11.2026 (SØA:0081000623) om dokumentasjon til den årlige vurderingen av engasjementet: foreløpig resultat og balanse 2026, budsjett 2027 med likviditetsbudsjett for 12 måneder, forventede offentlige tilskudd og annen finansiering med utbetalingstidspunkt, signerte prosjektavtaler og forventede innbetalinger, prosjektpipeline, status for Gen 2 og kapitalbehov fram til kommersialisering, og annen relevant informasjon. 26.11.2026 (SØA:0081000626, til Eirik og Per) tilbød banken ytterligere 6 måneders avdragsfrihet, forutsatt at Sunlit Sea gjør banken til hovedbankforbindelse (driftskonto, inn- og utbetalinger, betalingsformidling), satt som finansielt krav for videreføring. Innovasjon Norge godtar maks 4 års samlet avdragsfrihet; Sunlit Sea har hatt 3 år og kommer med forlengelsen opp i 3,5 år. Eirik svarte samme dag kort at bankbytte blir for inngripende (langvarig relasjon med Handelsbanken, regnskapssystemet integrert) og at statusoppdatering kommer.
+
+Sunlit Sea ønsker ikke å bytte hovedbank. Svaret skal begrunne det og likevel sikre avdragsfriheten, og legge ved dokumentasjonen banken ba om.
+
+**Deliverable:** svar-e-post til banken (ren tekst) og et statusnotat med dokumentasjonen, i `funding/deliverables/`.
+
+**Arbeidsmåte: iterativt, med review-agenter på Opus.**
+
+1. Hovedsesjonen skriver første utkast av notat og e-post fra kildene: balanserapport og hovedbok per 17.09.2026 (eller nyere saldobalanse hvis den legges i `funding/background/new/`), styrets vurdering av fortsatt drift, årsoppgavene for lånene, `../stotte` (SUREWAVE RP2, SuRE, ENOVA2, SkatteFUNN), løypemeldingen fra juli 2026, finansplanen for KER1 og `docs/project_facts.md`.
+2. Review-runde. Uavhengige review-agenter (`Agent`-verktøyet, `model: opus`) leser utkastet og kildene parallelt. Hver får sin egen rolle og får ikke se hovedsesjonens konklusjoner, bare utkastet og kildene:
+   - Kredittanalytiker i banken: Får banken svar på alt den ba om? Er tallene og likviditetsbudsjettet troverdige og konsistente? Hva ville fått banken til å si nei til avdragsfrihet uten hovedbankkravet?
+   - Faktasjekker: Hvert tall, hver dato og hvert navn kontrolleres mot primærkilden i repoet.
+   - Forhandlingsrådgiver for Sunlit Sea: Er argumentet mot bankbytte så sterkt som mulig? Får banken nok igjen til å frafalle kravet (rapportering, lånerelaterte flyter, sikkerhet)?
+   - Redaktør: Følger teksten skrivereglene i `CLAUDE.md`? Det gjelder blant annet ren tekst i e-post, ingen bold i brødtekst, ingen forbeholdssetninger, positiv påstand først, frittstående tekst og norsk fagterminologi.
+3. Hovedsesjonen vurderer funnene. Påstander fra agentene verifiseres mot primærkilden før de tas inn (regelen om at agentutdata er hypoteser), og funn som ikke holder, avvises med begrunnelse.
+4. Ny runde til en runde ikke gir vesentlige funn, maks tre runder. Arbeidet går gjennom alle rundene uten stopp underveis, og overleveres først når resultatet er klart til gjennomgang. Overleveringen lister valgene som er tatt.
+5. Til slutt sjekkes det at agentenes worktrees (`.claude/worktrees/agent-*`) er ryddet, og det noteres i løsningsnotatet. Arbeidsfiler fra rundene ligger i `temp/t171_review/`, og det som skal tas vare på, flyttes inn i repoet før oppgaven lukkes.
+
+**Løsning (2026-11-27), venter på utfylling og beslutninger fra Eirik.** Tre review-runder med Opus-agenter er gjennomført: kredittanalytiker, faktasjekker, forhandlingsrådgiver og redaktør i runde 1 og 2, og kredittanalytiker, forhandlingsrådgiver og kombinert fakta/redaktør i runde 3. Runde 3 ga ingen nye tallfeil. Forhandlingsrådgiveren vurderte e-posten som klar, og kredittanalytikeren mente saken kan godkjennes. Funnene og hvordan de er behandlet står i `temp/t171_review/r1_dispositions.md` og `r2_dispositions.md`. Det er ingen agent-worktrees igjen under `.claude/worktrees/`.
+
+- `funding/deliverables/2026-11-27_sparebank1_svar_avdragsfrihet_epost.md`: svar-e-post i ren tekst, signert av Per og Eirik. Den takker ja til avdragsfriheten og foreslår andre vilkår enn hovedbankforbindelse. Begrunnelsen er at mottakskontoene for tilskudd og regnskapet er satt opp mot Handelsbanken, og at et bytte ville falle sammen med sluttutbetalingene som betjener lånet. Motytelser:
+  1. 180 000 kr på sperret konto når SUREWAVE-utbetalingen kommer.
+  2. Emisjonskonto hos banken.
+  3. Første forespørsel om finansiering av Skien havn.
+  4. Banken foreslås for prosjektselskapet på Gunneklevfjorden.
+  5. Kvartalsrapport.
+  6. Varsel ved forsinket utbetaling.
+- `funding/deliverables/2026-11-27_sparebank1_statusnotat_arsgjennomgang.md`: vedlegg (`sunlit_template: report`) med svar på alle sju punktene i bankens e-post av 24.11:
+  - resultat per 17.09.2026
+  - balanse per 31.12.2025 og utvalgte poster per 17.09.2026
+  - likviditetsbudsjett for 12 måneder, med og uten avdragsfrihet og med følsomhet
+  - budsjett for 2027 fra forretningsplanen
+  - tilskudd og finansiering
+  - avtaler og pipeline
+  - status for CONNECT og kapitalbehov
+
+Før sending må Eirik:
+1. Fylle ut `[FYLL INN]` i notatet: dato for SkatteFUNN-refusjonen (to steder), saldodato og samlede bankinnskudd, og status i investordialogen.
+2. Bekrefte fire forutsetninger:
+   - SpareBank 1-avdrag anslått til 30 000 kr i måneden fra juni 2027. Kildene oppgir ikke terminbeløpet.
+   - Resten av SUREWAVE-tilskuddet, ca. 125 000 euro, utledet fra 500 000 − 200 000 − 168 296 og en mulig revisjonsjustering. CFS-spørsmålet er åpent hos CINEA.
+   - Enova-utbetaling budsjettert til 0,7 mill. kr. Ingen ENOVA2-utbetaling er registrert i `stotte`, mens finansplanen sier mottatt.
+   - At mottakskontoene for SUREWAVE, Enova og SkatteFUNN faktisk er i Handelsbanken.
+3. Vurdere reserveposisjoner som ikke er tatt med i første svar, i denne rekkefølgen:
+   - rangeringserklæring fra KodeWorks (gjelden viker for banklånet), som kredittanalytikeren i runde 3 anbefalte sterkest
+   - ekstraordinært avdrag ved kapitalrunden
+   - rentepåslag i den avdragsfrie perioden
+   - kortere avdragsfrihet uten vilkår
+
+Bakgrunnsfunn: Det fremførbare underskuddet er 25,3 mill. kr per 31.12.2025 (18 903 704 + 6 357 808), ikke 6,36 mill. kr. Fortsatt drift-vurderingen 17.09.2026 (pkt. 4.4) og finansplanen for KER1 (EUR 0,54 mill.) har den samme feilen. De er ikke rettet.
+
+Kildekorrigering (2026-11-27): Tallene for 2025 ble først hentet fra regnskapsførers årsoppgjørspakke av 10.09.2026, som var forhåndsversjonen. Pakken er slettet etter Eiriks instruks. Notatet er kontrollert mot det signerte årsregnskapet (`generic/background/2026-10-13_arsregnskap_2025.md`, vedtatt 02.10.2026): balanse, pant (note 9), prinsippendring (note 7) og fremførbart underskudd (note 11) stemmer, og årsresultatet for 2025 (−6 264 445 kr) er lagt til i pkt. 2.2.
+
+Ikke konvertert til PDF eller DOCX. Kjør `/check-deliverable` og `python scripts/md_to_pdf.py` på notatet når feltene er fylt ut.
+
+Sammenslått til én e-post (2026-11-27, Eiriks instruks): Statusnotatet er slettet, og dokumentasjonen står nå kort i e-posten. SkatteFUNN 2025 er mottatt i november, og det står ingen felt igjen å fylle ut. Det som gjenstår før sending, er at Eirik leser e-posten og bekrefter anslaget på 30 000 kr i måneden i avdrag til SpareBank 1.
+
+Sperret konto fjernet (2026-11-27, Eiriks instruks): Forslaget om å sette 180 000 kr på sperret konto er tatt ut. Sunlit Sea skal ikke selv tilby innrømmelser som banken kan komme til å be om. Kommer forslaget fra banken, kan det vurderes. Det står nå i reservelisten sammen med erklæringen fra KodeWorks, ekstraordinært avdrag og rentepåslag. E-posten tilbyr bare ny forretning (emisjonskonto, første forespørsel om finansiering) og informasjon (kvartalsrapport, varsling).
+
+Emisjonskonto fjernet (2026-11-27, Eiriks instruks): Det er ikke bestemt at det blir en emisjon. Blir det en, går den mot selskapets hovedkonto og ikke mot en egen konto i en annen bank. Kapitalbehovet omtales nå bare som forretningsplanens anslag, uten tidspunkt eller form for kapitalrunden. E-posten tilbyr tre ting: første forespørsel om finansiering av Skien havn og bankforbindelse for prosjektselskapet på Gunneklevfjorden, kvartalsrapport og varsling.
+
+Kvartalsrapport fjernet (2026-11-27, Eiriks instruks): Banken kan allerede be om opplysninger, så rapportering tilbys ikke. Varslingen er gjort bredere: vi varsler ved større hendelser som har betydning for lånet. E-posten tilbyr dermed to ting: første forespørsel om finansiering (Skien havn og prosjektselskapet på Gunneklevfjorden) og varsling. Arbeidsprinsipp for denne forhandlingen: Sunlit Sea tilbyr ikke noe banken kan komme til å be om, eller noe den har rett til fra før.
+
+Review-runde 4 (2026-11-27), med tre Opus-agenter som fikk Eiriks prinsipper som faste rammer. Faktasjekken fant ingen vesentlige feil. Tatt inn:
+- Tydeligere avslag på hovedbankvilkåret.
+- Banken bes bekrefte at engasjementet videreføres uten hovedbankkravet.
+- Lån og leverandørgjeld per 17.09.2026.
+- Forklaring av gjeldssiden: 18,8 mill. kr tilskudd knyttet til aktivert utvikling og 2,1 mill. kr forskudd på tilskudd.
+- Enova budsjettert med halvparten av rammen.
+- Skien havn og teamet startes først når ny kapital er på plass.
+- Følsomhetssetningen om SUREWAVE er strøket.
+
+Avvist:
+- Å fjerne varslingen, som Eirik har godkjent selv.
+- Å oppgi vilkår og etterstillelse for KodeWorks-finansieringen, fordi det ville vært en rangeringserklæring.
+- Felt for dagens bankinnskudd.
+
+Den første oppsummeringen over (statusnotat og seks motytelser) er erstattet av endringene som er notert under den.
+
+Nøktern framstilling (2026-11-27, Eiriks instruks): Banken skal få en realistisk framstilling, ikke en salgspitch som i EU-søknadene. Selskapet har de siste tre årene varslet flere prosjekter og resultater enn det har levert. Endringer:
+- Budsjettet for 2027 er likviditetsbudsjettet. Nye anlegg og ansettelser startes bare med finansiering på plass.
+- Tilskuddene er delt i «tildelt» og «søkt, ikke avgjort». De som ikke er avgjort, er ikke med i budsjettet.
+- Det står at det ikke finnes signerte kundeavtaler for nye anlegg, og at prosjektene ikke gir inntekter i budsjettet.
+- Pipelinen er uten leveringsår og forteller hva som må på plass først. Rixen er tatt ut.
+- Generasjon 2 er beskrevet uten tidspunkt for lønnsomhet, og kapitalbehovet uten tidspunkt for innhenting.
+- Hovedbankavsnittet viser til framtidige anlegg bare som en mulighet: «når vi får finansiert et anlegg».
+
+Formrevisjon (2026-11-27, Eiriks instruks): Overskriftene over hvert avsnitt i e-posten er fjernet, og teksten er skrevet som vanlige avsnitt. Fra nå av har review-rundene også en sjangerreviewer som vurderer om teksten ser ut som en vanlig tekst av sin type. Dette er lagt inn som regel i CLAUDE.md.
+
+Review-runde 5 (2026-11-27), med sjangerreviewer, forhandlingsrådgiver, kredittanalytiker og faktasjekker. Faktasjekken fant ingen feil. Endringer:
+- Hele e-posten er vanlige avsnitt, uten nummererte overskrifter. Likviditetstallene står som korte linjer med tankestrek.
+- Eirik signerer alene, med Per på kopi, og svaret går i tråden fra 26.11.
+- Klarere åpning.
+- «Innenfor rammen du nevnte».
+- «Planlegger å bli medeier».
+- Avdragene starter igjen i juni.
+- KodeWorks-finansieringen er spesifisert (0,74 mellomværende og 0,34 leverandørgjeld), og det står at budsjettet ikke har noen nedbetaling av den.
+- Produktbeskrivelsen i åpningen av generasjon 2-avsnittet er tatt ut.
+- Avslutningen er et direkte spørsmål.
+
+Avvist:
+- Å stryke varslingen og «første forespørsel», som Eirik har godkjent.
+- Felt for bankinnskudd, som Eirik har valgt bort.
+- Forfallsvilkår for KodeWorks-finansieringen, som ville vært en rangeringserklæring.

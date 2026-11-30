@@ -152,23 +152,26 @@ MS1, power production estimates with a wave-corrected performance ratio, was ver
 
 ## WP2 – Use of resources
 
-| Partner | WP2 planned person-months (PM) |
-|---|---|
-| Sunlit Sea (lead) | 11.0 |
-| Clement Germany | 9.5 |
-| ACCIONA | 6.0 |
-| SINTEF | 2.0 |
-| Ceit | 1.0 |
-| MARIN | 0.6 |
-| Total WP2 | 30.1 |
+| Partner | Planned PM | Reported RP1 | Reported RP2 | Deviation |
+|---|---|---|---|---|
+| Sunlit Sea (lead) | 11.0 | 8.2 | 1.9 | −8.5 % |
+| Clement Germany | 9.5 | 8.6 | 0.9 | 0.0 % |
+| ACCIONA | 6.0 | 4.8 | 1.2 | −1.0 % |
+| SINTEF | 2.0 | 2.3 | 0.5 | +41.5 % |
+| Ceit | 1.0 | 0.8 | 0.0 | −25.0 % |
+| MARIN | 0.6 | 0.1 | 0.1 | −63.3 % |
+| Total WP2 | 30.1 | 24.7 | 4.6 | −2.6 % |
 
-- Sunlit Sea, whole project: 40.5 of 46.0 PM reported (−12 %); budget of €500,000 claimed in full
-- Cost of the 12-month extension above the budget carried by Sunlit Sea, not claimed
+- SINTEF (+41.5 %): larger share of the design basis and the Advisory Board engagement (Task 2.4); work completed, no impact on results or scope
+- Ceit (−25 %), MARIN (−63 %): sensor and basin-test requirements needed less effort than planned; work completed, no impact on results or scope
+- Budget: not distributed per WP; reported per partner in the coordinator's overview
 
 ::: notes
-The table gives the planned person-months, PM, for WP2 from the Grant Agreement: 30.1 PM in total, of which Sunlit Sea has 11 as work package leader and Clement Germany 9.5. The three requirement tasks ran in months 1 to 4; in this period, WP2 effort went to the Board engagement under Task 2.4.
+The table gives the effort per partner in WP2: planned person-months, PM, from the Grant Agreement, reported in the first and second reporting periods, and the deviation from plan. WP2 as a whole used 29.3 of 30.1 PM, 2.6 per cent below plan. The three requirement tasks ran in months 1 to 4, so most of the effort was reported in the first period; in this period, WP2 effort went to the Board engagement under Task 2.4.
 
-Effort and costs are reported per beneficiary. For Sunlit Sea: 40.5 person-months reported over the project against 46 planned, 12 per cent below plan, and the full budget of 500,000 euro claimed. Sunlit Sea's costs exceeded the budget, mainly through the 12-month extension; Sunlit Sea carried the excess itself and did not claim it. The audit of the first reporting period corrected Sunlit Sea's costs, not the effort declared per work package. The other partners' use of resources is presented by the coordinator.
+Three partners deviate by more than 20 per cent. SINTEF reported 2.8 PM against 2: as coordinator, SINTEF took a larger part in the design basis and in the Advisory Board engagement, including the public webinar, than planned. Ceit and MARIN had small allocations, 1 and 0.6 PM; their inputs, the requirements for monitoring sensors and for the basin tests, needed less effort than planned. In all three cases the work was completed, and the results and scope of WP2 are unaffected.
+
+The budget is not distributed per work package at consortium level; costs are reported per partner and presented by the coordinator. For Sunlit Sea: 40.5 person-months reported over the project against 46 planned, 12 per cent below plan, and the full budget of 500,000 euro claimed. Sunlit Sea's costs exceeded the budget, mainly through the 12-month extension; Sunlit Sea carried the excess itself and did not claim it.
 :::
 
 ## Dissemination and Exploitation of WP Results
@@ -192,14 +195,14 @@ On exploitation, the design basis feeds two of the seven Key Exploitable Results
 
 ## WP2 – Delays, Deviations and Corrective Actions
 
-- Delays: none in WP2
-- Technical deviations from the proposal: none in WP2
-- Impact on project timeline and objectives: none
-- Scope: unchanged
-- Corrective actions: none needed
+- What changed: no delays or technical deviations in WP2; effort shifted between partners (see Use of resources)
+- Why: SINTEF took a larger part in the design basis and Board engagement; Ceit and MARIN inputs needed less effort
+- Impact: none on deliverables, milestones or timeline
+- Mitigation: none needed
+- Effect on scope and objectives: none
 
 ::: notes
-To answer your questions directly. There was no delay in WP2: the deliverables and milestones were completed in the previous period, and Task 2.4 ran to month 36 as planned. There was no technical deviation from the proposal in WP2. The project timeline and objectives were not affected, the scope did not change, and no corrective action was needed.
+To answer your questions directly. There was no delay in WP2: the deliverables and milestones were completed in the previous period, and Task 2.4 ran to month 36 as planned. There was no technical deviation from the proposal in WP2. The only change is in effort between partners, shown on the resources slide: the work package as a whole stayed within 3 per cent of plan. The project timeline and objectives were not affected, the scope did not change, and no mitigation was needed.
 
 Changes elsewhere in the project, such as the move from one continuous 10 MW array to five modular 2 MW units, were handled in the work packages that made them, using the WP2 design basis as the reference.
 :::
