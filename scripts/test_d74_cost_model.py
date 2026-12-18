@@ -83,7 +83,7 @@ def formula_cells(wb):
 
 
 # ------------------------------------------------- independent expectations ----
-def expected_cells(wb, inp: m.Inputs) -> dict:
+def expected_cells(wb, inp: m.Inputs, base_design: str | None = None) -> dict:
     """Expected value of every formula cell, computed from the inputs by the
     Python model (not by reading the workbook's formulas)."""
     exp: dict = {}
@@ -154,7 +154,7 @@ def expected_cells(wb, inp: m.Inputs) -> dict:
         if key in m.CASES and isinstance(ws.cell(r, 27).value, str):
             loc, var = m.split_case(key)
             pf = {"base": 1, "pes": 1 + inp.margin, "opt": 1 - inp.margin}[var]
-            exp[("PONTOONS", f"AA{r}")] = m.pontoon_total(inp, m.INSTALL_SIZE[loc.split("_")[1]]) * pf
+            exp[("PONTOONS", f"AA{r}")] = m.pontoon_total(inp, m.INSTALL_SIZE[loc.split("_")[1]], base_design) * pf
 
     # out_loc and cf: one column per case
     ol, cf = wb["out_loc"], wb["cf"]
@@ -171,8 +171,12 @@ def expected_cells(wb, inp: m.Inputs) -> dict:
             ov["discount_rate"] = ol.cell(rows["discount_rate_override"], c).value
         if ol.cell(rows["cable_alternative"], c).value == "long":
             ov["cable"] = "long"
-        if ol.cell(rows["pontoon_design"], c).value != "cheapest":
-            ov["pontoon_design"] = ol.cell(rows["pontoon_design"], c).value
+        pd_cell = ol.cell(rows["pontoon_design"], c).value
+        if pd_cell == "base":
+            assert base_design, "pontoon_design 'base' in a workbook built without a base design"
+            ov["pontoon_design"] = base_design
+        elif pd_cell != "cheapest":
+            ov["pontoon_design"] = pd_cell
         o = m.v3_outputs(inp, case, overrides=ov)
         case_out[cid] = o
         L = get_column_letter(c)
@@ -480,3 +484,22 @@ def test_scenarios_are_ordered_in_the_workbook(built):
         lcoe = [_ol(built, built.results, c, "lcoe") for c in (f"{loc}_pes", loc, f"{loc}_opt")]
         assert npv[0] < npv[1] < npv[2], (loc, npv)
         assert lcoe[0] > lcoe[1] > lcoe[2], (loc, lcoe)
+
+
+# ------------------------------------------------- variant build: fixed design ----
+def test_base_design_variant_matches_model():
+    """--design builds: every formula result matches the Python model with the
+    design forced in the base, pes/opt, discount-rate and subsea cases, for all
+    installation sizes (2 MW = 5 x 2 MW / 5)."""
+    design = "O2 Hybrid"
+    with tempfile.TemporaryDirectory(prefix="d74_variant_") as d:
+        f = Path(d) / "d74_v3_variant.xlsx"
+        wb = bw.build_openpyxl(V2, design)
+        wb.save(f)
+        results, _ = bw.evaluate(f)
+        inp = m.load_inputs(f)
+    exp = expected_cells(wb, inp, design)
+    bad = [(k, results.get(k), v) for k, v in exp.items() if not close(results.get(k), v, rel=1e-7, abs_=1e-7)]
+    assert not bad, f"{len(bad)} of {len(exp)} formula results differ, e.g. {bad[:10]}"
+    o = m.v3_outputs(inp, "m_2", overrides={"pontoon_design": design})
+    assert o["total_pontoon_cost"] == pytest.approx(m.pontoon_total(inp, "2MW_5", design) / 5)

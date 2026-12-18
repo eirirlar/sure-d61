@@ -11,10 +11,10 @@ DocuSign Envelope ID: 4E212248-041A-4387-888C-5538605B602E
 
                                                  SuRE
 
-                                                                   Final version � 17.06.2024
-                  (Based on DESCA � Model Consortium Agreement for Horizon Europe, Version 2.0, February 2024)
+                                                                   Final version – 17.06.2024
+                  (Based on DESCA – Model Consortium Agreement for Horizon Europe, Version 2.0, February 2024)
 
-                    � DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+                    © DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
                     Version DESCA HE 2.0, February 2024
 DocuSign Envelope ID: 4E212248-041A-4387-888C-5538605B602E
                                                                      SuRE Consortium Agreement, final version, 17.06.2024
@@ -38,7 +38,7 @@ DocuSign Envelope ID: 4E212248-041A-4387-888C-5538605B602E
                 Attachment 3: List of third parties for simplified transfer according to Section 8.3.2. ................ 48
                 Attachment 4: Identified entities under the same control according to Section 9.5 .................... 49
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  2 / 49
@@ -48,9 +48,9 @@ Version DESCA HE 2.0, February 2024
 CONSORTIUM AGREEMENT
 
 THIS CONSORTIUM AGREEMENT is based upon Regulation (EU) No 2021/695 of the European
-Parliament and of the Council of 28 April 2021 establishing Horizon Europe � the Framework Programme
+Parliament and of the Council of 28 April 2021 establishing Horizon Europe – the Framework Programme
 for Research and Innovation (2021-2027), laying down its rules for participation and dissemination
-(hereinafter referred to as "Horizon Europe Regulation"), and on the European Commission's General Model
+(hereinafter referred to as “Horizon Europe Regulation”), and on the European Commission’s General Model
 Grant Agreement and its Annexes, and is made on 1st September 2024, hereinafter referred to as the
 Effective Date
 
@@ -60,7 +60,7 @@ BETWEEN:
           KJELLER, Norway, the Coordinator
 
      2. CIEL ET TERRE INTERNATIONAL, CTI with legal address 100 avenue Harrison 59262
-          Sainghin-en-M�lantois FRANCE, with the Affiliated Entity
+          Sainghin-en-Mélantois FRANCE, with the Affiliated Entity
                 a. LAKETRICITY, with legal address 87 Quai Des Queyries 33100, BORDEAUX France,
 
      3. ZIMMERMANN PV-STAHLBAU GMBH & CO. KG, ZIM, Sandelholzstr. 1, 88436 Eberhardzell,
@@ -74,7 +74,7 @@ BETWEEN:
                      LEEUWARDEN Netherlands
 
      5. SUNLIT SEA AS, with legal address Gronnegata 10, 0350 OSLO, Norway,
-     6. UAB METSOLAR, Metsolar, with legal address Zirmn str. 139, 09120 Vilnius, Lithuania,
+     6. UAB METSOLAR, Metsolar, with legal address Žirmūnų str. 139, 09120 Vilnius, Lithuania,
      7. NEDERLANDSE ORGANISATIE VOOR TOEGEPAST NATUURVWETENSCHAPPELIJK
 
           ONDERZOEK TNO (Netherlands Organisation for applied scientific research TNO), with
@@ -89,17 +89,17 @@ BETWEEN:
 
           Bergen op Zoom, The Netherlands
 
-hereinafter jointly or individually referred to as "Beneficiaries" or "Beneficiary"
+hereinafter jointly or individually referred to as “Beneficiaries” or “Beneficiary”
 
      11. ASSOCATION COMPAZ, Compaz, with legal address Bureau du 111, Place Numa-Droz 2,
-          2000 Neuch�tel, Switzerland, represented by Laure-Emmanuelle Perret,
+          2000 Neuchâtel, Switzerland, represented by Laure-Emmanuelle Perret,
 
-hereinafter referred to as "Associated Partners" or "Associated Partner"
+hereinafter referred to as “Associated Partners” or “Associated Partner”
 
-hereinafter Beneficiaries and Associated Partner(s), jointly or individually, referred to as "Parties" or
-"Party" relating to the Action entitled
+hereinafter Beneficiaries and Associated Partner(s), jointly or individually, referred to as ”Parties” or
+”Party” relating to the Action entitled
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            3 / 49
@@ -111,15 +111,15 @@ Version DESCA HE 2.0, February 2024
 
                 in short
                 SuRE
-                hereinafter referred to as "Project"
+                hereinafter referred to as “Project”
                 WHEREAS:
 
                 The Parties, having considerable experience in the field concerned, have submitted a proposal for the
-                Project to the Granting Authority as part of Horizon Europe � the Framework Programme for Research
+                Project to the Granting Authority as part of Horizon Europe – the Framework Programme for Research
                 and Innovation (2021-2027).
                 The Parties wish to specify or supplement binding commitments among themselves in addition to the
                 provisions of the specific Grant Agreement to be signed by the Beneficiaries and the Granting Authority
-                (hereinafter "Grant Agreement").
+                (hereinafter “Grant Agreement”).
                 The Parties are aware that this Consortium Agreement is based upon the DESCA model consortium
                 agreement.
                 NOW, THEREFORE, IT IS HEREBY AGREED AS FOLLOWS:
@@ -133,21 +133,21 @@ Version DESCA HE 2.0, February 2024
 
                      Additional Definitions
 
-                "Associated Partner"
+                “Associated Partner”
                 Entity which participates in the action, but without the right to charge costs or claim contributions.
                 Associated Partner receives funding from its national funding agency.
-                "Consortium Body"
+                “Consortium Body”
                 Consortium Body means any management body described in Section 6.1 of this Consortium Agreement.
-                "Consortium Plan"
+                “Consortium Plan”
 
                 Consortium Plan means the Description of the Action and the related agreed budget as first defined in the
                 Grant Agreement and which may be updated by the General Assembly.
-                "Defaulting Party"
+                “Defaulting Party”
                 Defaulting Party means a Party which the General Assembly has declared to be in breach of this
                 Consortium Agreement and/or the Grant Agreement as specified in Section 4.2 of this Consortium
                 Agreement.
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  4 / 49
@@ -155,11 +155,11 @@ Version DESCA HE 2.0, February 2024
 
                                                                      SuRE Consortium Agreement, final version, 17.06.2024
 
-                "Granting Authority"
+                “Granting Authority”
 
                 Granting Authority means the body awarding the grant for the Project.
 
-                "Needed"
+                “Needed”
 
                 Needed means:
 
@@ -174,7 +174,7 @@ Version DESCA HE 2.0, February 2024
                 Access Rights are Needed if, without the grant of such Access Rights, the Exploitation of own Results
                 would be technically or legally impossible.
 
-                "Software"
+                “Software”
 
                 Software means sequences of instructions to carry out a process in, or convertible into, a form
                 executable by a computer and fixed in any tangible medium of expression.
@@ -206,7 +206,7 @@ Version DESCA HE 2.0, February 2024
                 obligations undertaken by the Parties under the Grant Agreement and under this Consortium
                 Agreement.
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  5 / 49
@@ -219,18 +219,18 @@ Version DESCA HE 2.0, February 2024
 
                 If
 
-                       the Grant Agreement is not signed by the Granting Authority or a Beneficiary, or
-                       the Grant Agreement is terminated, or
-                       a Beneficiary's participation in the Grant Agreement is terminated,
+                      - the Grant Agreement is not signed by the Granting Authority or a Beneficiary, or
+                      - the Grant Agreement is terminated, or
+                      - a Beneficiary’s participation in the Grant Agreement is terminated,
 
                 this Consortium Agreement shall automatically terminate in respect of the Party/ies concerned, subject
                 to the provisions surviving the expiration or termination under Section 3.3 of this Consortium Agreement.
 
-                If a Beneficiary's participation to this Consortium Agreement is terminated due to the Grant Agreement
+                If a Beneficiary’s participation to this Consortium Agreement is terminated due to the Grant Agreement
                 not being signed, no Party, neither the parties staying or the party leaving, shall be able to claim any
                 further costs or damages under this Consortium Agreement.
 
-                If an Associated Partner�s participation in the Project is terminated, its participation in this Consortium
+                If an Associated Partner´s participation in the Project is terminated, its participation in this Consortium
                 Agreement may be terminated subject to the provisions surviving the expiration or termination under
                 this Consortium Agreement (Section 4.5 and Section 3.3).
 
@@ -264,7 +264,7 @@ Version DESCA HE 2.0, February 2024
                 Each Party shall take reasonable measures to ensure the accuracy of any information or materials it
                 supplies to the other Parties.
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  6 / 49
@@ -294,7 +294,7 @@ Involvement of third parties
 
 A Party that enters into a subcontract or otherwise involves third parties (including but not limited to
 Affiliated Entities or other Participants) in the Project remains responsible for carrying out its relevant
-part of the Project and for such third party's compliance with the provisions of this Consortium
+part of the Project and for such third party’s compliance with the provisions of this Consortium
 Agreement and of the Grant Agreement. Such Party has to ensure that the involvement of third parties
 does not affect the rights and obligations of the other Parties under this Consortium Agreement and the
 Grant Agreement.
@@ -323,7 +323,7 @@ signed Grant Agreement and information on any amendments with the Associated Par
 The Associated Partner(s) hereby commit(s) to implement the Project tasks attributed to it/them in Annex
 1 of the Grant Agreement.
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            7 / 49
@@ -355,7 +355,7 @@ and after the implementation of the Project.
 
 Furthermore, the Associated Partner(s) hereby explicitly agree to cooperate with and grant access to
 bodies according to Article 25 of the Grant Agreement (the Granting Authority, the European Anti-Fraud
-Office (OLAF), the European Public Prosecutor's Office (EPPO), the European Court of Auditors (ECA)),
+Office (OLAF), the European Public Prosecutor’s Office (EPPO), the European Court of Auditors (ECA)),
 so that these bodies can carry out checks, reviews, audits and investigations also towards the
 Associated Partner(s).
 
@@ -368,9 +368,9 @@ occurring to the other Parties for performing this Associated Partners tasks and
 efforts necessary to implement the Project.
 
 Moreover, an Associated Partner is obliged to indemnify the other Parties for any claim of the Granting
-Authority against them, caused by this Associated Partner�s actions or omissions during Grant
+Authority against them, caused by this Associated Partner´s actions or omissions during Grant
 Agreement preparation, Project implementation or after Project end. Regarding such claims the
-Associated Partner�s special liability is limited to once the amount of its total budget as indicated in
+Associated Partner´s special liability is limited to once the amount of its total budget as indicated in
 Annex 1 of the Grant Agreement.
 
 Should the Associated Partner(s) be obliged to sign a separate agreement concerning its funding for
@@ -384,7 +384,7 @@ No warranties
 In respect of any information or materials (incl. Results and Background) supplied by one Party to another
 under the Project, no warranty or representation of any kind is made, given or implied as to the
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            8 / 49
@@ -397,10 +397,10 @@ Version DESCA HE 2.0, February 2024
 
                 Therefore,
 
-                       the recipient Party shall in all cases be entirely and solely liable for the use to which it puts such
+                      - the recipient Party shall in all cases be entirely and solely liable for the use to which it puts such
                            information and materials, and
 
-                       no Party granting Access Rights shall be liable in case of infringement of proprietary rights of a
+                      - no Party granting Access Rights shall be liable in case of infringement of proprietary rights of a
                            third party resulting from any other Party (or its entities under the same control) exercising its
                            Access Rights.
 
@@ -409,19 +409,19 @@ Version DESCA HE 2.0, February 2024
                 No Party shall be responsible to any other Party for any indirect or consequential loss or similar damage
                 such as, but not limited to, loss of profit, loss of revenue or loss of contracts.
 
-                A Party's aggregate liability towards the other Parties collectively shall be limited to once the
-                Beneficiary's share of the total costs of the Project as identified in Annex 2 of the Grant Agreement, and
+                A Party’s aggregate liability towards the other Parties collectively shall be limited to once the
+                Beneficiary’s share of the total costs of the Project as identified in Annex 2 of the Grant Agreement, and
                 in case of Associated Partners shall be limited to once the amount of its total budget. For the Associated
-                Partner Compaz this constitutes  568 125,00.
+                Partner Compaz this constitutes € 568 125,00.
 
-                A Party's liability shall not be limited under either of the two foregoing paragraphs to the extent such
+                A Party’s liability shall not be limited under either of the two foregoing paragraphs to the extent such
                 damage was caused by a wilful act or gross negligence or to the extent that such limitation is not
                 permitted by law.
 
                      Damage caused to third parties
 
                 Each Party shall be solely liable for any loss, damage or injury to third parties resulting from the
-                performance of the said Party's obligations by it or on its behalf under this Consortium Agreement or
+                performance of the said Party’s obligations by it or on its behalf under this Consortium Agreement or
                 from its use of Results or Background.
 
                      Force Majeure
@@ -445,7 +445,7 @@ Version DESCA HE 2.0, February 2024
                 consequences of such restriction for the Project are not overcome within 6 weeks after such notice, the
                 transfer of tasks - if any - shall be decided by the General Assembly.
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  9 / 49
@@ -468,7 +468,7 @@ Version DESCA HE 2.0, February 2024
                      Members of the General Assembly
 
                 The General Assembly shall consist of one representative of each Party (hereinafter referred to as
-                "Member").
+                “Member”).
 
                 Each Member shall be deemed to be duly authorised to deliberate, negotiate and decide on all matters
                 listed in Section 6.3.7 of this Consortium Agreement.
@@ -501,11 +501,11 @@ Version DESCA HE 2.0, February 2024
 
                 Any Member:
 
-                       should be present or represented at any meeting;
-                       may appoint a substitute or a proxy to attend and vote at any meeting;
-                       and shall participate in a cooperative manner in the meetings.
+                      - should be present or represented at any meeting;
+                      - may appoint a substitute or a proxy to attend and vote at any meeting;
+                      - and shall participate in a cooperative manner in the meetings.
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  10 / 49
@@ -566,7 +566,7 @@ The Coordinator shall inform all the Members of the outcome of the vote.
 A veto according to Section 6.3.5 may be submitted up to 15 calendar days after receipt of this
 information.
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            11 / 49
@@ -626,7 +626,7 @@ minutes of the meeting.
 When a decision has been taken without a meeting a Party may veto such decision within 15 calendar
 days after receipt of the written notice by the chairperson of the outcome of the vote.
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            12 / 49
@@ -676,17 +676,17 @@ Version DESCA HE 2.0, February 2024
 
                 Content, finances and intellectual property rights
 
-                       Proposals for changes to Annexes 1 and 2 of the Grant Agreement to be agreed by the Granting
+                      - Proposals for changes to Annexes 1 and 2 of the Grant Agreement to be agreed by the Granting
                            Authority
 
-                       Changes to the Consortium Plan
-                       Approval of modifications or withdrawal of Background in Attachment 1 (Background Included)
-                       Additions to Attachment 3 (List of Third Parties for simplified transfer according to Section 8.3.2)
-                       Additions to Attachment 4 (Identified entities under the same control)
+                      - Changes to the Consortium Plan
+                      - Approval of modifications or withdrawal of Background in Attachment 1 (Background Included)
+                      - Additions to Attachment 3 (List of Third Parties for simplified transfer according to Section 8.3.2)
+                      - Additions to Attachment 4 (Identified entities under the same control)
 
                 Evolution of the consortium
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  13 / 49
@@ -694,25 +694,25 @@ Version DESCA HE 2.0, February 2024
 
                                                                      SuRE Consortium Agreement, final version, 17.06.2024
 
-                       Entry of a new Party to the Project and approval of the settlement on the conditions of the
+                      - Entry of a new Party to the Project and approval of the settlement on the conditions of the
                            accession of such a new Party
 
-                       Withdrawal of a Party from the Project and the approval of the settlement on the conditions of
+                      - Withdrawal of a Party from the Project and the approval of the settlement on the conditions of
                            the withdrawal
 
-                       Proposal to the Granting Authority for a change of the Coordinator
-                       Proposal to the Granting Authority for suspension of all or part of the Project
-                       Proposal to the Granting Authority for termination of the Project and the Consortium Agreement
+                      - Proposal to the Granting Authority for a change of the Coordinator
+                      - Proposal to the Granting Authority for suspension of all or part of the Project
+                      - Proposal to the Granting Authority for termination of the Project and the Consortium Agreement
 
                 Breach, defaulting party status and litigation
 
-                       Identification of a breach by a Party of its obligations under this Consortium Agreement or the
+                      - Identification of a breach by a Party of its obligations under this Consortium Agreement or the
                            Grant Agreement
 
-                       Declaration of a Party to be a Defaulting Party
-                       Remedies to be performed by a Defaulting Party
-                       Termination of a Defaulting Party's participation in the consortium and measures relating thereto
-                       Steps to be taken for litigation purposes and the coverage of litigation costs in case of joint
+                      - Declaration of a Party to be a Defaulting Party
+                      - Remedies to be performed by a Defaulting Party
+                      - Termination of a Defaulting Party’s participation in the consortium and measures relating thereto
+                      - Steps to be taken for litigation purposes and the coverage of litigation costs in case of joint
 
                            claims of the parties of the consortium against a Party (e.g. Section 4.2, Section 7.1.4)
 
@@ -720,7 +720,7 @@ Version DESCA HE 2.0, February 2024
 
                 On the basis of the Grant Agreement, the appointment, if necessary, of:
 
-                       Advisory Board Members
+                      - Advisory Board Members
 
                 In the case of abolished tasks as a result of a decision of the General Assembly, Members shall
                 rearrange the tasks of the Parties concerned. Such rearrangement shall take into consideration any
@@ -737,21 +737,21 @@ Version DESCA HE 2.0, February 2024
 
                 In particular, the Coordinator shall be responsible for:
 
-                       monitoring compliance by the Parties with their obligations under this Consortium Agreement
+                      - monitoring compliance by the Parties with their obligations under this Consortium Agreement
                            and the Grant Agreement
 
-                       keeping the address list of Members and other contact persons updated and available
-                       collecting, reviewing to verify consistency and submitting reports, other deliverables (including
+                      - keeping the address list of Members and other contact persons updated and available
+                      - collecting, reviewing to verify consistency and submitting reports, other deliverables (including
 
                            financial statements and related certification) and specific requested documents to the Granting
                            Authority
-                       preparing the meetings, proposing decisions and preparing the agenda of General Assembly
+                      - preparing the meetings, proposing decisions and preparing the agenda of General Assembly
                            meetings, chairing the meetings, preparing the minutes of the meetings and monitoring the
                            implementation of decisions taken at meetings
-                       transmitting promptly documents and information connected with the Project to any other Party
+                      - transmitting promptly documents and information connected with the Project to any other Party
                            concerned
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  14 / 49
@@ -759,17 +759,17 @@ Version DESCA HE 2.0, February 2024
 
                                                                      SuRE Consortium Agreement, final version, 17.06.2024
 
-                       administering the financial contribution of the Granting Authority and fulfilling the financial tasks
+                      - administering the financial contribution of the Granting Authority and fulfilling the financial tasks
                            described in Section 7.2
 
-                       providing, upon request, the Parties with official copies or originals of documents that are in the
+                      - providing, upon request, the Parties with official copies or originals of documents that are in the
                            sole possession of the Coordinator when such copies or originals are necessary for the Parties
                            to present claims
 
-                       providing a copy of the Grant Agreemen and its Annexes to the Associated Partners.
+                      - providing a copy of the Grant Agreemen and its Annexes to the Associated Partners.
 
                 If one or more of the Parties is late in submission of any Project deliverable, the Coordinator may
-                nevertheless submit the other Parties' Project deliverables and all other documents required by the
+                nevertheless submit the other Parties’ Project deliverables and all other documents required by the
                 Grant Agreement to the Granting Authority in time.
 
                 6.4.3
@@ -810,7 +810,7 @@ Version DESCA HE 2.0, February 2024
 
                 Section 7 of the Consortium Agreement does not apply to Associated Partners.
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  15 / 49
@@ -822,9 +822,9 @@ Version DESCA HE 2.0, February 2024
 The financial contribution of the Granting Authority to the Project shall be distributed by the Coordinator
 according to:
 
-      the Consortium Plan
-      the approval of reports by the Granting Authority, and
-      the provisions of payment in Section 7.2.
+     - the Consortium Plan
+     - the approval of reports by the Granting Authority, and
+     - the provisions of payment in Section 7.2.
 
 A Beneficiary shall be funded only for its tasks carried out in accordance with the Consortium Plan.
 
@@ -838,7 +838,7 @@ shall be in any way liable or responsible for such justification of costs toward
 7.1.3 Funding Principles
 
 A Beneficiary that spends less than its allocated share of the budget as set out in the Consortium Plan
-or � in case of reimbursement via unit costs - implements less units than foreseen in the Consortium
+or – in case of reimbursement via unit costs - implements less units than foreseen in the Consortium
 Plan will be funded in accordance with its units/actual duly justified eligible costs only.
 
 A Beneficiary that spends more than its allocated share of the budget as set out in the Consortium Plan
@@ -868,9 +868,9 @@ against the breaching Beneficiary according to Section 6.3.7.
 
 In case a Beneficiary earns any revenue that is deductible from the total funding as set out in the
 Consortium Plan, the deduction is only directed toward the Beneficiary earning such revenue. The other
-Beneficiaries' financial share of the budget shall not be affected by one Beneficiary's revenue. In case
+Beneficiaries’ financial share of the budget shall not be affected by one Beneficiary’s revenue. In case
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            16 / 49
@@ -887,7 +887,7 @@ the amount of contribution accepted by the Granting Authority.
 
 In addition, a Beneficiary declared to be a Defaulting Party shall, within the limits specified in Section
 5.2 of this Consortium Agreement, bear any reasonable and justifiable additional costs occurring to the
-other Beneficiaries in order to perform the leaving Beneficiary�s task and necessary additional efforts
+other Beneficiaries in order to perform the leaving Beneficiary´s task and necessary additional efforts
 to fulfil them as a consequence of the Beneficiary leaving the consortium. The General Assembly should
 agree on a procedure regarding additional costs which are not covered by the Defaulting Party or the
 Mutual Insurance Mechanism.
@@ -898,13 +898,13 @@ Payments
 
 In particular, the Coordinator shall:
 
- notify the Beneficiary concerned promptly of the date and composition of the amount transferred
+- notify the Beneficiary concerned promptly of the date and composition of the amount transferred
      to its bank account, giving the relevant references
 
- perform diligently its tasks in the proper administration of any funds and in maintaining financial
+- perform diligently its tasks in the proper administration of any funds and in maintaining financial
      accounts
 
- undertake to keep the Granting Authority's financial contribution to the Project separated from
+- undertake to keep the Granting Authority’s financial contribution to the Project separated from
      its normal business accounts, its own assets and property, except if the Coordinator is a Public
      Body or is not entitled to do so due to statutory legislation.
 
@@ -932,7 +932,7 @@ Defaulting Party except the costs already claimed by the Defaulting Party and ac
 Authority. The Coordinator is equally entitled to withhold payments to a Beneficiary when this is
 suggested by or agreed with the Granting Authority.
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            17 / 49
@@ -965,11 +965,11 @@ Version DESCA HE 2.0, February 2024
 
                 Unless otherwise agreed:
 
-                       each of the joint owners shall be entitled to use their jointly owned Results for non-commercial
+                      - each of the joint owners shall be entitled to use their jointly owned Results for non-commercial
                            research and teaching activities on a royalty-free basis, and without requiring the prior consent
                            of the other joint owner(s).
 
-                       each of the joint owners shall be entitled to otherwise Exploit the jointly owned Results and to
+                      - each of the joint owners shall be entitled to otherwise Exploit the jointly owned Results and to
                            grant non-exclusive licenses to third parties (without any right to sub-license), if the other joint
                            owners are given: (a) at least 45 calendar days advance notice; and (b) fair and reasonable
                            compensation.
@@ -982,17 +982,17 @@ Version DESCA HE 2.0, February 2024
 
                 Each Party may transfer ownership of its own Results, including its share in jointly owned Results,
                 following the procedures of the Grant Agreement Article 16.4 and its Annex 5, Section Transfer and
-                licensing of results, sub-section "Transfer of ownership".
+                licensing of results, sub-section “Transfer of ownership”.
 
                 8.3.2
 
                 Each Party may identify specific third parties it intends to transfer the ownership of its Results to in
                 Attachment (3) of this Consortium Agreement. The other Parties hereby waive their right to prior notice
                 and their right to object to such a transfer to listed third parties according to the Grant Agreement Article
-                16.4 and its Annex 5, Section Transfer of licensing of results, sub-section "Transfer of ownership", 3rd
+                16.4 and its Annex 5, Section Transfer of licensing of results, sub-section “Transfer of ownership”, 3rd
                 paragraph.
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  18 / 49
@@ -1052,7 +1052,7 @@ Version DESCA HE 2.0, February 2024
 
                 An objection is justified if
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  19 / 49
@@ -1081,7 +1081,7 @@ Version DESCA HE 2.0, February 2024
                 raises such an objection. After 90 calendar days the publication is permitted, provided that the objections
                 of the objecting Party have been addressed.
 
-                8.4.3 Dissemination of another Party's unpublished Results or Background
+                8.4.3 Dissemination of another Party’s unpublished Results or Background
 
                 A Party shall not include in any dissemination activity another Party's Results or Background without
                 obtaining the owning Party's prior written approval, unless they are already published.
@@ -1111,7 +1111,7 @@ Version DESCA HE 2.0, February 2024
                 Anything not identified in Attachment 1 shall not be the object of Access Right obligations regarding
                 Background.
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  20 / 49
@@ -1152,7 +1152,7 @@ Version DESCA HE 2.0, February 2024
                 the Project shall be granted on a royalty-free basis, unless otherwise agreed for Background in
                 Attachment 1.
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  21 / 49
@@ -1170,19 +1170,19 @@ Version DESCA HE 2.0, February 2024
 
                 9.4.2
 
-                Access Rights to Background if Needed for Exploitation of a Party's own Results, shall be granted on
+                Access Rights to Background if Needed for Exploitation of a Party’s own Results, shall be granted on
                 Fair and Reasonable conditions, unless otherwise agreed in Attachment 1.
 
                 9.4.3
 
                 A request for Access Rights may be made up to twelve months after the end of the Project or, in the
-                case of Section 9.7.2.1.2, after the termination of the requesting Party's participation in the Project.
+                case of Section 9.7.2.1.2, after the termination of the requesting Party’s participation in the Project.
 
                      Access Rights for entities under the same control
 
                 Entities under the same control have Access Rights under the conditions of the Grant Agreement Article
-                16.4 and its Annex 5, Section "Access rights to results and background", sub-section "Access rights for
-                entities under the same control" if they are identified in Attachment 4 (Identified entities under the same
+                16.4 and its Annex 5, Section "Access rights to results and background”, sub-section “Access rights for
+                entities under the same control” if they are identified in Attachment 4 (Identified entities under the same
                 control) to this Consortium Agreement.
 
                 Such Access Rights must be requested by the entity under the same control from the Party that holds
@@ -1210,7 +1210,7 @@ innovation (2022/C 414/01) https://eur-lex.europa.eu/legal-
 content/EN/TXT/?uri=celex%3A52022XC1028%2803%29 especially section 2.2.2. 'Collaboration with
 undertakings'
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                     22 / 49
@@ -1260,16 +1260,16 @@ Version DESCA HE 2.0, February 2024
                 For the avoidance of doubt, the general provisions for Access Rights provided for in this Section 9 are
                 applicable also to Software.
 
-                Parties' Access Rights to Software do not include any right to receive source code or object code ported
+                Parties’ Access Rights to Software do not include any right to receive source code or object code ported
                 to a certain hardware platform or any right to receive respective Software documentation in any
                 particular form or detail, but only as available from the Party granting the Access Rights.
 
            10 Non-disclosure of information
 
 All information in whatever form or mode of communication, which is disclosed by a Party (the
-"Disclosing Party") to any other Party (the "Recipient") in connection with the Project during its
+“Disclosing Party”) to any other Party (the “Recipient”) in connection with the Project during its
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  23 / 49
@@ -1277,20 +1277,20 @@ Version DESCA HE 2.0, February 2024
 
                                                                      SuRE Consortium Agreement, final version, 17.06.2024
 
-                implementation and which has been explicitly marked as "confidential" or "sensitive" at the time of
+                implementation and which has been explicitly marked as “confidential” or “sensitive” at the time of
                 disclosure, or when disclosed orally has been identified as confidential at the time of disclosure and has
                 been confirmed and designated in writing within 15 calendar days from oral disclosure at the latest as
-                confidential information by the Disclosing Party, is "Confidential Information".
+                confidential information by the Disclosing Party, is “Confidential Information”.
 
 The Recipient hereby undertakes in addition and without prejudice to any commitment on non-disclosure
 under the Grant Agreement, for a period of 5 years after the final payment of the Granting Authority:
 
-      not to use Confidential Information otherwise than for the purpose for which it was disclosed;
-      not to disclose Confidential Information without the prior written consent by the Disclosing Party;
-      to ensure that internal distribution of Confidential Information by a Recipient shall take place on
+     - not to use Confidential Information otherwise than for the purpose for which it was disclosed;
+     - not to disclose Confidential Information without the prior written consent by the Disclosing Party;
+     - to ensure that internal distribution of Confidential Information by a Recipient shall take place on
 
           a strict need-to-know basis; and
-      to return to the Disclosing Party, or destroy, on request all Confidential Information that has
+     - to return to the Disclosing Party, or destroy, on request all Confidential Information that has
 
           been disclosed to the Recipient including all copies thereof and to delete all information stored
           in a machine-readable form to the extent practically possible. The Recipient may keep a copy
@@ -1307,29 +1307,29 @@ relationship with the employee or third party.
 The above shall not apply for disclosure or use of Confidential Information, if and in so far as the
 Recipient can show that:
 
-      the Confidential Information has become or becomes publicly available by means other than a
-          breach of the Recipient's confidentiality obligations;
+     - the Confidential Information has become or becomes publicly available by means other than a
+          breach of the Recipient’s confidentiality obligations;
 
-      the Disclosing Party subsequently informs the Recipient that the Confidential Information is no
+     - the Disclosing Party subsequently informs the Recipient that the Confidential Information is no
           longer confidential;
 
-      the Confidential Information is communicated to the Recipient without any obligation of
+     - the Confidential Information is communicated to the Recipient without any obligation of
           confidentiality by a third party who is to the best knowledge of the Recipient in lawful possession
           thereof and under no obligation of confidentiality to the Disclosing Party;
 
-      the disclosure or communication of the Confidential Information is foreseen by provisions of the
+     - the disclosure or communication of the Confidential Information is foreseen by provisions of the
           Grant Agreement;
 
-      the Confidential Information, at any time, was developed by the Recipient completely
+     - the Confidential Information, at any time, was developed by the Recipient completely
           independently of any such disclosure by the Disclosing Party;
 
-      the Confidential Information was already known to the Recipient prior to disclosure, or
-      the Recipient is required to disclose the Confidential Information in order to comply with
+     - the Confidential Information was already known to the Recipient prior to disclosure, or
+     - the Recipient is required to disclose the Confidential Information in order to comply with
 
           applicable laws or regulations or with a court or administrative order, subject to the provision
           Section 10.7 hereunder.
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  24 / 49
@@ -1348,8 +1348,8 @@ If any Recipient becomes aware that it will be required, or is likely to be requ
 Information in order to comply with applicable laws or regulations or with a court or administrative order,
 it shall, to the extent it is lawfully able to do so, prior to any such disclosure.
 
-      notify the Disclosing Party, and
-      comply with the Disclosing Party's reasonable instructions to protect the confidentiality of the
+     - notify the Disclosing Party, and
+     - comply with the Disclosing Party’s reasonable instructions to protect the confidentiality of the
 
           information.
 
@@ -1359,10 +1359,10 @@ it shall, to the extent it is lawfully able to do so, prior to any such disclosu
 
 This Consortium Agreement consists of this core text and:
 
-      Attachment 1 (Background included)
-      Attachment 2 (Accession document)
-      Attachment 3 (List of third parties for simplified transfer according to Section 8.3.2)
-      Attachment 4 (Identified entities under the same control)
+     - Attachment 1 (Background included)
+     - Attachment 2 (Accession document)
+     - Attachment 3 (List of third parties for simplified transfer according to Section 8.3.2)
+     - Attachment 4 (Identified entities under the same control)
 
 In case the terms of this Consortium Agreement are in conflict with the terms of the Grant Agreement,
 the terms of the latter shall prevail. In case of conflicts between the attachments and the core text of this
@@ -1380,7 +1380,7 @@ declarations on behalf of any other Party or of the consortium. Nothing in this 
 shall be deemed to constitute a joint venture, agency, partnership, interest grouping or any other kind
 of formal business grouping or entity between the Parties.
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            25 / 49
@@ -1411,7 +1411,7 @@ communication such as e-mail with acknowledgement of receipt.
 
 Except as set out in Section 8.3, no rights or obligations of the Parties arising from this Consortium
 Agreement may be assigned or transferred, in whole or in part, to any third party without the other
-Parties' prior formal approval.
+Parties’ prior formal approval.
 
 Amendments and modifications to the text of this Consortium Agreement not explicitly listed in Section
 6.3.7 (SP) require a separate written agreement to be signed between all Parties.
@@ -1439,7 +1439,7 @@ Any dispute, controversy or claim arising under, out of or relating to this cont
 amendments of this contract, including, without limitation, its formation, validity, binding effect,
 interpretation, performance, breach or termination, as well as non-contractual claims, shall be submitted
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            26 / 49
@@ -1477,7 +1477,7 @@ Version DESCA HE 2.0, February 2024
                 considered as an original signature for all purposes and shall have the same force and effect as an
                 original signature.
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  27 / 49
@@ -1492,7 +1492,7 @@ Version DESCA HE 2.0, February 2024
                 Title(s) CEO
                 Date 04 July 2024 | 10:56:44 CEST
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            28 / 49
@@ -1507,7 +1507,7 @@ Version DESCA HE 2.0, February 2024
                 Title(s) R&D Hydrelio Manager Deputy
                 Date 04 juillet 2024 | 06:25:05 PDT
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            29 / 49
@@ -1522,7 +1522,7 @@ Name(s)       Harold Meurisse
 Title(s)      European Director
 Date          15 juillet 2024 | 01:43:04 PDT
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            30 / 49
@@ -1537,7 +1537,7 @@ Version DESCA HE 2.0, February 2024
                 Title(s) PM
                 Date 04. Juli 2024 | 10:55:55 MESZ
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            31 / 49
@@ -1552,7 +1552,7 @@ Version DESCA HE 2.0, February 2024
                 Title(s) managing director
                 Date 23. Juli 2024 | 18:46:54 MESZ
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            32 / 49
@@ -1567,7 +1567,7 @@ Name(s) Alessandra Toschi            Lorenzo Palombi
 Title(s) Director                    Director
 Date 27 agosto 2024 | 14:19:31 CEST  08 July 2024 | 12:41:57 CEST
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            33 / 49
@@ -1584,7 +1584,7 @@ Title(s)      CEO                           27 August 2024 | 15:21:01 CEST
 
 Date          04 juli 2024 | 16:51:31 CEST
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            34 / 49
@@ -1600,7 +1600,7 @@ Name(s) Eirik Rosvold Larsen
 Title(s)  CFO
 Date      08 July 2024 | 10:00:23 CEST
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            35 / 49
@@ -1611,11 +1611,11 @@ Version DESCA HE 2.0, February 2024
 
                 Signature(s)
 
-                Name(s) Skirmant Balezentien
+                Name(s) Skirmantė Baležentienė
                 Title(s) CEO
                 Date 23 July 2024 | 09:36:47 CEST
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            36 / 49
@@ -1630,7 +1630,7 @@ Version DESCA HE 2.0, February 2024
                 Title(s) Drs RA
                 Date 05 July 2024 | 09:50:44 CEST
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            37 / 49
@@ -1645,7 +1645,7 @@ Name(s) Ekaterina Dibutsch            Ulf Johann
 Title(s) Legal Counsel                Head of Team Legal Affairs
 Date 21. August 2024 | 16:45:15 MESZ  21. August 2024 | 16:47:28 MESZ
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            38 / 49
@@ -1660,7 +1660,7 @@ Version DESCA HE 2.0, February 2024
                 Title(s): Director
                 Date: 10 juli 2024 | 16:34:38 CEST
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            39 / 49
@@ -1675,7 +1675,7 @@ Version DESCA HE 2.0, February 2024
                 Title(s)Director
                 Date 20 August 2024 | 07:11:14 CEST
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            40 / 49
@@ -1688,9 +1688,9 @@ Signature(s)
 
 Name(s)       Laure-Emmanuelle Perret       Raphael Pizzera
 Title(s)      Co-Founder                    Co-Founder and creative director
-Date          12 ao�t 2024 | 12:18:24 CEST  02 ao�t 2024 | 12:29:27 CEST
+Date          12 août 2024 | 12:18:24 CEST  02 août 2024 | 12:29:27 CEST
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            41 / 49
@@ -1699,8 +1699,8 @@ Version DESCA HE 2.0, February 2024
 
 Attachment 1: Background included
 
-According to the Grant Agreement (Article 16.1) Background is defined as "data, know-how or
-information (...) that is (...) needed to implement the Action or exploit the results". Because of this need,
+According to the Grant Agreement (Article 16.1) Background is defined as “data, know-how or
+information (…) that is (…) needed to implement the Action or exploit the results”. Because of this need,
 Access Rights have to be granted in principle, but Parties must identify and agree amongst them on the
 Background for the Project. This is the purpose of this attachment.
 
@@ -1718,15 +1718,15 @@ Describe Background              Specific restrictions and/or   Specific restric
 
                                  and its Annex 5, Section       Agreement and its Annex 5,
 
-                                 "Access rights to results and  Section "Access rights to
+                                 “Access rights to results and  Section “Access rights to
 
-                                 background",  sub-section      results and background",
+                                 background”,  sub-section      results and background”,
 
-                                 "Access rights to background   sub-section "Access rights
+                                 “Access rights to background   sub-section “Access rights
 
-                                 and results for implementing   for exploiting the results")
+                                 and results for implementing   for exploiting the results”)
 
-                                 the Action")
+                                 the Action”)
 
 IFEs existing numerical tools                                   The right to access the
 for analysis of PV systems will                                 Background of IFE outside the
@@ -1754,7 +1754,7 @@ structures under various                                        Consortium Agree
 loading situations                                              be granted on basis of a
                                                                 license agreement to be
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                                  42 / 49
@@ -1784,10 +1784,10 @@ PARTY 2
 
 As to Ciel et Terre International, it is agreed between the Parties that, to the best of their knowledge, No
 data, know-how or information of Ciel et Terre Internatioal is Needed by another Party for
-implementation of the Project (Article 16.1 and its Annex 5 Grant Agreement, Section "Access rights to
-results and background", sub-section "Access rights to background and results for implementing the
-action") or Exploitation of that other Party's Results (Article 16.1 and its Annex 5 Grant Agreement,
-Section "Access rights to results and background", sub-section "Access rights for exploiting the results").
+implementation of the Project (Article 16.1 and its Annex 5 Grant Agreement, Section “Access rights to
+results and background”, sub-section “Access rights to background and results for implementing the
+action”) or Exploitation of that other Party’s Results (Article 16.1 and its Annex 5 Grant Agreement,
+Section “Access rights to results and background”, sub-section “Access rights for exploiting the results”).
 
 This represents the status at the time of signature of this Consortium Agreement.
 
@@ -1795,10 +1795,10 @@ PARTY 2a
 
 As to the Affiliated Entity Laketricity, it is agreed between the Parties that, to the best of their knowledge,
 no data, know-how or information of Laketricity is Needed by another Party for implementation of the
-Project (Article 16.1 and its Annex 5 Grant Agreement, Section "Access rights to results and
-background", sub-section "Access rights to background and results for implementing the action") or
-Exploitation of that other Party's Results (Article 16.1 and its Annex 5 Grant Agreement, Section "Access
-rights to results and background", sub-section "Access rights for exploiting the results").
+Project (Article 16.1 and its Annex 5 Grant Agreement, Section “Access rights to results and
+background”, sub-section “Access rights to background and results for implementing the action”) or
+Exploitation of that other Party’s Results (Article 16.1 and its Annex 5 Grant Agreement, Section “Access
+rights to results and background”, sub-section “Access rights for exploiting the results”).
 
 This represents the status at the time of signature of this Consortium Agreement.
 
@@ -1806,9 +1806,9 @@ PARTY 3
 
 As to Zimmermann PV-Stahlbau GmbH & CO. KG, it is agreed between the Parties that, to the best of
 their knowledge, no data, know-how or information of Zimmermann PV-Stahlbau is Needed by another
-Party for implementation of the Project (Article 16.1 and its Annex 5 Grant Agreement, Section "Access
+Party for implementation of the Project (Article 16.1 and its Annex 5 Grant Agreement, Section “Access
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            43 / 49
@@ -1816,19 +1816,19 @@ Version DESCA HE 2.0, February 2024
 
                                                                      SuRE Consortium Agreement, final version, 17.06.2024
 
-                rights to results and background", sub-section "Access rights to background and results for implementing
-                the action") or Exploitation of that other Party's Results (Article 16.1 and its Annex 5 Grant Agreement,
-                Section "Access rights to results and background", sub-section "Access rights for exploiting the results").
+                rights to results and background”, sub-section “Access rights to background and results for implementing
+                the action”) or Exploitation of that other Party’s Results (Article 16.1 and its Annex 5 Grant Agreement,
+                Section “Access rights to results and background”, sub-section “Access rights for exploiting the results”).
                 This represents the status at the time of signature of this Consortium Agreement.
 
 PARTY 4
 
 As to BayWa r.e. Solar Projects GmbH, it is agreed between the Parties that, to the best of their
 knowledge, no data, know-how or information of BayWa r.e. Solar Projects GmbH is Needed by another
-Party for implementation of the Project (Article 16.1 and its Annex 5 Grant Agreement, Section "Access
-rights to results and background", sub-section "Access rights to background and results for implementing
-the action") or Exploitation of that other Party's Results (Article 16.1 and its Annex 5 Grant Agreement,
-Section "Access rights to results and background", sub-section "Access rights for exploiting the results").
+Party for implementation of the Project (Article 16.1 and its Annex 5 Grant Agreement, Section “Access
+rights to results and background”, sub-section “Access rights to background and results for implementing
+the action”) or Exploitation of that other Party’s Results (Article 16.1 and its Annex 5 Grant Agreement,
+Section “Access rights to results and background”, sub-section “Access rights for exploiting the results”).
 
 This represents the status at the time of signature of this Consortium Agreement.
 
@@ -1836,10 +1836,10 @@ PARTY 4a
 
 As to Affiliated Entity BAYWA RE PROGETTI SRL, it is agreed between the Parties that, to the best of
 their knowledge no data, know-how or information of BAYWA RE PROGETTI SRL is Needed by another
-Party for implementation of the Project (Article 16.1 and its Annex 5 Grant Agreement, Section "Access
-rights to results and background", sub-section "Access rights to background and results for implementing
-the action") or Exploitation of that other Party's Results (Article 16.1 and its Annex 5 Grant Agreement,
-Section "Access rights to results and background", sub-section "Access rights for exploiting the results").
+Party for implementation of the Project (Article 16.1 and its Annex 5 Grant Agreement, Section “Access
+rights to results and background”, sub-section “Access rights to background and results for implementing
+the action”) or Exploitation of that other Party’s Results (Article 16.1 and its Annex 5 Grant Agreement,
+Section “Access rights to results and background”, sub-section “Access rights for exploiting the results”).
 
 This represents the status at the time of signature of this Consortium Agreement.
 
@@ -1847,10 +1847,10 @@ PARTY 4b
 
 As to Affiliated Entity GROENLEVEN BV, it is agreed between the Parties that, to the best of their
 knowledge, no data, know-how or information of GROENLEVEN BV is Needed by another Party for
-implementation of the Project (Article 16.1 and its Annex 5 Grant Agreement, Section "Access rights to
-results and background", sub-section "Access rights to background and results for implementing the
-action") or Exploitation of that other Party's Results (Article 16.1 and its Annex 5 Grant Agreement,
-Section "Access rights to results and background", sub-section "Access rights for exploiting the results").
+implementation of the Project (Article 16.1 and its Annex 5 Grant Agreement, Section “Access rights to
+results and background”, sub-section “Access rights to background and results for implementing the
+action”) or Exploitation of that other Party’s Results (Article 16.1 and its Annex 5 Grant Agreement,
+Section “Access rights to results and background”, sub-section “Access rights for exploiting the results”).
 
 This represents the status at the time of signature of this Consortium Agreement.
 
@@ -1858,12 +1858,12 @@ PARTY 5
 
 As to Sunlit Sea AS, it is agreed between the Parties that, to the best of their knowledge, no data, know-
 how or information of Sunlit Sea AS is Needed by another Party for implementation of the Project (Article
-16.1 and its Annex 5 Grant Agreement, Section "Access rights to results and background", sub-section
-"Access rights to background and results for implementing the action") or Exploitation of that other
-Party's Results (Article 16.1 and its Annex 5 Grant Agreement, Section "Access rights to results and
-background", sub-section "Access rights for exploiting the results").
+16.1 and its Annex 5 Grant Agreement, Section “Access rights to results and background”, sub-section
+“Access rights to background and results for implementing the action”) or Exploitation of that other
+Party’s Results (Article 16.1 and its Annex 5 Grant Agreement, Section “Access rights to results and
+background”, sub-section “Access rights for exploiting the results”).
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  44 / 49
@@ -1876,10 +1876,10 @@ PARTY 6
 
 As to UAB Metsolar, it is agreed between the Parties that, to the best of their knowledge, No data, know-
 how or information of UAB Metsolar is Needed by another Party for implementation of the Project (Article
-16.1 and its Annex 5 Grant Agreement, Section "Access rights to results and background", sub-section
-"Access rights to background and results for implementing the action") or Exploitation of that other
-Party's Results (Article 16.1 and its Annex 5 Grant Agreement, Section "Access rights to results and
-background", sub-section "Access rights for exploiting the results").
+16.1 and its Annex 5 Grant Agreement, Section “Access rights to results and background”, sub-section
+“Access rights to background and results for implementing the action”) or Exploitation of that other
+Party’s Results (Article 16.1 and its Annex 5 Grant Agreement, Section “Access rights to results and
+background”, sub-section “Access rights for exploiting the results”).
 
 This represents the status at the time of signature of this Consortium Agreement.
 
@@ -1888,10 +1888,10 @@ PARTY 7
 As to Nederlandse organisatie voor toegeoast naturrvwetenschappeljik onderzoek, it is agreed between
 the Parties that, to the best of their knowledge, no data, know-how or information of Nederlandse
 organisatie voor toegeoast naturrvwetenschappeljik onderzoek is Needed by another Party for
-implementation of the Project (Article 16.1 and its Annex 5 Grant Agreement, Section "Access rights to
-results and background", sub-section "Access rights to background and results for implementing the
-action") or Exploitation of that other Party's Results (Article 16.1 and its Annex 5 Grant Agreement,
-Section "Access rights to results and background", sub-section "Access rights for exploiting the results").
+implementation of the Project (Article 16.1 and its Annex 5 Grant Agreement, Section “Access rights to
+results and background”, sub-section “Access rights to background and results for implementing the
+action”) or Exploitation of that other Party’s Results (Article 16.1 and its Annex 5 Grant Agreement,
+Section “Access rights to results and background”, sub-section “Access rights for exploiting the results”).
 
 This represents the status at the time of signature of this Consortium Agreement.
 
@@ -1900,10 +1900,10 @@ PARTY 8
 As to Fraunhofer Gesellschaft zur Forderung der Angewandten Forschung EV, it is agreed between the
 Parties that, to the best of their knowledge, no data, know-how or information of Fraunhofer Gesellschaft
 zur Forderung der Angewandten Forschung EV is Needed by another Party for implementation of the
-Project (Article 16.1 and its Annex 5 Grant Agreement, Section "Access rights to results and
-background", sub-section "Access rights to background and results for implementing the action") or
-Exploitation of that other Party's Results (Article 16.1 and its Annex 5 Grant Agreement, Section "Access
-rights to results and background", sub-section "Access rights for exploiting the results").
+Project (Article 16.1 and its Annex 5 Grant Agreement, Section “Access rights to results and
+background”, sub-section “Access rights to background and results for implementing the action”) or
+Exploitation of that other Party’s Results (Article 16.1 and its Annex 5 Grant Agreement, Section “Access
+rights to results and background”, sub-section “Access rights for exploiting the results”).
 
 This represents the status at the time of signature of this Consortium Agreement.
 
@@ -1911,40 +1911,40 @@ PARTY 9
 
 As to Deltares, it is agreed between the Parties that, to the best of their knowledge, no data, know-how
 or information of Deltares is Needed by another Party for implementation of the Project (Article 16.1 and
-its Annex 5 Grant Agreement, Section "Access rights to results and background", sub-section "Access
-rights to background and results for implementing the action") or Exploitation of that other Party's Results
+its Annex 5 Grant Agreement, Section “Access rights to results and background”, sub-section “Access
+rights to background and results for implementing the action”) or Exploitation of that other Party’s Results
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                                                            45 / 49
 DocuSign Envelope ID: 4E212248-041A-4387-888C-5538605B602E
                                                                      SuRE Consortium Agreement, final version, 17.06.2024
 
-                (Article 16.1 and its Annex 5 Grant Agreement, Section "Access rights to results and background", sub-
-                section "Access rights for exploiting the results").
+                (Article 16.1 and its Annex 5 Grant Agreement, Section “Access rights to results and background”, sub-
+                section “Access rights for exploiting the results”).
                 This represents the status at the time of signature of this Consortium Agreement.
 
                 PARTY 10
                 As to SABIC Global Technologies BV, it is agreed between the Parties that, to the best of their
                 knowledge, no data, know-how or information of SABIC Global Technologies BV is Needed by another
-                Party for implementation of the Project (Article 16.1 and its Annex 5 Grant Agreement, Section "Access
-                rights to results and background", sub-section "Access rights to background and results for implementing
-                the action") or Exploitation of that other Party's Results (Article 16.1 and its Annex 5 Grant Agreement,
-                Section "Access rights to results and background", sub-section "Access rights for exploiting the results").
+                Party for implementation of the Project (Article 16.1 and its Annex 5 Grant Agreement, Section “Access
+                rights to results and background”, sub-section “Access rights to background and results for implementing
+                the action”) or Exploitation of that other Party’s Results (Article 16.1 and its Annex 5 Grant Agreement,
+                Section “Access rights to results and background”, sub-section “Access rights for exploiting the results”).
 
                 This represents the status at the time of signature of this Consortium Agreement.
 
                 PARTY 11
                 As to Association Compaz, it is agreed between the Parties that, to the best of their knowledge, no data,
                 know-how or information of Association Compaz is Needed by another Party for implementation of the
-                Project (Article 16.1 and its Annex 5 Grant Agreement, Section "Access rights to results and
-                background", sub-section "Access rights to background and results for implementing the action") or
-                Exploitation of that other Party's Results (Article 16.1 and its Annex 5 Grant Agreement, Section "Access
-                rights to results and background", sub-section "Access rights for exploiting the results").
+                Project (Article 16.1 and its Annex 5 Grant Agreement, Section “Access rights to results and
+                background”, sub-section “Access rights to background and results for implementing the action”) or
+                Exploitation of that other Party’s Results (Article 16.1 and its Annex 5 Grant Agreement, Section “Access
+                rights to results and background”, sub-section “Access rights for exploiting the results”).
                 This represents the status at the time of signature of this Consortium Agreement.
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  46 / 49
@@ -1955,7 +1955,7 @@ Version DESCA HE 2.0, February 2024
 
                 ACCESSION
                 of a new Party to
-                [Acronym of the Project] Consortium Agreement, version [..., YYYY-MM-DD]
+                [Acronym of the Project] Consortium Agreement, version […, YYYY-MM-DD]
                 [OFFICIAL NAME OF THE NEW PARTY AS IDENTIFIED IN THE Grant Agreement]
                 hereby consents to become a Party to the Consortium Agreement identified above and accepts all the
                 rights and obligations of a Party starting [date].
@@ -1977,7 +1977,7 @@ Version DESCA HE 2.0, February 2024
                 Name(s)
                 Title(s)
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  47 / 49
@@ -1987,7 +1987,7 @@ Version DESCA HE 2.0, February 2024
             Attachment 3: List of third parties for simplified transfer according
                                                  to Section 8.3.2.
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  48 / 49
@@ -1997,7 +1997,7 @@ Version DESCA HE 2.0, February 2024
              Attachment 4: Identified entities under the same control according
                                                   to Section 9.5
 
-� DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
+© DESCA - Model Consortium Agreement for Horizon Europe, www.desca-agreement.eu
 Version DESCA HE 2.0, February 2024
 
                                                                                  49 / 49

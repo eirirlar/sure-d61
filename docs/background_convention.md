@@ -28,7 +28,7 @@ At the start of every working session, check `generic/background/new/` (and any 
 
 | Source format | Tool | Command shape |
 |---|---|---|
-| `.pdf` | `pdftotext` | `pdftotext -layout "generic/background/new/foo.pdf" generic/background/new/foo.txt` then hand-tidy into `.md` |
+| `.pdf` | `pdftotext` | `pdftotext -enc UTF-8 -layout "generic/background/new/foo.pdf" generic/background/new/foo.txt` then hand-tidy into `.md` |
 | `.docx`, `.pptx`, `.odt`, `.rtf`, `.html` | `pandoc` | `pandoc "generic/background/new/foo.docx" -o generic/background/new/foo.md --wrap=none` |
 | `.md`, `.txt` | (already text) | tidy, then timestamp-prefix and move |
 | `.png`, `.jpg`, `.jpeg` and other true binary evidence | keep as-is | timestamp-prefix and move; do not convert |

@@ -16,6 +16,7 @@ sheets are rebuilt with formulas that work in desktop Excel and LibreOffice
 
 Usage:
     python scripts/build_d74_workbook.py <v2.xlsx> <out.xlsx>      # ~2 min
+    python scripts/build_d74_workbook.py <v2.xlsx> <out.xlsx> --design "O2 Hybrid"   # variant: fixed base design
 
 Pipeline (no desktop applications needed): the workbook is assembled with
 openpyxl, every formula is evaluated with the `formulas` library, and the file
@@ -96,8 +97,18 @@ def header(ws, row, values, start_col=1):
         c.fill = HEAD_FILL
 
 
-def build_openpyxl(v2_path: Path) -> openpyxl.Workbook:
-    """Build the v3 workbook (formulas, no results) in memory."""
+def build_openpyxl(v2_path: Path, base_design: str | None = None) -> openpyxl.Workbook:
+    """Build the v3 workbook (formulas, no results) in memory.
+
+    base_design=None: the base case uses the cheapest design per pontoon type
+    (the delivered v3). A design code from DESIGNS: the base, pessimistic,
+    optimistic, discount-rate and subsea-cable cases use that design for every
+    pontoon type and installation size (variant build); pontoon_design then
+    reads "base" in those columns. The design sensitivity is unchanged.
+    """
+    if base_design is not None and base_design not in DESIGNS:
+        raise ValueError(f"unknown design {base_design!r}; choose from {DESIGNS}")
+    kw = "base" if base_design else "cheapest"
     wb = openpyxl.load_workbook(v2_path)
     for name in ["summary", "out_loc", "pontoons", "sens_discounts", "sens_subsea_cable", "sens_pontoons"]:
         del wb[name]
@@ -192,7 +203,7 @@ def build_openpyxl(v2_path: Path) -> openpyxl.Workbook:
         row += 2
     # location totals (Z/AA as in v2)
     header(p, 2, ["Location", "Total Costs (€)"], start_col=26)
-    tot = {inst: f"$R${grid_rows[(inst, 'cheapest')]}" for inst in INSTALLS}
+    tot = {inst: f"$R${grid_rows[(inst, base_design or 'cheapest')]}" for inst in INSTALLS}
     for i, k in enumerate(CASES):
         r = 3 + i
         loc = k.split("_")[0] + "_" + k.split("_")[1]
@@ -208,12 +219,12 @@ def build_openpyxl(v2_path: Path) -> openpyxl.Workbook:
     cases = []  # (id, location, variant, discount_override, cable, design, label)
     for k in CASES:
         loc = "_".join(k.split("_")[:2]); var = k.split("_")[2] if k.count("_") == 2 else "base"
-        cases.append((k, loc, var, None, "short", "cheapest"))
+        cases.append((k, loc, var, None, "short", kw))
     for loc in SENS_LOCS:
         for rate in SENS_RATES:
-            cases.append((f"{loc}_r{rate}", loc, "base", rate / 100, "short", "cheapest"))
+            cases.append((f"{loc}_r{rate}", loc, "base", rate / 100, "short", kw))
     for loc in SENS_LOCS:
-        cases.append((f"{loc}_subsea", loc, "base", None, "long", "cheapest"))
+        cases.append((f"{loc}_subsea", loc, "base", None, "long", kw))
     for loc in SENS_LOCS:
         for d in DESIGNS:
             cases.append((f"{loc}_{d.split()[0]}", loc, "base", None, "short", d))
@@ -255,7 +266,9 @@ def build_openpyxl(v2_path: Path) -> openpyxl.Workbook:
         ("discount_rate_override", "%", "Sensitivity cases only: discount rate replacing in_gen discount_rate"),
         ("discount_rate", "%", "Discount rate used"),
         ("cable_alternative", "", "short = 300 m floating MV cable to an offshore substation (base case); long = submarine cable to shore (sensitivity)"),
-        ("pontoon_design", "", "cheapest = cheapest design per pontoon type (base case); otherwise the design code (sensitivity, 10 MW only)"),
+        ("pontoon_design", "", (f"base = {base_design} for every pontoon type and installation size (variant build); "
+                                if base_design else "cheapest = cheapest design per pontoon type (base case); ")
+         + "otherwise the design code (sensitivity, 10 MW only)"),
     ]:
         add(n, unit, cm, None)
     rows_def_end = 2 + len(spec)
@@ -278,7 +291,7 @@ def build_openpyxl(v2_path: Path) -> openpyxl.Workbook:
     add("solar_freight_cost", "€", "Rate per container-km from the freight table, by container count (v2 looked up total_pvc_cost)",
         f"={Lx('rings_count')}*{Lx('panel_transport_km')}*{R('solar_container_count')}*VLOOKUP({R('solar_container_count')},freight!$A$2:$B$999,2,1)")
     add("total_pontoon_cost", "€", "From pontoons: cheapest design per pontoon type, or the design named in pontoon_design",
-        f'=IF({R("pontoon_design")}="cheapest",INDEX(pontoons!$AA${P_LOC[0]}:$AA${P_LOC[1]},MATCH({R("in_loc_key")},pontoons!$Z${P_LOC[0]}:$Z${P_LOC[1]},0)),'
+        f'=IF({R("pontoon_design")}="{kw}",INDEX(pontoons!$AA${P_LOC[0]}:$AA${P_LOC[1]},MATCH({R("in_loc_key")},pontoons!$Z${P_LOC[0]}:$Z${P_LOC[1]},0)),'
         f'INDEX(pontoons!$R${d10[0]}:$R${d10[1]},MATCH({R("pontoon_design")},pontoons!$M${d10[0]}:$M${d10[1]},0)))')
     add("total_cost_solar_panels", "€", "", f"={Lx('rings_count')}*{IGx('solar_panel_cost')}*{R('total_solar_power')}")
     add("total_cost_cabling_short_alternative", "€", "DC + AC + 300 m floating MV cable",
@@ -477,7 +490,11 @@ def build_openpyxl(v2_path: Path) -> openpyxl.Workbook:
 
     # ------------------------------------------------------------ README ----
     rd = wb.create_sheet("README", 0)
-    lines = README_LINES
+    lines = README_LINES if not base_design else README_LINES[:1] + [
+        "",
+        f"VARIANT BUILD: the base case uses design {base_design} for every pontoon type and installation size, "
+        "instead of the cheapest design per pontoon type used in the delivered v3. All other inputs are as in v3.",
+    ] + README_LINES[1:]
     for i, line in enumerate(lines):
         rd.cell(1 + i, 1, line)
         if i == 0 or (line and not line.startswith((" ", "-", "•")) and line.endswith(":")):
@@ -707,11 +724,11 @@ def write_with_results(wb: openpyxl.Workbook, results: dict, out_path: Path) -> 
         raise RuntimeError(f"{len(missing)} formula cells have no evaluated result, e.g. {missing[:5]}")
 
 
-def build(v2_path: Path, out_path: Path, tmp_dir: Path | None = None) -> dict:
+def build(v2_path: Path, out_path: Path, tmp_dir: Path | None = None, base_design: str | None = None) -> dict:
     """Build v3: formulas (openpyxl) -> evaluate (formulas library) -> write with
     stored results (xlsxwriter). Returns the evaluated results."""
     import tempfile
-    wb = build_openpyxl(v2_path)
+    wb = build_openpyxl(v2_path, base_design)
     with tempfile.TemporaryDirectory(prefix="d74_build_", dir=tmp_dir) as d:
         tmp = Path(d) / Path(out_path).name
         wb.save(tmp)
@@ -721,7 +738,13 @@ def build(v2_path: Path, out_path: Path, tmp_dir: Path | None = None) -> dict:
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 3:
-        sys.exit("usage: python scripts/build_d74_workbook.py <v2.xlsx> <out.xlsx>")
-    build(Path(sys.argv[1]), Path(sys.argv[2]))
-    print("wrote", sys.argv[2])
+    import argparse
+    ap = argparse.ArgumentParser(description="Build the SUREWAVE D7.4 cost workbook v3 from the v2 workbook.")
+    ap.add_argument("v2", type=Path)
+    ap.add_argument("out", type=Path)
+    ap.add_argument("--design", choices=DESIGNS, default=None,
+                    help="variant build: use this pontoon design in the base case instead of the cheapest per type")
+    ap.add_argument("--tmp-dir", type=Path, default=None, help="folder for the intermediate formula file")
+    a = ap.parse_args()
+    build(a.v2, a.out, a.tmp_dir, a.design)
+    print("wrote", a.out)

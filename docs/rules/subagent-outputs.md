@@ -38,6 +38,7 @@ Before incorporating a subagent assertion into any deliverable, doc, or follow-o
 - Extends CLAUDE.md **"Re-read source material immediately before drafting a deliverable"** — primary sources are the backstop regardless of what intermediate agents may have asserted.
 - Reinforces CLAUDE.md **"Image guidance in deliverables uses existing project assets, not invented ChatGPT prompts"** — the agent spec itself can propagate invented facts if not checked.
 - The `check-deliverable` skill's step 5 (Source freshness) now covers this when the subagent assertion ended up in the deliverable.
+- Applied in the checking step of [`agents.md`](agents.md): the main session verifies every material finding from a `reviewer` or `checker` against the primary source before it goes to the `implementer` for correction. The `reviewer` agent file asks for file and line behind every statement about the product, a site, a partner or a figure.
 
 ## Checklist for subagent-heavy workflows
 

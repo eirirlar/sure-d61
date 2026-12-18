@@ -39,6 +39,7 @@ Skills reference the authoritative repo documents rather than duplicating them:
 
 - `CLAUDE.md` — working rules, overall conventions.
 - `docs/rules/` — rule elaboration, precedents.
+- `docs/rules/agents.md` and `.claude/agents/` — the division of work between the main session and the four project agents. The `worker` and `implementer` agents have the `Skill` tool, so an order to one of them can name a skill from the table above.
 - `docs/pandoc_conversion.md`, `docs/scripts.md`, `docs/background_convention.md` — script and tool reference.
 - `cases/<case>/INDEX.md` — case-specific pointers for cross-cutting threads.
 

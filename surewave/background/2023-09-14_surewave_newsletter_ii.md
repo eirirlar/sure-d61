@@ -16,7 +16,7 @@ made of strong circular materials that shields the solar panels from powerful wa
 energy, imroving the operational availability of the system.
 
 Our project is represented by seven companies, with professionals from four different countries:
-SINTEF, Sunlit Sea, CEIT, MARIN, Acciona Construcción, S.A. Clement Germany GmbH and IFEU
+SINTEF, Sunlit Sea, CEIT, MARIN, Acciona ConstrucciÃ³n, S.A. Clement Germany GmbH and IFEU
 
 Introducing our project partner - MARIN: 'Bridging the Gap Between Design and Operation'.
 
@@ -86,13 +86,13 @@ cost-effective. Here's a summary of our findings:
 
 1. Fundamentals of Floating Breakwaters:
 
-·  Types & Structure: We studied different types and cross-
+Â·  Types & Structure: We studied different types and cross-
 
    sections of breakwaters, which determine their efficiency
 
    in mitigating waves.
 
-·  Simulation and Analysis: We analysed complex wave and
+Â·  Simulation and Analysis: We analysed complex wave and
 
    structural interactions using the software FLOW-3D Hydro,
 
@@ -110,42 +110,42 @@ Existing Approaches: Many theories and formulas, such as those by Macagno, Wiege
 
 floating breakwaters. Each comes with its assumptions, strengths, and limitations.
 
-·  Not all scientists agree on one way to measure how breakwaters work. So, we looked at many methods and found that they might differ in specifics
+Â·  Not all scientists agree on one way to measure how breakwaters work. So, we looked at many methods and found that they might differ in specifics
 
    but generally show similar outcomes.
 
-·  Numerical Simulations: Using FLOW-3D Hydro, we went beyond the traditional methods to analyse the performance of various floating breakwater
+Â·  Numerical Simulations: Using FLOW-3D Hydro, we went beyond the traditional methods to analyse the performance of various floating breakwater
 
    designs. These simulations help us understand real-world dynamics better than some older theoretical models.
 
 3. Key Takeaways:
 
-·  Diverse Approaches: No single universally applicable method exists for calculating wave transmission of floating breakwaters. This fact emphasises the
+Â·  Diverse Approaches: No single universally applicable method exists for calculating wave transmission of floating breakwaters. This fact emphasises the
 
    importance of context in selecting an appropriate approach.
 
-·  Efficiency Variances: While all breakwater cross-sections demonstrate some efficiency in dampening waves, specific designs prove more effective.
+Â·  Efficiency Variances: While all breakwater cross-sections demonstrate some efficiency in dampening waves, specific designs prove more effective.
 
    However, practical concerns like production and transportation come into play when evaluating their feasibility.
 
-·  Best Formulations: Among the many methods, the one by a researcher named Fousert was the most detailed. But another method by Macagno (with
+Â·  Best Formulations: Among the many methods, the one by a researcher named Fousert was the most detailed. But another method by Macagno (with
 
    some tweaks from Ruol, Martinelli, and Pezzutto) was also effective for particular frequency ranges.
 
-·  Wave Patterns: Breakwaters mostly follow the motion of larger waves. However, for smaller waves lasting 1 to 3 seconds, the breakwaters reduce their
+Â·  Wave Patterns: Breakwaters mostly follow the motion of larger waves. However, for smaller waves lasting 1 to 3 seconds, the breakwaters reduce their
 
    height by at least 40%.
 What's Next?
 
 For our upcoming work, we're considering a few essential points:
 
-·  Handling Big Waves: Larger waves can produce immense pressures. A circular design for the breakwater could help manage this better because it makes
+Â·  Handling Big Waves: Larger waves can produce immense pressures. A circular design for the breakwater could help manage this better because it makes
 
    waves hit at different times rather than all at once.
 
-·  Materials & Design: We've used some new materials in our models. As more results come in, we'll need to recheck our models.
+Â·  Materials & Design: We've used some new materials in our models. As more results come in, we'll need to recheck our models.
 
-·  Connecting the Dots: The way breakwater pieces are combined is crucial. We need to ensure these connections can handle the forces when waves hit.
+Â·  Connecting the Dots: The way breakwater pieces are combined is crucial. We need to ensure these connections can handle the forces when waves hit.
 
 Conclusion:
 Understanding floating breakwaters is not just about knowing the science but also about appreciating the real-world constraints and applications. The balance

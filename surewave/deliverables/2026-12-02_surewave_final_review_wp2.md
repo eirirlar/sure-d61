@@ -81,22 +81,6 @@ Task 2.4, stakeholder engagement, ran from month 1 to month 36, that is to Septe
 For this period the plan for WP2 was limited to Task 2.4. After the Board was established and its first consolidated feedback was reported in D2.4, the plan was to keep the members engaged, to hold a workshop with them on the project results, and, as the Grant Agreement puts it, to use their informal advice to identify potential show-stoppers and counter-measures.
 :::
 
-## WP2 – Progress in RP2
-
-- Task 2.4, stakeholder engagement:
-  - Webinar with the SAB, 19 November 2024: SINTEF, Sunlit Sea and Clement Germany presented; IFEU and ACCIONA answered questions
-  - Recording published for a wider audience
-  - Follow-up meeting with Board members, March 2025
-  - Board review and extension of the list of potential social impacts (D8.2)
-
-::: notes
-All planned activities were carried out.
-
-The workshop took the form of a public webinar, which let the Board members take part with little travel and opened the discussion to a wider audience. Sunlit Sea organised and moderated it. SINTEF, Sunlit Sea and Clement Germany presented the project and its results, and IFEU and ACCIONA answered questions from the audience. The recording was published afterwards.
-
-In March 2025 we followed up with the Board members in a separate meeting. The Board members reviewed and extended the list of potential social impacts that IFEU drew up for D8.2.
-:::
-
 ## Stakeholder Advisory Board
 
 - Seven experts from across the value chain
@@ -162,14 +146,14 @@ MS1, power production estimates with a wave-corrected performance ratio, was ver
 | MARIN | 0.6 | 0.1 | 0.1 | −63.3 % |
 | Total WP2 | 30.1 | 24.7 | 4.6 | −2.6 % |
 
-- SINTEF (+41.5 %): larger share of the design basis and the Advisory Board engagement (Task 2.4); work completed, no impact on results or scope
-- Ceit (−25 %), MARIN (−63 %): sensor and basin-test requirements needed less effort than planned; work completed, no impact on results or scope
-- Budget: not distributed per WP; reported per partner in the coordinator's overview
+- SINTEF (+41.5 %): design-basis integration, reference-site conditions
+- Ceit (−25 %), MARIN (−63 %): requirements needed less effort
+- All work completed; no impact on scope, schedule or objectives
 
 ::: notes
 The table gives the effort per partner in WP2: planned person-months, PM, from the Grant Agreement, reported in the first and second reporting periods, and the deviation from plan. WP2 as a whole used 29.3 of 30.1 PM, 2.6 per cent below plan. The three requirement tasks ran in months 1 to 4, so most of the effort was reported in the first period; in this period, WP2 effort went to the Board engagement under Task 2.4.
 
-Three partners deviate by more than 20 per cent. SINTEF reported 2.8 PM against 2: as coordinator, SINTEF took a larger part in the design basis and in the Advisory Board engagement, including the public webinar, than planned. Ceit and MARIN had small allocations, 1 and 0.6 PM; their inputs, the requirements for monitoring sensors and for the basin tests, needed less effort than planned. In all three cases the work was completed, and the results and scope of WP2 are unaffected.
+Three partners deviate by more than 20 per cent. SINTEF reported 2.8 PM against 2. SINTEF supported the definition of the environmental conditions, the assessment of deployment scenarios and the technical requirements, and linked the design basis to the modelling, sustainability and validation work that followed. It also consolidated the reference-site conditions used throughout the project, so that the technical, environmental and economic assessments rest on the same conditions. Ceit and MARIN had small allocations, 1 and 0.6 PM; their inputs, the requirements for monitoring sensors and for the basin tests, needed less effort than planned. In all three cases the work was completed, and the results and scope of WP2 are unaffected.
 
 The budget is not distributed per work package at consortium level; costs are reported per partner and presented by the coordinator. For Sunlit Sea: 40.5 person-months reported over the project against 46 planned, 12 per cent below plan, and the full budget of 500,000 euro claimed. Sunlit Sea's costs exceeded the budget, mainly through the 12-month extension; Sunlit Sea carried the excess itself and did not claim it.
 :::
@@ -196,7 +180,7 @@ On exploitation, the design basis feeds two of the seven Key Exploitable Results
 ## WP2 – Delays, Deviations and Corrective Actions
 
 - What changed: no delays or technical deviations in WP2; effort shifted between partners (see Use of resources)
-- Why: SINTEF took a larger part in the design basis and Board engagement; Ceit and MARIN inputs needed less effort
+- Why: SINTEF linked the design basis to modelling, sustainability and validation and consolidated the reference-site conditions; Ceit and MARIN inputs needed less effort
 - Impact: none on deliverables, milestones or timeline
 - Mitigation: none needed
 - Effect on scope and objectives: none
@@ -212,7 +196,7 @@ Changes elsewhere in the project, such as the move from one continuous 10 MW arr
 - SAB engaged through a public webinar and a follow-up meeting
 - Board review and extension of the social-impact list in D8.2
 - WP2 design basis carried through to the integrated system at technology readiness level (TRL) 5 and the economic assessment
-- Contacts made through the Board led to SuRE, a Horizon Europe project that uses SUREWAVE results
+- Board members also take part in SuRE, a Horizon Europe project that uses SUREWAVE results
 
 ::: notes
 The results of WP2 in this period are these.
@@ -221,7 +205,7 @@ The Board was engaged through a public webinar and a follow-up meeting, and its 
 
 The design basis set in WP2 carried through to the end of the project: the integrated system is assessed at technology readiness level, TRL, 5, and the economic assessment gives a levelised cost of electricity of 0.076 euro per kilowatt-hour for the 10 MWp Mediterranean reference plant.
 
-Finally, a result beyond the plan: contacts made through the Advisory Board led to SuRE, another Horizon Europe project in which Sunlit Sea now develops its next-generation floats and uses SUREWAVE results.
+Finally, the Board links SUREWAVE to related work: some of its members also take part in SuRE, another Horizon Europe project, in which Sunlit Sea develops its next-generation floats using SUREWAVE results.
 :::
 
 ## WP2 – Lessons Learned
@@ -229,7 +213,7 @@ Finally, a result beyond the plan: contacts made through the Advisory Board led 
 - Requirements set in months 1–4 must serve to the end: keep the design basis as a maintained reference and update it when the architecture changes
 - Advisory Board members give their time for free: keep formats short and concrete (interviews, a webinar on results)
 - Plan the Board's role in societal engagement from the start: the Board sat in WP2 and societal engagement in WP8; the Board's review of the social-impact list in D8.2 shows the value of the link
-- Stakeholder engagement creates value beyond the project: a new Horizon Europe project grew out of the Board
+- Board members active in related projects carry results beyond the project: some also take part in SuRE
 
 ::: notes
 Lessons learned, which you asked us to weigh.
@@ -240,7 +224,7 @@ Second, Board members give their time for free. Formats should be short and conc
 
 Third, the Board sat in WP2, while societal engagement sat in WP8, led by IFEU. The Board's review of the social-impact list in D8.2 shows what the link gives; the Board's role in societal engagement belongs in the plan from the start.
 
-Fourth, engagement creates value beyond the project: the contacts from the Board led to SuRE.
+Fourth, Board members who are active in related projects carry the results further: members of the Board also take part in SuRE, where SUREWAVE results are used in the next generation of floats.
 :::
 
 ## THANK YOU {layout="End slide"}

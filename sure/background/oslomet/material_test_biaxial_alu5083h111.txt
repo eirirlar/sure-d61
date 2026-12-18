@@ -2,10 +2,10 @@
 # HAFTUNGSAUSSCHLUSS
 # Die in diesem Datenblatt angegebenen Werte sind Durchschnittswerte. Sie 
 # resultieren aus Laboruntersuchungen an typischen Materialien. Die Werte dienen
-# ausschließlich der Information über typische Eigenschaften des Produkts. Wir
-# behalten uns Änderungen des Produkts vor. Alle Angaben erfolgen ohne Gewähr.
+# ausschlieÃŸlich der Information Ã¼ber typische Eigenschaften des Produkts. Wir
+# behalten uns Ã„nderungen des Produkts vor. Alle Angaben erfolgen ohne GewÃ¤hr.
 # Die Eigenschaften der von Speira GmbH zu liefernden Produkte richten sich
-# ausschließlich nach den mit dem Kunden getroffenen Vereinbarungen im
+# ausschlieÃŸlich nach den mit dem Kunden getroffenen Vereinbarungen im
 # jeweiligen Liefervertrag.
 ################################################################################
 # DISCLAIMER
@@ -38,7 +38,7 @@ Poisson 0.33
 #
 # 2) PHYSIKALISCHE EIGENSCHAFTEN / PHYSICAL PROPERTIES
 #
-# Die Werte wurden aus der Literatur übernommen und nicht gemessen.
+# Die Werte wurden aus der Literatur Ã¼bernommen und nicht gemessen.
 # Values were taken from literature and not measured.
 # 
 SpecificWeight 2.7e-05
@@ -50,8 +50,8 @@ SpecificWeight 2.7e-05
 # a) Messung der Fliesskurve / Measurement of flow curve:
 #
 #    Fliesskurve aus einachsigen Zugversuchen in Walzrichtung, durchgefuehrt gemaess EN ISO 10113:2020.
-#    Die uniaxiale Fliesskurve wurde anschließend mit skalierten Daten aus biaxialen Bulge-Test-Versuchen erweitert,
-#    die nach DIN EN ISO 16808:2014 durchgeführt wurden.
+#    Die uniaxiale Fliesskurve wurde anschlieÃŸend mit skalierten Daten aus biaxialen Bulge-Test-Versuchen erweitert,
+#    die nach DIN EN ISO 16808:2014 durchgefÃ¼hrt wurden.
 #    Flow-curve from uniaxial tensile tests in rolling direction, carried out according to EN ISO 10113:2020.
 #    Thereafter, the flow-curve was extended by means of scaled data obtained from biaxial bulge-tests, carried out according
 #    to DIN EN ISO 16808:2014.
@@ -144,7 +144,7 @@ DeltaTensileStrength 0
 # Anisotropie [r0, r45, r90]: r-Werte aus einachsigen Zugversuchen nach EN ISO 10113:2014.
 # Anisotropy  [r0, r45, r90]: r-values from uniaxial tensile tests according to EN ISO 10113:2014.
 #
-# Anisotropie [SigmaBiaxial]: Auf Basis von Messdaten abgeschätzter Wert (Speira-interne Methode).
+# Anisotropie [SigmaBiaxial]: Auf Basis von Messdaten abgeschÃ¤tzter Wert (Speira-interne Methode).
 # Anisotropy  [SigmaBiaxial]: Estimated value based on measured data (Speira-internal method).
 #
 # Anisotropie [R-ValueBiaxial]: Gemessen mittels Speira-internem Stauchversuch.
@@ -168,8 +168,8 @@ R-ValueBiaxial  1.086
 #
 # a) FLC-Messung / FLC measurement:
 #
-#    FLC gemessen nach ISO 12004-2:2009 in 0° zur Walzrichtung.
-#    FLC measured according to ISO 12004-2:2009 at 0° to rolling direction.
+#    FLC gemessen nach ISO 12004-2:2009 in 0Â° zur Walzrichtung.
+#    FLC measured according to ISO 12004-2:2009 at 0Â° to rolling direction.
 #
 # b) Blechdicke fuer FLC-Ermittlung / Sheet thickness used for FLC determination:
 #

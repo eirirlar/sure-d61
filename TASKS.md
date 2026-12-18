@@ -1363,7 +1363,7 @@ Cover:
 
 ### T152 `[x]` [GENERIC] SUREWAVE — suggest topics for three more newsletters
 
-D8.5 set a target of 5 SUREWAVE newsletters; only two were issued (Newsletter I, July 2023; Newsletter II, September 2023 — both on surewave.eu/pdf/ and now also in `surewave/background/new/` as `Newsletter_I_Surewave.pdf` and `Newsletter_II_Surewave.pdf`). The KPI verification (T151) lists newsletters as the one clearly unmet communication KPI. The project runs to 31 December 2026, so three more issues can still be published.
+D8.5 set a target of 5 SUREWAVE newsletters; only two were issued (Newsletter I, July 2023; Newsletter II, September 2023 — both on surewave.eu/pdf/, with their text in `surewave/background/2023-07-06_surewave_newsletter_i.md` and `surewave/background/2023-09-14_surewave_newsletter_ii.md`). The KPI verification (T151) lists newsletters as the one clearly unmet communication KPI. The project runs to 31 December 2026, so three more issues can still be published.
 
 Task: propose topics for Newsletter III, IV and V. For each issue: working title, three to four items with a one-line description, the source deliverable or result each item draws on, suitable images from the catalogued assets (`docs/sure_images.md`; respect provenance and the open-sea vs nearshore configuration rules in `docs/surewave_configurations.md`), and a suggested publication date before 31 December 2026. Match the format of the first two issues (three pages, same tone).
 
@@ -1858,3 +1858,180 @@ Avvist:
 - Å stryke varslingen og «første forespørsel», som Eirik har godkjent.
 - Felt for bankinnskudd, som Eirik har valgt bort.
 - Forfallsvilkår for KodeWorks-finansieringen, som ville vært en rangeringserklæring.
+
+### T172 `[~]` [FUND] Telemark Utviklingsfond — søknad om tilskudd til Skien havn (350 kWp flytende solkraftanlegg), ordning Næringsutvikling
+
+Søknad til Telemark Utviklingsfond (TUF), ordningen «Næringsutvikling», sendes i Regionalforvaltning.no. Fortløpende behandling, søknadsfrist 16. november (2026-fristen er passert; TUFs styremøter i 2026 var 17.02, 30.04, 28.05, 15.06 og 29.09). Prosjektet er Sunlit Seas første CONNECT-anlegg: 350 kWp ved Skien havneterminal i Vollsfjorden, med bølgedempere på eksponert side og kraft bak måler til Aaltvedt Betong. Prosolar AS søkte TUF i 2025 (søknad 2025-0039) om et pilotanlegg på samme sted med en annen flyteteknologi; TUF signaliserte at fondet vil vurdere støtte etter pilotfasen.
+
+Rammer fra TUFs strategi for søknadsbehandling (vedtatt 30.04.2026, gjelder fra 01.06.2026): minst 50 % egenfinansiering, helst likvid egenkapital; TUF maks 35 % av total prosjektkostnad; summen av offentlig støtte som hovedregel maks 35 %, men styret kan øke andelen; eget arbeid maks 700 kr/time; TUF utbetaler sist; prioritet på sysselsetting i Telemark, grønn industri, utløsende effekt, gjennomføringsevne og forankring hos kommuner eller virkemiddelapparatet.
+
+**Kontekstfiler:**
+- `funding/background/2026-08-21_vollsfjorden_solkraftanlegg/gammel_tuf_soknad_2025_0039.md` — feltstrukturen i Regionalforvaltning-skjemaet og Prosolars søknad.
+- `funding/background/2026-08-21_vollsfjorden_solkraftanlegg/` — Kystverkets tillatelse, uttalelser, PPA-analyse, Enova-utkast.
+- `surewave/deliverables/2026-11-22_surewave_hrb_financial_plan_ker1.md` — anleggskostnad, Enova-anslag, bølgedempere.
+- `sure/deliverables/2026-12-07_reply_ife_cinea_questions_sure_extension.md` — SuRE-demonstratoren ved Skien havn.
+- `docs/project_facts.md`.
+
+**Leveranse:** søknadstekst på norsk, felt for felt, klar til å limes inn i Regionalforvaltning.
+
+**Løsning (2026-12-14):**
+
+Søknaden ligger i `funding/deliverables/2026-12-14_tuf_soknad_skien_havn.md`: én overskrift per felt i Regionalforvaltning-skjemaet (feltene fra eksporten av søknad 2025-0039 og TUFs veiledning), kostnads- og finansieringsplan som rader med portalens kategorier. TUFs strategi er transkribert til `funding/background/2026-04-30_tuf_strategi_soknadsbehandling.md`, og fondets regler står i `docs/project_facts.md`. Gjennomgang: to runder med Opus-agenter (saksbehandler i TUF, styremedlem, sjanger og språk, faktasjekk; deretter én samlet). Ingen agent-worktrees ble opprettet.
+
+Eiriks rettelser 14.12.2026, innarbeidet:
+- Søker og prosjekteier er Prosolar AS, fordi søker må være et selskap registrert i Telemark. Sunlit Sea er teknologileverandør.
+- SuRE er tatt helt ut av søknaden.
+- Søknadsbeløpet er maksimert: 1 730 000 kr, som er 35 % av prosjektkostnaden på 4 945 000 kr (fondets tak). Egenkapital 3 215 000 kr (65 %). Enova er tatt ut av søknaden etter Eiriks ønske (14.12.2026), slik at fondet ikke regner med at annen støtte dekker behovet; søknaden holder dermed både 50 %-kravet til egenfinansiering og 35 %-regelen for offentlig støtte.
+- Lagt inn igjen som bekreftet: Lede krever ikke godkjenning (avklart mellom Prosolar og Lede), Sunlit Seas ingeniør arbeider fra Grenland i byggeperioden, lokale marine entreprenører, kommunen og de andre høringsinstansene uten innvendinger, og 8 TWh-målet.
+
+PDF laget 14.12.2026 med pandoc og xelatex (Segoe UI, 10 pt, 4 sider), uten Sunlit Sea-profil siden søker er Prosolar: `funding/deliverables/2026-12-14_tuf_soknad_skien_havn.pdf`.
+
+Gjenstår før innsending (derfor `[~]`): Prosolar må godkjenne teksten og sende den inn. Fordelingen av egenkapitalen mellom Prosolar og Sunlit Sea er ikke beskrevet i søknaden. Vedlegg som må lages: situasjonsplan for CONNECT-utformingen og produksjonsberegning (300 MWh). Får prosjektet senere Enova-støtte, må fondet orienteres, siden fondet reduserer sin støtte når finansieringen endres og den bagatellmessige støtten må ses sammen med annen støtte.
+
+---
+
+### T173 `[x]` [GENERIC] Division of work between the main session and agents — adopt the setup from the neighbour repos `stotte` and `fjordgata30`
+
+**Filed 2026-12-18** on Eirik's instruction ("Take a look at ../stotte and ../fjordgata30 to learn about these changes. Then suggest how they could be incorporated into this repo. Create a task for it. Solve that task. Don't ask for confirmation.").
+
+**Goal.** This repo works the way `../stotte` and `../fjordgata30` have worked since 2026-12-17: the main session plans, delegates and decides; four project agents (`implementer` and `reviewer` on Opus, `worker` and `checker` on Sonnet) do the heavy work and the checking; tasks are written so that an agent can solve them without the conversation they came from; and the large task files are looked up, never read whole.
+
+**Background.** Both neighbour repos got the same setup on 2026-12-17: a rules file (`../stotte/docs/agents.md`, `../fjordgata30/docs/arbeidsregler/agenter.md`), four agent definitions under `.claude/agents/`, and matching changes in `CLAUDE.md` (a division-of-work rule, read-little start-up, estimate and measured effort on every task, worktrees off by default). This repo still had the older rules: read `TASKS.md` and `ARCHIVE.md` at task start (243 KB and 602 KB), "the Agent tool always creates worktrees", review rounds run with ad-hoc general-purpose agents on the main session's model, and no task template.
+
+**Decided with the user.** No confirmation rounds for this task (2026-12-18). The adaptation choices are the main session's and are listed in the solution.
+
+**Read.** `../stotte/docs/agents.md`, `../stotte/.claude/agents/*.md` and the task rules in `../stotte/CLAUDE.md` (the fuller, English version); `../fjordgata30/docs/arbeidsregler/agenter.md`, `../fjordgata30/.claude/agents/*.md` and the agent rule in `../fjordgata30/CLAUDE.md` (the lighter version, closer to a documents repo); in this repo `CLAUDE.md`, `docs/rules/agent-worktrees.md`, `docs/rules/subagent-outputs.md`, `.claude/skills/create-task/SKILL.md`.
+
+**Steps.**
+
+1. Write `docs/rules/agents.md`: the five steps (write the task, propose, solve, check, close), permission to start agents, the task template with activity tag, the order form to an agent, checking levels and roles for this repo's kinds of work, how to look things up in the task files, one-writer rules, cost and cache rules, worktrees, the agent files.
+2. Write `.claude/agents/implementer.md`, `worker.md`, `checker.md` and `reviewer.md` with this repo's hard stops.
+3. Update `CLAUDE.md`: pointers, read-little start-up, estimate exception, estimate and actual effort on each task, the division-of-work rule, the worktree rule, and the links from the autonomous-task and genre-reviewer rules.
+4. Rewrite `docs/rules/agent-worktrees.md` to the current behaviour; link `docs/rules/subagent-outputs.md` to the checking step; update the `create-task` skill, `.claude/skills/README.md` and `README.md`.
+
+**Division of work.** The main session writes everything: one linear chain of changes in rule files, several of which only the main session writes (`CLAUDE.md`, `README.md`, `TASKS.md`). Agents are used for the verification and the checking only.
+
+**Checking.** Level 2 (repo tooling). One Opus `reviewer` in the role of a new main session that has to work by these rules: contradictions, rules that cannot be followed, gaps against the neighbour setup that matter here. Two Sonnet `checker` agents: one for every path, script, skill and command the new texts name; one for the hard stops of `CLAUDE.md` against the three agent files that do not load it.
+
+**Stop and ask.** Nothing is deleted. Git is not used.
+
+**Verification.**
+
+1. `python scripts/rebuild_task_indexes.py`, then `--check` answers OK.
+2. Every lookup command in `docs/rules/agents.md` runs against this repo's `TASKS.md` and `ARCHIVE.md` and returns what it says it returns.
+3. Each of the four agent types starts from its file and answers an order; `worker`, `checker` and `reviewer` report that `CLAUDE.md` is not in their context, `implementer` that it is.
+4. `.claude/worktrees/` holds no `agent-*` folders afterwards.
+
+**Done when** a new session can file a task from the template, propose a plan, start the four agents by name and close the task by following `CLAUDE.md` and `docs/rules/agents.md` alone, and the four verification steps are green.
+
+**Estimated effort:** 34 minutes.
+
+**Files affected.** `docs/rules/agents.md` (new), `.claude/agents/implementer.md`, `worker.md`, `checker.md`, `reviewer.md` (new), `CLAUDE.md`, `docs/rules/agent-worktrees.md`, `docs/rules/subagent-outputs.md`, `.claude/skills/create-task/SKILL.md`, `.claude/skills/README.md`, `README.md`, `TASKS.md`, `TASKS_INDEX.md`.
+
+**Solution (2026-12-18).**
+
+The setup from the two neighbour repos is in place, adapted to this repo's work (documents, applications, letters, cost models, helper scripts).
+
+- `docs/rules/agents.md` (new) holds the whole procedure: the five steps, permission to start agents, the task template with activity tag, the order form to an agent, checking levels 0–3 with roles for this repo's kinds of work, the commands for looking up one task, one subtask, "New items" and "Locked documents" without reading the task files whole, the one-writer rules, the cache rules and the agent files.
+- `.claude/agents/implementer.md`, `worker.md`, `checker.md`, `reviewer.md` (new). `implementer` and `reviewer` run on Opus, `worker` and `checker` on Sonnet. Only `implementer` loads `CLAUDE.md`; the other three carry this repo's hard stops in their own files (git and gh, installs, deletion, outside the project folder, `temp/`, PDF through `pdftotext`, no conversion, no LibreOffice, Google Drive and Sheets scripts, law paragraphs, locked documents, bulk in-place edits).
+- `CLAUDE.md`: two pointers added; "Read these first" now reads the index and the task, never the task files whole; "Estimate effort" got the exception for an estimate that stands in the task; a new rule records estimated and measured effort on each task; the two older agent rules ("Clean up after Agent invocations", "Agent tool always creates worktrees") are replaced by "Division of work between the main session and agents" and "Agents run without worktrees; check after every run"; the autonomous-task, genre-reviewer and "New items" rules link to the new file.
+- `docs/rules/agent-worktrees.md` rewritten to the current behaviour (no worktree unless asked for; check with `ls`; cleanup needs git). `docs/rules/subagent-outputs.md` linked to the checking step. `.claude/skills/create-task/SKILL.md` points to the template and searches the archive through the index. `.claude/skills/README.md` and `README.md` list the new files.
+
+Choices made in the adaptation:
+
+- The fuller `stotte` version is the base (permission to start agents, verification before checking, levels), with `fjordgata30`'s lighter order form. Left out as specific to `stotte`: the ban on background shells, the quotation required before every edit, locked grants, test-suite rules, the price table.
+- "Locked" in the order form means the documents under "Locked documents" in `TASKS.md`.
+- The genre reviewer is one of the `checker` agents, and every email or letter gets the genre check at whatever level.
+- A finding that asks for a caveat or a placeholder is weighed against the *No defensive caveats* and *Drafts are finished before review* rules before it is taken in.
+- Checking levels: a short partner message with no new figures or commitments is level 1; technical inputs to a partner's work are level 2; deliverables, applications and formal letters are level 3.
+- "Solve T<n>" on a task that lacks the estimate, or needs agents it does not name (every task filed before today), gives one plan with estimate and one yes, and then runs to a finished result as before.
+- Estimates snap to 3, 5, 8, 13, 21, 34, 55 or 89 minutes, with starting points for this repo's kinds of work until measured times exist.
+- Tasks filed before 2026-12-18 keep their form.
+
+Verification, all four steps green:
+
+1. Indexes rebuilt; `--check` answers OK.
+2. Every lookup command in the rules file was run against `TASKS.md`. The first draft used a `### T106.03` example; subtasks here have `####` headings, so the commands were corrected and a subtask command added.
+3. A separate headless session started all four agents by name: each answered, with the tools in its file; `worker`, `checker` and `reviewer` had no `CLAUDE.md` in context, `implementer` had it; both Sonnet and Opus were used. The session that created the files answered "agent type not found" for the first few minutes and then listed the four types, after which the second checking round ran on the project's own `checker`.
+4. `.claude/worktrees/` is empty.
+
+Checking, level 2, two rounds. Round 1: an Opus reviewer in the role of a new main session, a Sonnet checker for references and commands (about 95 items, one minor finding in an older part of the `create-task` skill), a Sonnet checker for hard stops (36 rules, six minor gaps in the agent files). The reviewer's four material findings were verified against the files and corrected: "solve T<n>" on a task without agents or estimate had three different answers; `worker` had no stop for bulk in-place edits; step 1 filed a task without the user's say; the level for partner mail was ambiguous and left technical mails without a genre check. Rejected: the scratch folder name, since `CLAUDE.md` gives `temp/<task>_<purpose>/` as an example and `temp/<task>/` conforms. Round 2: one `checker` on the 15 corrections, 14 in place and three minor inconsistencies, corrected.
+
+Departure from the setup: round 1 ran on general-purpose agents with the model set to Opus and Sonnet and the agent rules written into the order, because the four project types were not yet available in the session.
+
+Scratch files under `temp/t173/` deleted. Nothing was deleted elsewhere, and git was not used.
+
+Not part of this task, seen on the way:
+
+- Six older places still stage files in `/tmp`, against the *Scratch work stays in ./temp/* rule: `.claude/skills/extract-pdf-with-images/SKILL.md`, `.claude/skills/last-ned-paragraf/SKILL.md`, `docs/rules/webfetch.md` and three lines in `docs/scripts.md` (one of them the default output folder of `scripts/render_docx_pdf.sh`).
+- `scripts/rebuild_task_indexes.py` lists `### T` headings only, so subtasks (`#### T106.01` and so on) are not in the index files.
+
+**Actual effort:** 12m 37s (wall-clock), against 34 estimated. The clock was started after the two neighbour repos had been read, so that reading is not in the figure; about three minutes of it is waiting for the checking agents.
+
+**Agents:** 1 reviewer and 2 checkers in round 1 (general-purpose stand-ins on Opus and Sonnet), 1 checker in round 2, 4 agents in the headless load test. Material findings: 4 accepted, 0 rejected. Rounds: 2. No worktrees left.
+
+Correction (2026-12-18, found while processing the inboxes): the three agent files that name the PDF command now say `pdftotext -enc UTF-8 -layout`. The installed `pdftotext` is Xpdf 4.00, which writes Latin-1 without the flag.
+
+---
+
+### T174 `[x]` [GENERIC] Stored PDF conversions in Latin-1 — re-encode to UTF-8 and add the UTF-8 flag to the PDF pipeline
+
+**Filed 2026-12-18** on Eirik's instruction ("make task to fix it, solve that task", and for the pipeline documents "fix it as part of task in 4").
+
+**Goal.** Every stored text file in the repo is valid UTF-8, and every place that tells a reader or an agent how to extract text from a PDF gives a command that writes UTF-8.
+
+**Background.** The installed `pdftotext` is Xpdf 4.00, which writes Latin-1 unless called with `-enc UTF-8`. Six stored conversions are therefore Latin-1, and UTF-8 readers show their Norwegian and accented characters as invalid bytes: `surewave/background/2022-02-23_surewave_proposal_sep_210808360.md`, `surewave/background/2022-09-20_surewave_grant_agreement_101083342.md`, `sure/background/2024-06-17_sure_consortium_agreement.md`, `sure/background/2024-07-01_sure_grant_agreement_101135567.md`, `generic/background/2024-05-01_heu_annotated_grant_agreement_v1.md` and `generic/background/2026-09-17_simuleringsrapport_blekinge_mulighetsstudie.md`. Five of them also hold a hand-written header line in UTF-8, so the files are mixed. In these extractions the byte 0xAD stands for an en dash: in the two files whose PDF is still on this machine (the Blekinge report and the SuRE consortium agreement) a UTF-8 extraction has exactly as many en dashes as the Latin-1 extraction has 0xAD bytes (21 and 5). The two SUREWAVE newsletter conversions had the same defect and were re-encoded earlier the same day.
+
+**Decided with the user.** Fix the six files, and add the flag to the pipeline documents in the same task (2026-12-18).
+
+**Read.** The six files; `docs/rules/batch-edits.md` (dry run and backups); `.claude/skills/process-inbox/SKILL.md`, `.claude/skills/extract-pdf-with-images/SKILL.md`, `docs/background_convention.md`, `docs/scripts.md`, `README.md` (section "PDF text extraction") and the *PDF conversion* rule in `CLAUDE.md`, for every place the `pdftotext` command is given.
+
+**Steps.**
+
+1. Dry run with a one-off script under `temp/t174/`: decode each file (valid UTF-8 runs kept, every other byte read as Latin-1, 0xAD written as an en dash), write the result to `temp/t174/out/`, and print bytes, lines and words before and after for each file.
+2. For the two files whose PDF is on this machine: if the stored body is the untouched Latin-1 extraction, rebuild the body from a UTF-8 extraction instead, which also restores the characters Latin-1 could not hold.
+3. Overwrite the six files, with the originals copied to `temp/t174/backup/` first.
+4. Give the newsletter conversions re-encoded earlier the same en-dash treatment.
+5. Add `-enc UTF-8` to every `pdftotext` command in the pipeline documents, with one sentence on why.
+
+**Division of work.** The main session does the work: one script over six files, and small edits in files only the main session writes. One Sonnet `checker` afterwards.
+
+**Checking.** Level 1 (conversion and documentation). One `checker` compares each rewritten file with its backup (line and word counts, the non-ASCII characters in context) and confirms that every `pdftotext` command in the pipeline documents carries the flag.
+
+**Stop and ask.** Stop before overwriting if any file's line count changes, if a file loses words, or if a byte above 0x7F cannot be placed as Latin-1 or as part of a UTF-8 run.
+
+**Verification.**
+
+1. The dry run prints equal line counts and no lost words for every file.
+2. After the overwrite, a scan of every `.md`, `.txt` and `.csv` file outside `temp/` finds none that fails to decode as UTF-8.
+3. `grep` finds no `pdftotext` command without `-enc UTF-8` in the pipeline documents, the skills or the agent files.
+
+**Done when** the three verification steps are green and the checker has no material finding left open.
+
+**Estimated effort:** 13 minutes.
+
+**Files affected.** The six files above, `surewave/background/2023-07-06_surewave_newsletter_i.md`, `.claude/skills/process-inbox/SKILL.md`, `.claude/skills/extract-pdf-with-images/SKILL.md`, `docs/background_convention.md`, `docs/scripts.md`, `README.md`, `CLAUDE.md`, `TASKS.md`, `TASKS_INDEX.md`.
+
+**Solution (2026-12-18).**
+
+Nine stored files are rewritten as UTF-8, and every place that gives the `pdftotext` command now carries `-enc UTF-8`.
+
+- The wider scan in verification step 2 found three `.txt` files with the same defect beyond the six the task named: `sure/sure_dow_extract.txt`, `sure/background/oslomet/material_test_biaxial_alu5083h111.txt` and `generic/background/2026-07-01_skatt_varsel_tvangsmulkt.txt`. They were taken in the same way.
+- Seven files were re-encoded: valid UTF-8 runs kept (the hand-written header lines), every other byte read as Latin-1, and 0xAD written as an en dash. Line and word counts are unchanged in all seven, and each line is identical to its backup once the non-ASCII characters are set aside.
+- Two files had their PDF on this machine and a stored body that was the untouched Latin-1 extraction, so the body was rebuilt from a UTF-8 extraction: `sure/background/2024-06-17_sure_consortium_agreement.md` and `generic/background/2026-09-17_simuleringsrapport_blekinge_mulighetsstudie.md`. This restores what Latin-1 could not hold: curly quotes, the euro sign, the Lithuanian names (`Žirmūnų`, `Skirmantė Baležentienė`), em dashes and the Greek eta in the Blekinge report. A symbol-font bullet (U+F02D, 57 places in the consortium agreement) is written as `-`, which with the euro sign accounts for the 58 extra words.
+- `surewave/background/2023-07-06_surewave_newsletter_i.md`: its one 0xAD is now an en dash, as in the others.
+- The flag is added in `CLAUDE.md` (the *PDF conversion* rule and the inbox rule, with the reason), `README.md`, `docs/background_convention.md`, `docs/scripts.md`, `.claude/skills/process-inbox/SKILL.md` (with a check that the result is UTF-8, and a pitfall entry) and `.claude/skills/extract-pdf-with-images/SKILL.md`. The three agent files that name the command got it earlier the same day.
+
+Verification, all three steps green: the dry run showed equal line counts and no lost words for all nine files before anything was overwritten; a scan of 626 text files outside `temp/` finds none that fails to decode as UTF-8; `grep` finds no `pdftotext` command without the flag.
+
+Checking, level 1, one round: the `checker` compared all nine files with their backups and checked the documents. No material findings. Two minor ones: the two rebuilt files had lost their page-break characters (49 and 4 form feeds, which `scripts/insert_pdf_page_images.py` relies on), restored from the backups; and the six header lines of the consortium agreement went from LF to CRLF like the rest of that file, left as it is.
+
+A slip on the way, repaired: the flag was first added with `sed -i`, which in Git Bash rewrites a file with LF endings. That flipped `docs/scripts.md`, which is committed with CRLF, and turned a two-line change into a whole-file diff. Checked afterwards with `git ls-files --eol` and `git diff --ignore-cr-at-eol` on Eirik's instruction, and set right: `docs/scripts.md` back to CRLF, and the six header lines of the consortium agreement back to LF. The same check showed three whole-file diffs that predate this task, where the working copy had other line endings than the committed file: `README.md` and `TASKS.md` (committed LF, working copy CRLF) and `surewave/deliverables/2026-12-02_surewave_final_review_wp8.md` (committed CRLF, working copy LF). All three are set back to their committed endings. Git does no line-ending conversion in this repo (`core.autocrlf` false, no `.gitattributes`), and after the repair the diff with and without line-ending changes is the same. `docs/rules/batch-edits.md` has a note on this.
+
+Not touched: five other files hold genuine soft hyphens from docx conversions (four SUREWAVE deliverables in `surewave/background/` and the Olle Roman work instruction). They are valid UTF-8.
+
+Backups and the one-off script under `temp/t174/` deleted.
+
+**Actual effort:** about 4 minutes (wall-clock), against 13 estimated. The clock ran from the start of the round, 5m 27s in all, which includes the inbox clean-up done before the task was filed.
+
+**Agents:** 1 checker. Material findings: none. Rounds: 1. No worktrees left.

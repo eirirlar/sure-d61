@@ -13,7 +13,7 @@ description: Create a new T-numbered task in `TASKS.md` with the correct next T-
 
 ## Procedure
 
-1. **Search `ARCHIVE.md` first** for anything that already closes the request. If a closed task covers the same ground, surface it to the user before creating a duplicate.
+1. **Search the archive first** for anything that already closes the request: look in `ARCHIVE_INDEX.md` and `TASKS_INDEX.md`, then search `ARCHIVE.md` with `grep -n "<term>" ARCHIVE.md | cut -c1-300`. Never read `TASKS.md` or `ARCHIVE.md` whole (commands for pulling out one task are in `docs/rules/agents.md`). If a closed task covers the same ground, surface it to the user before creating a duplicate.
 
 2. **Find the next T-number** across *both* `TASKS.md` and `ARCHIVE.md`:
 
@@ -33,15 +33,13 @@ description: Create a new T-numbered task in `TASKS.md` with the correct next T-
 
    If the task spans two activities, pick the primary one.
 
-4. **Write the task block.** Format:
+4. **Write the task block** with the template in `docs/rules/agents.md` (section "Step 1: Write the task"). The heading keeps the form:
 
    ```markdown
    ### T<N> `[ ]` [TAG] <Title>
-
-   <Description — one or two paragraphs; the "what" and the "why"; any constraints; blocked-on dependencies.>
    ```
 
-   For a task that is already partly done or that has a known approach, add a `**Context files:**` list and/or a `**Deliverable:**` line. If blocked, use `**[BLOCKED — needs input from PERSON/ORG]**` on its own line.
+   The fields below it are Filed, Goal, Background, Decided with the user, Read, Steps, Division of work, Checking, Stop and ask, Verification, Done when, Estimated effort, Depends on / delivers to and Files affected, separated by blank lines. A small task needs only Goal, Read, Done when and Estimated effort. The estimate is one of 3, 5, 8, 13, 21, 34, 55 or 89 minutes (see the *Estimates and actual effort* rule in `CLAUDE.md`). The task is good enough when an agent can solve it without the conversation it came from. If blocked, use `**[BLOCKED — needs input from PERSON/ORG]**` on its own line.
 
 5. **Insert at the right position.** Tasks in `TASKS.md` are sorted ascending by T-number — never append to the bottom without checking. Consult `TASKS_INDEX.md` (script-maintained flat TOC) to find the right insert point, then insert the task block into the `## Tasks` section between the preceding and following `### T<n>` headers. Subtasks sort under their parent.
 
@@ -51,6 +49,7 @@ description: Create a new T-numbered task in `TASKS.md` with the correct next T-
 
 ## Applicable rules
 
+- `docs/rules/agents.md` — the task template, and who writes `TASKS.md` (the main session only; an agent never files a task).
 - CLAUDE.md "**Task numbering**" — grep command above.
 - CLAUDE.md "**Activity tag**" — every title starts with a bracketed tag.
 - CLAUDE.md "**Task sorting**" — ascending by T-number across the file and the Index.
@@ -60,9 +59,10 @@ description: Create a new T-numbered task in `TASKS.md` with the correct next T-
 
 ## Historical references
 
-- T125 — most recent new task (EUPI-PV budget position), shows the standard full-structure form.
-- T126 — the current meta-restructure task, uses the subtask form (T126.01/T126.02/T126.03) under a parent.
-- T106 — large multi-subtask thread (T106.01 through T106.06), useful reference for how subtasks sort under their parent.
+- T173 — the first task written with the template in `docs/rules/agents.md` (division of work between the main session and agents).
+- T125 — an earlier task (EUPI-PV budget position) in the free form used before 2026-12-18; older tasks keep that form.
+- T126 — a closed meta-restructure task in `ARCHIVE.md`, uses the subtask form (T126.01/T126.02/T126.03) under a parent.
+- T106 — large multi-subtask thread (T106.01 through T106.08), useful reference for how subtasks sort under their parent.
 - T104 — in-progress (`[~]`) task with ongoing iteration under one entry, useful reference for when a task should stay open rather than being split.
 
 ## Known pitfalls

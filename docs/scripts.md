@@ -370,7 +370,7 @@ mkdir -p "$STAGE" "$OUT/images"
 cp "<inbox>/Some Long Name.pdf" "$STAGE/short_slug.pdf"          # 1. stage with final names
 
 for f in "$STAGE"/*.pdf; do                                       # 2. text (\f page breaks preserved)
-  pdftotext -layout -eol unix "$f" "$OUT/$(basename "$f" .pdf).md"
+  pdftotext -enc UTF-8 -layout -eol unix "$f" "$OUT/$(basename "$f" .pdf).md"
 done
 
 uv run scripts/extract_pdf_images.py "$STAGE"/*.pdf --output-dir "$OUT/images/"   # 3. images
@@ -582,7 +582,10 @@ Python packages: `openpyxl`, `xlsxwriter`, `formulas` (pulls in `numpy`), `pytes
 
 ```bash
 python scripts/build_d74_workbook.py surewave/background/2025-09-05_surewave_d7.4_costs_v2.xlsx <out.xlsx>     # ~2 min
+python scripts/build_d74_workbook.py surewave/background/2025-09-05_surewave_d7.4_costs_v2.xlsx <out.xlsx> --design "O2 Hybrid" --tmp-dir temp/<task>/
 ```
+
+`--design <code>` (one of `O0 Conv Ref`, `O1 Conv LWAC`, `O2 Hybrid`, `O3 Sure LWAC`, `O4 Sure HPC`) makes a variant build: the base, pessimistic, optimistic, discount-rate and subsea-cable cases use that design for every pontoon type and every installation size (2 MW = 5 × 2 MW / 5), instead of the cheapest design per type. Their `pontoon_design` cells read `base`, and the README sheet states the design. The design-sensitivity columns are unchanged. `--tmp-dir` puts the intermediate formula file in a repo folder rather than the system temp folder. First variant: `surewave/deliverables/2026-12-02_surewave_d7.4_costs_v3_o2_hybrid.xlsx`.
 
 Carries the v2 input sheets over unchanged (plus the end-of-life inputs appended to `in_gen`), and rebuilds `pontoons`, `out_loc`, `cf` (year-by-year cash flows), `summary`, `sens_*` and `README` with formulas that work in desktop Excel. Case columns: 27 main cases plus 45 sensitivity cases (discount rate 2–10 %, subsea cable, pontoon design). Pipeline: `build_openpyxl()` assembles the formulas, `evaluate()` calculates every formula with the `formulas` library, and `write_with_results()` writes the file with xlsxwriter, storing each formula's result next to it, so Excel shows numbers even in Protected View. `evaluate(..., inputs=..., model=...)` recalculates after changing input cells without reloading (~20 s).
 
@@ -593,7 +596,7 @@ Reads the input sheets of a v2 or v3 workbook. `v2_outputs(inp, case)` reproduce
 ### `test_d74_cost_model.py`
 
 ```bash
-python -m pytest -p no:cacheprovider scripts/test_d74_cost_model.py     # ~2.5 min
+python -m pytest -p no:cacheprovider scripts/test_d74_cost_model.py     # ~5 min (includes a --design variant build)
 ```
 
 15 tests. Builds v3 in a temp folder and evaluates it with `formulas`. Checks:

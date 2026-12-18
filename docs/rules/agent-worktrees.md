@@ -1,12 +1,18 @@
-# Agent tool always creates worktrees — plan for cleanup
+# Agents run without worktrees — check after every run
 
-The `Agent` tool in Claude Code (this harness version) creates a worktree per spawn regardless, even without `isolation: "worktree"` set explicitly. This also applies to agents that only read files.
+A worktree is a separate git copy of the project. Claude Code makes one for an agent only when the agent is started with `isolation: "worktree"`. Start agents without it, unless the agent's changes must be kept apart from the main folder. Without `isolation` the agent works directly in the project folder and no git copy is made. A worktree needs git, which needs the user's permission in the conversation, and the files in `temp/` do not come along to it.
 
-For tasks that invoke the `Agent` tool, always check at the end that `.claude/worktrees/agent-*` folders have been cleaned up. Document in the task solution note that cleanup was done.
+An older version of Claude Code made a worktree per agent regardless, which is how this rule came about. So after every agent run, check that no `agent-*` folders are left, and note the result in the task's solution:
 
-## Cleanup sequence
+```bash
+ls .claude/worktrees/
+```
 
-After the session ends and the pid is dead, worktrees can be cleaned with:
+## Cleanup (only when needed)
+
+If there are `agent-*` folders in `.claude/worktrees/` after a task, stop and ask the user. The cleanup needs git, and git is allowed only with explicit permission in the conversation.
+
+With permission, and after the session that made them has ended:
 
 ```
 git worktree repair
@@ -16,4 +22,6 @@ git branch -D
 git worktree prune
 ```
 
-For Cygwin/Windows mismatch: run cleanup in Git Bash, not Cygwin.
+Run the cleanup in Git Bash, not Cygwin.
+
+The rest of the rules for agents are in [`agents.md`](agents.md).

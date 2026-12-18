@@ -16,7 +16,7 @@ description: Convert files in any `*/background/new/` inbox to date-prefixed `.m
 1. **List inbox contents.** Enumerate every file under the target `*/background/new/` folder. Report the list to the user and confirm scope before converting.
 
 2. **Classify each file:**
-   - `.pdf` → `pdftotext -layout "<path>" "<path>.txt"` then hand-tidy to `.md`. If the PDF has embedded figures that matter, use the extract-pdf-with-images skill instead.
+   - `.pdf` → `pdftotext -enc UTF-8 -layout "<path>" "<path>.txt"` then hand-tidy to `.md`. `-enc UTF-8` is required: the Xpdf build of `pdftotext` writes Latin-1 without it. Confirm afterwards that `file "<path>.md"` reports UTF-8. If the PDF has embedded figures that matter, use the extract-pdf-with-images skill instead.
    - `.docx`, `.pptx`, `.odt`, `.rtf`, `.html` → `pandoc "<path>" -o "<path>.md" --wrap=none`.
    - `.md`, `.txt` → already text; tidy and move.
    - `.png`, `.jpg`, `.jpeg`, other true binary evidence → keep as-is; timestamp-prefix and move; do not convert.
@@ -51,6 +51,7 @@ description: Convert files in any `*/background/new/` inbox to date-prefixed `.m
 ## Known pitfalls
 
 - **Over-broad regex cleanup**: T73 incident where two files lost ~90 % of content to a signature-stripping regex that matched Markdown horizontal rules. Always dry-run and inspect per-file word-count deltas; flag anything that shrinks below 70 %.
+- **Latin-1 output from `pdftotext`**: without `-enc UTF-8` the Xpdf build writes Latin-1, where an en dash becomes the byte 0xAD and characters outside Latin-1 are approximated or dropped. Nine stored conversions had to be repaired for this (T174).
 - **JP2 images**: pdfimages / pypdf sometimes hand back JPEG 2000 (`.jp2`), which no Markdown viewer renders. Convert to PNG before linking. Use the extract-pdf-with-images skill for PDFs with figures.
 - **Stem mismatch**: for the combined PDF + images recipe, the `.md` stem must equal the `.pdf` stem — stage copies under their final slug names before converting.
 - **Un-dated external material**: when the document's own date is unknown, use the best approximation and note the uncertainty in the file body. Do not fall back to the filing date silently.

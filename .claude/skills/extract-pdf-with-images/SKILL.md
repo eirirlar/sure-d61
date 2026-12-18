@@ -11,7 +11,7 @@ description: Convert a batch of PDF files to Markdown with embedded images inlin
 - User asks for "the T100 pipeline", "the combined recipe", "the PDF-with-images conversion", "extract and inline the images".
 - Image fidelity matters (scanned reports, technical drawings, slide-deck PDFs with inline graphics).
 
-**Do not use** for pure-text PDFs — the simpler `pdftotext -layout` pipeline from `docs/background_convention.md` is enough. The extra steps here are overhead when the PDF has no figures worth preserving.
+**Do not use** for pure-text PDFs — the simpler `pdftotext -enc UTF-8 -layout` pipeline from `docs/background_convention.md` is enough. The extra steps here are overhead when the PDF has no figures worth preserving.
 
 ## Procedure
 
@@ -36,7 +36,7 @@ The staging names determine the final `.md` filenames and the folder names under
 
 ```bash
 for f in "$STAGE"/*.pdf; do
-  pdftotext -layout -eol unix "$f" "$OUT/$(basename "$f" .pdf).md"
+  pdftotext -enc UTF-8 -layout -eol unix "$f" "$OUT/$(basename "$f" .pdf).md"
 done
 ```
 

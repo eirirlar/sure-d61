@@ -28,7 +28,7 @@ strong circular materials that shields the solar panels from powerful waves. The
 operational availability of the system.
 
 Our project is represented by seven companies within the EU, with people from four different countries:
-SINTEF, Sunlit Sea, CEIT, MARIN, Acciona Construcción, S.A. Clement Germany GmbH and IFEU
+SINTEF, Sunlit Sea, CEIT, MARIN, Acciona ConstrucciÃ³n, S.A. Clement Germany GmbH and IFEU
 
 Ensuring Stability and Performance: Technical Requirements for Surface Mooring System between FPV
 Array and Breakwatebetween FPV array and breakwater
@@ -154,7 +154,7 @@ highlighting significant advancements achieved. In addition, the plans for the n
 What's next?
 
  Advancements will be made in work package 3, on deliverable 3.2, which covers the floating breakwater design in shape, size, and composition.
- The submission of D3.1, under work package 3 ­ Design description of internal floating PV components. Part of it covers global PV design considerations and
+ The submission of D3.1, under work package 3 â€“ Design description of internal floating PV components. Part of it covers global PV design considerations and
 challenges unique to this project's PV system.
  As part of work package 4, the consortium will continually refine and enhance the circular material solutions for the offshore floating PV breakwater, ensuring
 they meet the project's structural integrity, durability, and performance objectives in challenging environmental conditions.

@@ -8,8 +8,8 @@ Project: 101083342 -- SUREWAVE -- HORIZON-CL5-2021-D3-03
                        EUROPEAN CLIMATE, INFRASTRUCTURE AND
                        ENVIRONMENT EXECUTIVE AGENCY (CINEA)
 
-                                      CINEA.C ­ Green research and innovation
-                                      C.2 ­ Horizon Europe Energy
+                                      CINEA.C â€“ Green research and innovation
+                                      C.2 â€“ Horizon Europe Energy
 
                                              GRANT AGREEMENT
                                      Project 101083342 -- SUREWAVE
@@ -314,7 +314,7 @@ material and phenomena modelling (SINTEF, MARIN, CEIT), design and installation 
 (CLEMENT), circular structural and non-structural materials (ACC) and in social, environmental and economic assessment (IFEU).
 
 Keywords:
-    ­ Energy, fuels and petroleum engineering
+    â€“ Energy, fuels and petroleum engineering
 
 Project number: 101083342
 Project name: STRUCTURAL RELIABLE OFFSHORE FLOATING PV SOLUTION INTEGRATING CIRCULAR
@@ -333,7 +333,7 @@ Consortium agreement: Yes
 2.Participants
 List of participants:
 
-N° Role  Short                  Legal name                 Ctry PIC       Total eligible costs                                               Max grant
+NÂ° Role  Short                  Legal name                 Ctry PIC       Total eligible costs                                               Max grant
          name                                                                 (BEN and AE)                                                    amount
                                                             NO 910945140
 1 COO SINTEF SINTEF AS                                      NO 895444637               892 680.00                                                   892 680.00
@@ -346,7 +346,7 @@ N° Role  Short                  Legal name                 Ctry PIC       Total 
 Project: 101083342 -- SUREWAVE -- HORIZON-CL5-2021-D3-03
                                                                                              Associated with documHenEt RMeGf.AAr--es(M20u2lt2i)&64M86o1n1o5:-v210./009/2022
 
-N° Role  Short                      Legal name         Ctry PIC              Total eligible costs      Max grant
+NÂ° Role  Short                      Legal name         Ctry PIC              Total eligible costs      Max grant
          name                                           NL 998073644             (BEN and AE)           amount
                                                                                                               384 158.75
 4 BEN MARIN STICHTING MARITIEM RESEARCH INSTITUUT                                         384 158.75
@@ -363,7 +363,7 @@ N° Role  Short                      Legal name         Ctry PIC              Tot
                                     Total                                    3 515 097.50
 
 Coordinator:
-    ­ SINTEF AS (SINTEF)
+    â€“ SINTEF AS (SINTEF)
 
 3.Grant
 Maximum grant amount, total estimated eligible costs and contributions and funding rate:
@@ -445,7 +445,7 @@ RP No
                                                                                                                  into force/10 days
 
                                                                                                                    before starting
-                                                                                                                  date ­ whichever
+                                                                                                                  date â€“ whichever
 
                                                                                                                      is the latest
 
@@ -1689,7 +1689,7 @@ that they comply with their obligations under this Agreement (in particular, by 
 licences and authorisations from the rights holders concerned).
 Where applicable, the granting authority will insert the following information:
 
-    "© ­ [year] ­ [name of the copyright owner]. All rights reserved. Licensed to the [name of granting authority]
+    "Â© â€“ [year] â€“ [name of the copyright owner]. All rights reserved. Licensed to the [name of granting authority]
     under conditions."
 
 16.4Specific rules on IPR, results and background
@@ -2473,13 +2473,13 @@ may apply to the granting authority for a systems and process audit (SPA).
 
 This audit will be carried out as follows:
 
-   Step 1 ­ Application by the beneficiary.
+   Step 1 â€“ Application by the beneficiary.
 
-   Step 2 ­ If the application is accepted, the granting authority will carry out the systems and process
+   Step 2 â€“ If the application is accepted, the granting authority will carry out the systems and process
                audit, complemented by an audit of transactions (on a sample of the beneficiary's Horizon
                Europe or the Euratom Research and Training Programme financial statements).
 
-   Step 3 ­ The audit result will take the form of a risk assessment classification for the beneficiary:
+   Step 3 â€“ The audit result will take the form of a risk assessment classification for the beneficiary:
                low, medium or high.
 
 Low-risk beneficiaries will benefit from less (or less in-depth) ex-post audits (see Article 25) and a
@@ -3693,59 +3693,59 @@ Work        Work Package name                                Lead Beneficiary   
                                                                                   (Person-  Month     Month
 Package No                                                                        Months)
 
-WP1         PROJECT MANAGEMENT & CLUSTERING 1 - SINTEF                            22.40            1         36 D1.1 ­ Quality Management Plan
+WP1         PROJECT MANAGEMENT & CLUSTERING 1 - SINTEF                            22.40            1         36 D1.1 â€“ Quality Management Plan
             ACTIVITIES
-                                                                                                             D1.2 ­ Interim progress reports
+                                                                                                             D1.2 â€“ Interim progress reports
 
-                                                                                                             D1.3 ­ Data Management Plan
+                                                                                                             D1.3 â€“ Data Management Plan
 
-                                                                                                             D1.4 ­ IPR Management Plan
+                                                                                                             D1.4 â€“ IPR Management Plan
 
-                                                                                                             D1.5 ­ Quality Management Plan (M18
+                                                                                                             D1.5 â€“ Quality Management Plan (M18
 
                                                                                                              revision)
 
-                                                                                                             D1.6 ­ Interim progress reports (M25
+                                                                                                             D1.6 â€“ Interim progress reports (M25
 
                                                                                                              second version )
 
-                                                                                                             D1.7 ­ Data Management Plan (M36
+                                                                                                             D1.7 â€“ Data Management Plan (M36
 
                                                                                                              revision)
 
-                                                                                                             D1.8 ­ IPR- Management plan (M36
+                                                                                                             D1.8 â€“ IPR- Management plan (M36
 
                                                                                                              revision)
 
-WP2         GLOBAL FRAMEWORK DEFINITION                      2 - Sunlit Sea       30.10            1         36 D2.1 ­ Use case scenario basis for typical,
+WP2         GLOBAL FRAMEWORK DEFINITION                      2 - Sunlit Sea       30.10            1         36 D2.1 â€“ Use case scenario basis for typical,
             & GENERAL SPECIFICATIONS OF THE
             FLOATING PV SOLUTION                                                                             rough location
 
-                                                                                                             D2.2 ­ Requirements for surface mooring
+                                                                                                             D2.2 â€“ Requirements for surface mooring
 
                                                                                                              system between FPV array and breakwater
 
-                                                                                                             D2.3 ­ High level understanding of the
+                                                                                                             D2.3 â€“ High level understanding of the
 
                                                                                                              system general loads
 
-                                                                                                             D2.4 ­ Establishing a technical stakeholders
+                                                                                                             D2.4 â€“ Establishing a technical stakeholders
 
                                                                                                              advisory board
 
-WP3         DEVELOPMENT OF THE FLOATING PV                   6 - Clement Germany  39.40            5         16 D3.1 ­ Design description of internal
+WP3         DEVELOPMENT OF THE FLOATING PV                   6 - Clement Germany  39.40            5         16 D3.1 â€“ Design description of internal
             SOLUTION BASED ON THE BREAKWATER
             CONCEPT                                                                                          floating PV components
 
-                                                                                                             D3.2 ­ Floating breakwater design (shape,
+                                                                                                             D3.2 â€“ Floating breakwater design (shape,
 
                                                                                                              size, and composition)
 
-                                                                                                             D3.3 ­ Anchoring and connections to PV
+                                                                                                             D3.3 â€“ Anchoring and connections to PV
 
                                                                                                              system
 
-                                                                                                             D3.4 ­ Summary of global system design
+                                                                                                             D3.4 â€“ Summary of global system design
 
                                                                                                                                                              4
 Project: 101083342 -- SUREWAVE -- HORIZON-CL5-2021-D3-03
@@ -3759,61 +3759,61 @@ Work        Work Package name                                Lead Beneficiary  E
                                                                                (Person-  Month      Month
 Package No                                                                     Months)
 
-WP4         NEW CIRCULAR MATERIAL SOLUTIONS 5 - ACCIONA                        35.00            5          20 D4.1 ­ Design and characterization of the
+WP4         NEW CIRCULAR MATERIAL SOLUTIONS 5 - ACCIONA                        35.00            5          20 D4.1 â€“ Design and characterization of the
 
                                                                                                            new circular material solutions
 
-                                                                                                           D4.2 ­ Development, validation and
+                                                                                                           D4.2 â€“ Development, validation and
 
                                                                                                            testing at laboratory level of the breakwater
 
                                                                                                            prototype
 
-                                                                                                           D4.3 ­ Breakwater prototype
+                                                                                                           D4.3 â€“ Breakwater prototype
 
-WP5         PREDICTIVE MODELLING AND                         3 - Ceit          82.50            6          34 D5.1 ­ Report on coupled aero-
+WP5         PREDICTIVE MODELLING AND                         3 - Ceit          82.50            6          34 D5.1 â€“ Report on coupled aero-
             SIMULATION TOOLS FOR MATERIAL
             PROPERTIES AND STRUCTURAL                                                                      hydrodynamic analyses and design
             INTEGRITY MANAGEMENT
                                                                                                            optimization
 
-                                                                                                           D5.2 ­ Empirical-based concrete properties
+                                                                                                           D5.2 â€“ Empirical-based concrete properties
 
                                                                                                            modelling tool
 
-                                                                                                           D5.3 ­ Report on structural integrity
+                                                                                                           D5.3 â€“ Report on structural integrity
 
                                                                                                            assessment
 
-                                                                                                           D5.4 ­ Report on monitoring strategy
+                                                                                                           D5.4 â€“ Report on monitoring strategy
 
-                                                                                                           D5.5 ­ Fatigue crack propagation
+                                                                                                           D5.5 â€“ Fatigue crack propagation
 
                                                                                                            algorithms
 
-                                                                                                           D5.6 ­ Integrated Structural Health
+                                                                                                           D5.6 â€“ Integrated Structural Health
 
                                                                                                            Management System
 
-                                                                                                           D5.7 ­ Modelling tools validation report
+                                                                                                           D5.7 â€“ Modelling tools validation report
 
-WP6         TECHNICAL VALIDATION OF THE                      1 - SINTEF        75.10            13         36 D6.1 ­ Report on ultimate strength capacity
+WP6         TECHNICAL VALIDATION OF THE                      1 - SINTEF        75.10            13         36 D6.1 â€“ Report on ultimate strength capacity
             FLOATING PV SOLUTION
                                                                                                            of each connection
 
-                                                                                                           D6.2 ­ Report on basin tests results
+                                                                                                           D6.2 â€“ Report on basin tests results
 
-                                                                                                           D6.3 ­ Report on fatigue performances
+                                                                                                           D6.3 â€“ Report on fatigue performances
 
-                                                                                                           D6.4 ­ Marine long-term degradation of
+                                                                                                           D6.4 â€“ Marine long-term degradation of
 
                                                                                                            concrete breakwater
 
-WP7         INTEGRATED SUSTAINABILITY                        7 - IFEU          33.00            1          36 D7.1 ­ Interim report on sustainability
+WP7         INTEGRATED SUSTAINABILITY                        7 - IFEU          33.00            1          36 D7.1 â€“ Interim report on sustainability
             ASSESSMENT
                                                                                                            definitions and settings
 
-                                                                                                           D7.2 ­ Report on technological qualitative
+                                                                                                           D7.2 â€“ Report on technological qualitative
 
                                                                                                            assessment
 
@@ -3829,27 +3829,27 @@ Work        Work Package name                                Lead Beneficiary  E
                                                                                (Person-  Month     Month
 Package No                                                                     Months)
 
-                                                                                                          D7.3 ­ Report on environmental assessment
-                                                                                                          D7.4 ­ Report on economic assessment
-                                                                                                          D7.5 ­ Report on social assessment
-                                                                                                          D7.6 ­ Report on integrated sustainability
+                                                                                                          D7.3 â€“ Report on environmental assessment
+                                                                                                          D7.4 â€“ Report on economic assessment
+                                                                                                          D7.5 â€“ Report on social assessment
+                                                                                                          D7.6 â€“ Report on integrated sustainability
                                                                                                           assessment
 
-WP8         DISSEMINATION, COMMUNICATION,                    2 - Sunlit Sea    24.20            1         36 D8.1 ­ Dissemination, Exploitation &
+WP8         DISSEMINATION, COMMUNICATION,                    2 - Sunlit Sea    24.20            1         36 D8.1 â€“ Dissemination, Exploitation &
 
             EXPLOITATION & SOCIETAL ENGAGEMENT                                                            Communication Master Plan
 
-                                                                                                          D8.2 ­ Report on societal needs and
+                                                                                                          D8.2 â€“ Report on societal needs and
 
                                                                                                           engagement
 
-                                                                                                          D8.3 ­ Technical Brochure
+                                                                                                          D8.3 â€“ Technical Brochure
 
-                                                                                                          D8.4 ­ Exploitation Pathways & Definitive
+                                                                                                          D8.4 â€“ Exploitation Pathways & Definitive
 
                                                                                                           Business Plan
 
-                                                                                                          D8.5 ­ Dissemination, Exploitation &
+                                                                                                          D8.5 â€“ Dissemination, Exploitation &
 
                                                                                                           Communication Master Plan (M18 revision)
 
@@ -3857,7 +3857,7 @@ WP8         DISSEMINATION, COMMUNICATION,                    2 - Sunlit Sea    2
 Project: 101083342 -- SUREWAVE -- HORIZON-CL5-2021-D3-03
                                                                                                          Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
-Work package WP1 ­ PROJECT MANAGEMENT & CLUSTERING ACTIVITIES
+Work package WP1 â€“ PROJECT MANAGEMENT & CLUSTERING ACTIVITIES
 
 Work Package Number WP1   Lead Beneficiary  1. SINTEF
 
@@ -3904,7 +3904,7 @@ offshore energy systems-structures, structural health modelling and predictive t
 of BRIDGE, related to the smart grid integration of the FPV solution as well as related to the business models and citizens
 engagement barriers; 3) EU platforms (Solar Power Europe, Ocean Energy Europe), (ETIP Ocean)
 
-Work package WP2 ­ GLOBAL FRAMEWORK DEFINITION & GENERAL
+Work package WP2 â€“ GLOBAL FRAMEWORK DEFINITION & GENERAL
 SPECIFICATIONS OF THE FLOATING PV SOLUTION
 
 Work Package Number  WP2  Lead Beneficiary  2. Sunlit Sea
@@ -3992,7 +3992,7 @@ input can identify potential show-stoppers and indicate appropriate counter meas
 have informal advise of: 1) project developers requirements, 2) FPV technology providers, 3) regulatory authorities, 4)
 financial institutions, 5) insurance, 6) end-users (energy utilities), 7) installers, 8) O&M entities, and 9) policy-makers.
 
-Work package WP3 ­ DEVELOPMENT OF THE FLOATING PV SOLUTION BASED ON
+Work package WP3 â€“ DEVELOPMENT OF THE FLOATING PV SOLUTION BASED ON
 THE BREAKWATER CONCEPT
 
 Work Package Number WP3  Lead Beneficiary  6. Clement Germany
@@ -4019,7 +4019,7 @@ Aluminium individual modules. The main aspects to be analysed in this task are: 
 avoid conductivities, minimize over-wash, minimize splash zone, compensate non-optimum inclination, etc.); Design of
 optimal string module (to integrate PV module); Use of recyclable material for the string; Improve corrosion behaviour
 of the string; design flexible joints between the floats; Maximizing PV panels cooling; smart sensing of individual floats
-´ movements.
+Â´ movements.
 In addition, the system robustness and durability will be essential, analysing modules protection, minimization of
 electrical connections, accurate design and protection to external environment of the electronics.
 
@@ -4028,7 +4028,7 @@ As precast elements, they are limited in size and are therefore connected to eac
 on preliminary sizes and geometries of the modular and perimetral breakwaters as shown in Section 1.2.1. Following
 the Beaufort scale for wind speeds, the behaviour of floating breakwaters with variable dimensions at real possible wave
 spectra in offshore areas will be investigated with regards to the following criteria:
--Wave breaking or attenuating effect (proportion of reflection and transmission ­ critical link from the breakwater
+-Wave breaking or attenuating effect (proportion of reflection and transmission â€“ critical link from the breakwater
 optimization through coupled aero-hydrodynamics in subtask 5.2.3)
 -Dynamic behaviour
 -Internal load carrying capacity
@@ -4084,7 +4084,7 @@ requirements. It will be developed as a case study for a very exposed location, 
 currents varies. It will consider the definitive concrete breakwater design of Task 4.4 into the global FPV system. This
 task will feed the WP7 to set the project solution scenario (mass-energy balance, etc.).
 
-Work package WP4 ­ NEW CIRCULAR MATERIAL SOLUTIONS
+Work package WP4 â€“ NEW CIRCULAR MATERIAL SOLUTIONS
 
 Work Package Number WP4  Lead Beneficiary           5. ACCIONA
 
@@ -4151,7 +4151,7 @@ options of structural shell solutions with the inner core solutions. Then, a sma
 and preliminary tested at laboratory level to determine its density, mechanical performance and integrity.
 Once this prototype will be validated at this level, it will be tested at harsh environmental conditions in T6.5.
 
-Work package WP5 ­ PREDICTIVE MODELLING AND SIMULATION TOOLS FOR
+Work package WP5 â€“ PREDICTIVE MODELLING AND SIMULATION TOOLS FOR
 MATERIAL PROPERTIES AND STRUCTURAL INTEGRITY MANAGEMENT
 
 Work Package Number WP5  Lead Beneficiary  3. Ceit
@@ -4193,7 +4193,7 @@ Duration: M6-M18):
 Subtask 5.2.1 Aerodynamic analysis: Aerodynamic analysis of the breakwater, immersed in the marine atmospheric
 boundary layer (MABL), will be carried for relevant inflow conditions (wind speed, direction, and turbulence intensity)
 including extreme conditions. The Large eddy simulation models will be employed to capture the flow separation and
-turbulence behind the breakwater. A full scale 3D solver from OpenFOAM® will be employed with appropriate sub-grid
+turbulence behind the breakwater. A full scale 3D solver from OpenFOAMÂ® will be employed with appropriate sub-grid
 stress models. Wind-wave interaction model developed during the ongoing H2020 project UPWARDS will be utilized to
 accurately predict the MABL. The aerodynamic loads will be given as input to T5.3 for Structural integrity assessment
 for the breakwater. Finally, an aerodynamic assessment of the complete system will be performed for extreme wind
@@ -4268,7 +4268,7 @@ Duration: M30-M34): The main scope of this task is to verify, calibrate and vali
 simulation tools using the data produced by targeted validation campaigns (WP4 and WP6), as well as with data collected
 from literature, standards and available third-party databases.
 
-Work package WP6 ­ TECHNICAL VALIDATION OF THE FLOATING PV SOLUTION
+Work package WP6 â€“ TECHNICAL VALIDATION OF THE FLOATING PV SOLUTION
 
 Work Package Number WP6  Lead Beneficiary  1. SINTEF
 
@@ -4302,7 +4302,7 @@ be monitored include:
 -Elevations, motion, accelerations, wave loads for the model test performed at MARIN (for task 6.4)
 -Long term Biofouling deposition and corrosion in rebars on the concrete breakwater in harbor (for task 6.5)
 
-Task 6.2: Critical connections´ ultimate strength performances (Leader: SINTEF; Participants: SIS, CEIT, CLEMENT,
+Task 6.2: Critical connectionsÂ´ ultimate strength performances (Leader: SINTEF; Participants: SIS, CEIT, CLEMENT,
 ACC; Duration: M16-M22):
 The aim of the task is to assess the ultimate strength of the critical components of the floating PV system defined in WP3,
 to check the survivability during extreme scenarios (Storm conditions). It is foreseen that the main critical components
@@ -4318,7 +4318,7 @@ failure rate probability. The task will thus focus on assessing the ultimate str
 1 3 made of steel rope and rubber hinge)
 -Connections between breakwater and solar modules (to be designed in the project)
 -Connections between solar modules. (polyurethane geometry to be further analysed)
-The connections´ prototypes to be tested will be implemented by CLEMENT and SIS. For each of these connections,
+The connectionsÂ´ prototypes to be tested will be implemented by CLEMENT and SIS. For each of these connections,
 main failure modes will be identified (It is foreseen that tension and bending failure will be the two main critical loads,
 but this will be confirmed by structural analyses during the project). Results will also be compared to the structural
 analyses done in WP5 as validation for the numerical models.
@@ -4363,11 +4363,11 @@ The task aims at validating the long-term behaviour of the concrete breakwater s
 mechanisms are responsible for long term degradation of the concrete in marine environment: biofouling deposition
 and corrosion degradation of the rebars. Using sensing technology developed in task 6.1, long term degradation will
 be assessed on a small-scale concrete breakwater prototype (1m wide, 0.5m height, 2m length) at the R&D maritime
-environment demo site of ACC in Port of Gijón (Spain). During this testing, the monitoring systems will provide valuable
+environment demo site of ACC in Port of GijÃ³n (Spain). During this testing, the monitoring systems will provide valuable
 data for the models developed in WP5 as well as insight on the behaviour of the overall technical solutions developed
 in WP3 and WP4.
 
-Work package WP7 ­ INTEGRATED SUSTAINABILITY ASSESSMENT
+Work package WP7 â€“ INTEGRATED SUSTAINABILITY ASSESSMENT
 
 Work Package Number WP7  Lead Beneficiary  7. IFEU
 
@@ -4439,7 +4439,7 @@ industry and policy makers will be derived.
 Project: 101083342 -- SUREWAVE -- HORIZON-CL5-2021-D3-03
                                                                                                          Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
-Work package WP8 ­ DISSEMINATION, COMMUNICATION, EXPLOITATION &
+Work package WP8 â€“ DISSEMINATION, COMMUNICATION, EXPLOITATION &
 SOCIETAL ENGAGEMENT
 
 Work Package Number WP8  Lead Beneficiary  2. Sunlit Sea
@@ -4711,7 +4711,7 @@ D8.5  Business Plan                                       2 - Sunlit Sea  filing
 Project: 101083342 -- SUREWAVE -- HORIZON-CL5-2021-D3-03
                                                                                                          Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
-Deliverable D1.1 ­ Quality Management Plan
+Deliverable D1.1 â€“ Quality Management Plan
 
 Deliverable Number  D1.1                      Lead Beneficiary        1. SINTEF
 Deliverable Name
@@ -4726,7 +4726,7 @@ Description
 Internal document that includes a schedule per task, responsible partner related subtasks, related deliverables, and
 dependencies on other tasks. To be revised on M18. Associated to Task 1.1
 
-Deliverable D1.2 ­ Interim progress reports
+Deliverable D1.2 â€“ Interim progress reports
 
 Deliverable Number  D1.2                      Lead Beneficiary        1. SINTEF
 Deliverable Name
@@ -4741,7 +4741,7 @@ Description
 2 intermediate Progress Reports between the official complete Periodic Reports. There will be a second one in M25.
 Associated to Task 1.1
 
-Deliverable D1.3 ­ Data Management Plan
+Deliverable D1.3 â€“ Data Management Plan
 
 Deliverable Number  D1.3                      Lead Beneficiary        1. SINTEF
 Deliverable Name                                                      SEN - Sensitive
@@ -4758,7 +4758,7 @@ Data Management Plan (DMP), including: [1] Data set reference and name; [2] Data
 metadata; [4] Data sharing; [5] Archiving and long-term preservation. Includes open access to research data. To be
 revised on M36. Associated to Task 1.3
 
-Deliverable D1.4 ­ IPR Management Plan
+Deliverable D1.4 â€“ IPR Management Plan
 
 Deliverable Number  D1.4                         Lead Beneficiary     1. SINTEF
 Deliverable Name    IPR Management Plan
@@ -4774,7 +4774,7 @@ Description
 Document including the IPR management rules in a CA, identifyirng unclear IP situations and establishing the
 corresponding actions during project execution. To be revised on M36. Associated to Task 1.4
 
-Deliverable D1.5 ­ Quality Management Plan (M18 revision)
+Deliverable D1.5 â€“ Quality Management Plan (M18 revision)
 
 Deliverable Number  D1.5                   Lead Beneficiary         1. SINTEF
 Deliverable Name
@@ -4789,7 +4789,7 @@ Description
 Internal document that includes a schedule per task, responsible partner related subtasks, related deliverables, and
 dependencies on other tasks. Associated to Task 1.1
 
-Deliverable D1.6 ­ Interim progress reports (M25 second version )
+Deliverable D1.6 â€“ Interim progress reports (M25 second version )
 
 Deliverable Number  D1.6                   Lead Beneficiary         1. SINTEF
 Deliverable Name
@@ -4802,7 +4802,7 @@ Due Date (month)                                                    WP1
 Description
 2 intermediate Progress Reports between the official complete Periodic Reports. Associated to Task 1.1
 
-Deliverable D1.7 ­ Data Management Plan (M36 revision)
+Deliverable D1.7 â€“ Data Management Plan (M36 revision)
 
 Deliverable Number  D1.7                   Lead Beneficiary         1. SINTEF
 Deliverable Name                                                    SEN - Sensitive
@@ -4819,7 +4819,7 @@ Data Management Plan (DMP), including: [1] Data set reference and name; [2] Data
 metadata; [4] Data sharing; [5] Archiving and long-term preservation. Includes open access to research data. Associated
 to Task 1.3
 
-Deliverable D1.8 ­ IPR- Management plan (M36 revision)
+Deliverable D1.8 â€“ IPR- Management plan (M36 revision)
 
 Deliverable Number  D1.8                   Lead Beneficiary         1. SINTEF
 Deliverable Name                                                    SEN - Sensitive
@@ -4838,7 +4838,7 @@ Description
 Document including the IPR management rules in a CA, identifyirng unclear IP situations and establishing the
 corresponding actions during project execution. Associated to Task 1.4
 
-Deliverable D2.1 ­ Use case scenario basis for typical, rough location
+Deliverable D2.1 â€“ Use case scenario basis for typical, rough location
 
 Deliverable Number  D2.1                   Lead Beneficiary               1. SINTEF
 Deliverable Name
@@ -4854,7 +4854,7 @@ In this report, several offshore locations with extreme environmental conditions
 corrosion and biofouling will be analysed. The worst-case scenarios for a 20 years return period, in accordance with
 DNV RP 0584 will also be defined. Associated to Task 2.1.
 
-Deliverable D2.2 ­ Requirements for surface mooring system between FPV array and
+Deliverable D2.2 â€“ Requirements for surface mooring system between FPV array and
 breakwater
 
 Deliverable Number  D2.2                   Lead Beneficiary               6. Clement Germany
@@ -4873,7 +4873,7 @@ as basic design criteria regarding required force transmission, moveability, geo
 properties, dynamic behavior, and durability requirements, which serve as a basis for further design of components in
 WP3. Associated to tasks 2.2 and 2.3.
 
-Deliverable D2.3 ­ High level understanding of the system general loads
+Deliverable D2.3 â€“ High level understanding of the system general loads
 
 Deliverable Number  D2.3                   Lead Beneficiary               2. Sunlit Sea
 Deliverable Name
@@ -4892,7 +4892,7 @@ on the full system. Associated with task 2.1, 2.2 and 2.3
 Project: 101083342 -- SUREWAVE -- HORIZON-CL5-2021-D3-03
                                                                                                          Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
-Deliverable D2.4 ­ Establishing a technical stakeholders advisory board
+Deliverable D2.4 â€“ Establishing a technical stakeholders advisory board
 
 Deliverable Number  D2.4                   Lead Beneficiary                    2. Sunlit Sea
 Deliverable Name
@@ -4905,7 +4905,7 @@ Due Date (month)                                                               W
 Description
 The deliverable is signed intentions of relevant stakeholders participating in the SHB. Associated with task 2.4
 
-Deliverable D3.1 ­ Design description of internal floating PV components
+Deliverable D3.1 â€“ Design description of internal floating PV components
 
 Deliverable Number  D3.1                   Lead Beneficiary                    2. Sunlit Sea
 Deliverable Name
@@ -4920,7 +4920,7 @@ Description
 Delivered as design documentation for adaptation of floating solar panels for extreme conditions, integrated with novel
 wave breaker technology. Associated with tasks 3.1, 3.4 and to limited extent 3.2 and 3.3
 
-Deliverable D3.2 ­ Floating breakwater design (shape, size, and composition)
+Deliverable D3.2 â€“ Floating breakwater design (shape, size, and composition)
 
 Deliverable Number  D3.2                   Lead Beneficiary                    6. Clement Germany
 Deliverable Name
@@ -4937,7 +4937,7 @@ breakwater solution, determined during the analysis, and will be prepared as bas
 The relationship between reflection and transmission, the dynamic behavior, and the force transfer will also be presented
 for various realistic wave spectra and breakwater cubatures as intermediate results. Associated to task 3.2.
 
-Deliverable D3.3 ­ Anchoring and connections to PV system
+Deliverable D3.3 â€“ Anchoring and connections to PV system
 
 Deliverable Number  D3.3                   Lead Beneficiary                    6. Clement Germany
 Deliverable Name
@@ -4960,7 +4960,7 @@ on the technical requirements from D2.2, the fulfillment of these criteria for m
 effectiveness, compatibility with the arrangement of power distribution cables, and functionality of the connections to
 the FPV array is evaluated. Associated to tasks 3.3 and 3.4.
 
-Deliverable D3.4 ­ Summary of global system design
+Deliverable D3.4 â€“ Summary of global system design
 
 Deliverable Number  D3.4                   Lead Beneficiary     2. Sunlit Sea
 Deliverable Name
@@ -4975,7 +4975,7 @@ Description
 Delivered as holistic design documentation for full FPV solution, based on metocean conditions and full system design.
 Associated with tasks 3.1, 3.2, 3.3, and particularly 2.1-3.4
 
-Deliverable D4.1 ­ Design and characterization of the new circular material solutions
+Deliverable D4.1 â€“ Design and characterization of the new circular material solutions
 
 Deliverable Number  D4.1                   Lead Beneficiary     5. ACCIONA
 Deliverable Name
@@ -4991,7 +4991,7 @@ Detailed description of the design and characterization of the new circular mate
 concrete formulations developed for the structural shell and the inner core, as well as the durability assessment of the
 breakwater interface. Associated with Task 4.1,Task 4.2 and Task 4.3
 
-Deliverable D4.2 ­ Development, validation and testing at laboratory level of the breakwater
+Deliverable D4.2 â€“ Development, validation and testing at laboratory level of the breakwater
 prototype
 
 Deliverable Number  D4.2                   Lead Beneficiary     5. ACCIONA
@@ -5008,7 +5008,7 @@ Selection of the optimal solution for the breakwater attending to the different 
 shell solutions with the inner core solutions and development and testing of a small prototype of the breakwater at lab
 scale TRL4. Associated with Task 4.4
 
-Deliverable D4.3 ­ Breakwater prototype
+Deliverable D4.3 â€“ Breakwater prototype
 
 Deliverable Number  D4.3                   Lead Beneficiary     5. ACCIONA
 
@@ -5026,7 +5026,7 @@ Due Date (month)    pilot, prototype                                    WP4
 Description
 Proof of the breakwater developed with a reduced scale of 1m (wide), 0.5 (heigh) , 2m (length). Associated to task 4.4
 
-Deliverable D5.1 ­ Report on coupled aero-hydrodynamic analyses and design optimization
+Deliverable D5.1 â€“ Report on coupled aero-hydrodynamic analyses and design optimization
 
 Deliverable Number  D5.1                   Lead Beneficiary             4. MARIN
 Deliverable Name
@@ -5043,7 +5043,7 @@ hydrodynamic calculations in Task 5.2. The task aims to (i) quantify wind and wa
 states on the structure, and (ii) use these loads for designing the layout of the PV + breakwater system. Results shall be
 validated through wave basin tests in Task 6.4. Associated to Task 5.2.
 
-Deliverable D5.2 ­ Empirical-based concrete properties modelling tool
+Deliverable D5.2 â€“ Empirical-based concrete properties modelling tool
 
 Deliverable Number  D5.2                   Lead Beneficiary             1. SINTEF
 Deliverable Name                                                        SEN - Sensitive
@@ -5059,7 +5059,7 @@ Description
 The demo will consist of a model/software to predict the concrete mechanical properties using Artificial Neural Network
 (ANN) or empirical based formulation. The model will utilize experimental data from WP4. Associated to task 5.1.
 
-Deliverable D5.3 ­ Report on structural integrity assessment
+Deliverable D5.3 â€“ Report on structural integrity assessment
 
 Deliverable Number  D5.3                   Lead Beneficiary             3. Ceit
 Deliverable Name
@@ -5079,7 +5079,7 @@ Methodology and standards used to ensure the safe, reliable and durable operatio
 the structure. Comparison of the results obtained by means of finite elements with reference values of each material.
 Associated to Task 5.3
 
-Deliverable D5.4 ­ Report on monitoring strategy
+Deliverable D5.4 â€“ Report on monitoring strategy
 
 Deliverable Number  D5.4                   Lead Beneficiary         3. Ceit
 Deliverable Name
@@ -5094,7 +5094,7 @@ Description
 Selected locations and monitoring techniques (accelerometers, strain gauges, displacement sensors, corrosion sensors,
 etc.) to monitor the structural health of the most critical components. Associated to Subtask 5.3.3
 
-Deliverable D5.5 ­ Fatigue crack propagation algorithms
+Deliverable D5.5 â€“ Fatigue crack propagation algorithms
 
 Deliverable Number  D5.5                   Lead Beneficiary         3. Ceit
 Deliverable Name                                                    SEN - Sensitive
@@ -5110,7 +5110,7 @@ Description
 Simulation algorithms to calculate stress intensity factors (SIFs) and fatigue crack propagations in cracked components
 taking as input the geometry (component and crack), applied loads and material properties. Associated to subtask 5.4.1
 
-Deliverable D5.6 ­ Integrated Structural Health Management System
+Deliverable D5.6 â€“ Integrated Structural Health Management System
 
 Deliverable Number  D5.6                   Lead Beneficiary         3. Ceit
 Deliverable Name                                                    SEN - Sensitive
@@ -5126,7 +5126,7 @@ Description
 Numerical tool that allows performing a diagnosis of the structural health of the most critical components and calculating
 the remaining service life of these components based on the parameters monitored experimentally. Associated to task 5.4
 
-Deliverable D5.7 ­ Modelling tools validation report
+Deliverable D5.7 â€“ Modelling tools validation report
 
 Deliverable Number  D5.7                   Lead Beneficiary         3. Ceit
 Deliverable Name                                                    SEN - Sensitive
@@ -5145,7 +5145,7 @@ Description
 Report of the validation of the developed modelling and numerical tools through the comparison of the numerical results
 with data obtained in experiments, standards and databases. Associated to task 5.5
 
-Deliverable D6.1 ­ Report on ultimate strength capacity of each connection
+Deliverable D6.1 â€“ Report on ultimate strength capacity of each connection
 
 Deliverable Number  D6.1                           Lead Beneficiary          1. SINTEF
 Deliverable Name
@@ -5161,7 +5161,7 @@ In this report, the ultimate strength of the critical
 Components (i.e. Mechanical joint and connection systems) of the floating PV system defined in WP3, to check the
 survivability during extreme scenarios (Storm conditions) will be reported. Associated to Task 6.2
 
-Deliverable D6.2 ­ Report on basin tests results
+Deliverable D6.2 â€“ Report on basin tests results
 
 Deliverable Number  D6.2                           Lead Beneficiary          4. MARIN
 Deliverable Name
@@ -5178,7 +5178,7 @@ conditions, physical model geometry, weight distributions), data analysis, key r
 loads, interconnector loads, visual observations) and conclusions. The conclusions shall also reflect on the feasibility
 of the design.Associated to task 6.4
 
-Deliverable D6.3 ­ Report on fatigue performances
+Deliverable D6.3 â€“ Report on fatigue performances
 
 Deliverable Number  D6.3                           Lead Beneficiary          1. SINTEF
 Deliverable Name
@@ -5197,7 +5197,7 @@ few selected load cases will be addressed using experimental testing. Associated
 Project: 101083342 -- SUREWAVE -- HORIZON-CL5-2021-D3-03
                                                                                                          Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
-Deliverable D6.4 ­ Marine long-term degradation of concrete breakwater
+Deliverable D6.4 â€“ Marine long-term degradation of concrete breakwater
 
 Deliverable Number  D6.4                   Lead Beneficiary                    5. ACCIONA
 Deliverable Name
@@ -5212,7 +5212,7 @@ Description
 Long-term validation of the small-scale breakwater prototype at harsh environmental conditions achieving a TRL 5.
 Associated to task 6.5
 
-Deliverable D7.1 ­ Interim report on sustainability definitions and settings
+Deliverable D7.1 â€“ Interim report on sustainability definitions and settings
 
 Deliverable Number  D7.1                   Lead Beneficiary                    7. IFEU
 Deliverable Name
@@ -5227,7 +5227,7 @@ Description
 Goal and scope questions, general definitions and settings are defined for the whole WP7. The purpose ist to ensure
 coherent analyses in all tasks. Associated to task 7.1
 
-Deliverable D7.2 ­ Report on technological qualitative assessment
+Deliverable D7.2 â€“ Report on technological qualitative assessment
 
 Deliverable Number  D7.2                   Lead Beneficiary                    1. SINTEF
 Deliverable Name
@@ -5242,7 +5242,7 @@ Description
 In this report, technological indicators (maturity, circularity/suitability for a circular economy, durability and risks
 for accidents) of the systems and reference systems will be evaluated and reported. Associated to task 7.2.
 
-Deliverable D7.3 ­ Report on environmental assessment
+Deliverable D7.3 â€“ Report on environmental assessment
 
 Deliverable Number  D7.3                   Lead Beneficiary                    7. IFEU
 Deliverable Name
@@ -5261,7 +5261,7 @@ provided. Associated to Task 7.3
 Project: 101083342 -- SUREWAVE -- HORIZON-CL5-2021-D3-03
                                                                                                          Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
-Deliverable D7.4 ­ Report on economic assessment
+Deliverable D7.4 â€“ Report on economic assessment
 
 Deliverable Number  D7.4                         Lead Beneficiary            2. Sunlit Sea
 Deliverable Name
@@ -5274,7 +5274,7 @@ Due Date (month)                                                             WP7
 Description
 Delivered as report. Including full system analysis, from cradle to grave. Associated with Task 7.4
 
-Deliverable D7.5 ­ Report on social assessment
+Deliverable D7.5 â€“ Report on social assessment
 
 Deliverable Number  D7.5                         Lead Beneficiary            7. IFEU
 Deliverable Name
@@ -5287,7 +5287,7 @@ Due Date (month)                                                             WP7
 Description
 Analysis of social sustainability aspects. Conclusions and recommendations are provided. Associated to task 7.5
 
-Deliverable D7.6 ­ Report on integrated sustainability assessment
+Deliverable D7.6 â€“ Report on integrated sustainability assessment
 
 Deliverable Number  D7.6                         Lead Beneficiary            7. IFEU
 Deliverable Name
@@ -5302,7 +5302,7 @@ Description
 Integration of results from tasks 7.2 to 7.5. Containing conclusions and recommendations to all relevant stakeholder
 groups such as developers, industry and policy makers. Associated to task 7.6
 
-Deliverable D8.1 ­ Dissemination, Exploitation & Communication Master Plan
+Deliverable D8.1 â€“ Dissemination, Exploitation & Communication Master Plan
 
 Deliverable Number  D8.1                         Lead Beneficiary            2. Sunlit Sea
 Deliverable Name
@@ -5322,7 +5322,7 @@ and exploitation routes. To be revised on M18. Associated to Task 8.2
 Project: 101083342 -- SUREWAVE -- HORIZON-CL5-2021-D3-03
                                                                                                          Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
-Deliverable D8.2 ­ Report on societal needs and engagement
+Deliverable D8.2 â€“ Report on societal needs and engagement
 
 Deliverable Number  D8.2                    Lead Beneficiary          7. IFEU
 Deliverable Name
@@ -5337,7 +5337,7 @@ Description
 Feedback and engagement from diverse societal groups such as local marine industries, citizens, coastal associations,
 etc. Associated to Task 8.1
 
-Deliverable D8.3 ­ Technical Brochure
+Deliverable D8.3 â€“ Technical Brochure
 
 Deliverable Number  D8.3                    Lead Beneficiary          2. Sunlit Sea
 Deliverable Name                                                      PU - Public
@@ -5353,7 +5353,7 @@ Description
 20+ page technical brochure for industry stakeholders summarising the results, which will include graphics and
 photographs. Associated to Task 8.3
 
-Deliverable D8.4 ­ Exploitation Pathways & Definitive Business Plan
+Deliverable D8.4 â€“ Exploitation Pathways & Definitive Business Plan
 
 Deliverable Number  D8.4                    Lead Beneficiary          2. Sunlit Sea
 Deliverable Name                                                      SEN - Sensitive
@@ -5370,7 +5370,7 @@ Plan including: 1) Key Exploitable Results (KER) analysis and IPR analysis; 2) V
 analysis; 3): Value proposition and value proposition testing; 4) Development of business models, business plans and
 exploitation action plans. Associated to Task 8.4
 
-Deliverable D8.5 ­ Dissemination, Exploitation & Communication Master Plan (M18 revision)
+Deliverable D8.5 â€“ Dissemination, Exploitation & Communication Master Plan (M18 revision)
 
 Deliverable Number  D8.5                    Lead Beneficiary          2. Sunlit Sea
 Deliverable Name
@@ -5472,7 +5472,7 @@ number                                                        No(s)         Deta
 10      The technically feasible solution of the breakwater WP3             Research new measures to prevent biofouling (Cleaning/coatings) in accordance with WP4
         is not cost-efficient                                               Alternative analysis and use of existing databases and SoA literature data will be carried out
                                                                             to supplement data gaps for energy and mass balance.
-        Circular materials at individual (shell / core) or at WP4           New strategy of approach through project partners´ clusters and through SAB advise and
+        Circular materials at individual (shell / core) or at WP4           New strategy of approach through project partnersÂ´ clusters and through SAB advise and
         combination level of them show low performance                      contacts
 
         Numerical models do not correctly predict material WP5
@@ -5514,7 +5514,7 @@ Structural reliable offshore floating PV solution integrating circular
                                                       ACRONYM: SUREWAVE | Research and Innovation Action
 
 0. HISTORY OF CHANGES.....................................................................................................................................1
-   0.1 BETWEEN PROPOSAL AND SYGMA 2 SUBMISSION ­ JUNE 10, 2022 ................................................................. 1
+   0.1 BETWEEN PROPOSAL AND SYGMA 2 SUBMISSION â€“ JUNE 10, 2022 ................................................................. 1
 
 1. EXCELLENCE ....................................................................................................................................................2
    1.1 OBJECTIVES AND AMBITION ............................................................................................................................... 2
@@ -5535,7 +5535,7 @@ Structural reliable offshore floating PV solution integrating circular
 
 Changes are presented in reverse chronological order.
 
-0.1 BETWEEN PROPOSAL AND SYGMA 2 SUBMISSION ­ JUNE 24 2022
+0.1 BETWEEN PROPOSAL AND SYGMA 2 SUBMISSION â€“ JUNE 24 2022
 
 The main changes from the submitted proposal are identified below.
 
@@ -5557,7 +5557,7 @@ Annex 1 Part B                 Plan just before the end of the first reporting p
                                Creation of section 4 in the DoA Annex I Part B for `ethics self-assessment'
                                with the information included in the proposal
 
-                               101083342 SUREWAVE­ Part B ­ Page number 1 of 39
+                               101083342 SUREWAVEâ€“ Part B â€“ Page number 1 of 39
                                                                                                               Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 1. EXCELLENCE
@@ -5593,9 +5593,9 @@ massive deployment of Offshore FPV at European and worldwide level.
 
 1 https://ec.europa.eu/energy/sites/ener/files/offshore_renewable_energy_strategy.pdf
 2 https://leadventgrp.com/blog/the-state-of-floating-pv-in-europe-and-asia/
-3 Manish Kumar, Humaid Mohammed Niyaz, Rajesh Gupta ­ "Challenges and opportunities towards the development of floating photovoltaic systems" ­ Elsevier 2021)
+3 Manish Kumar, Humaid Mohammed Niyaz, Rajesh Gupta â€“ "Challenges and opportunities towards the development of floating photovoltaic systems" â€“ Elsevier 2021)
 
-                                                   101083342 SUREWAVE­ Part B ­ Page number 2 of 39
+                                                   101083342 SUREWAVEâ€“ Part B â€“ Page number 2 of 39
                                                                                                               Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
                                                      FIGURE 1-1: CONCEPTUAL APPROACH OF SUREWAVE
@@ -5638,7 +5638,7 @@ O3-PREDICTIVE COMPUTATIONAL MODELLING & SIMULATION FRAMEWORK DEVELOPMENT COMBINI
            FPV solution in service and to establish inspection, maintenance and replacement periods by combining
            structural health monitoring, corrosion management and fatigue assessments and thereby reducing
 
-                                                      101083342 SUREWAVE­ Part B ­ Page number 3 of 39
+                                                      101083342 SUREWAVEâ€“ Part B â€“ Page number 3 of 39
                                                      Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 CAPEX and OPEX.
@@ -5666,7 +5666,7 @@ O5-SOCIETAL BENEFITS MAXIMIZATION while avoiding potential negative impacts of o
        Creating new businesses and job opportunities for on-site shore assembly, transport, installation, O&M.
 
 O6-ENVIRONMENTAL IMPACT MINIMIZATION: SUREWAVE will massively extend the area suitable for large scale
-PV installation supporting the EU in powering a decarbonized economy in time for the 1.5°C goal.
+PV installation supporting the EU in powering a decarbonized economy in time for the 1.5Â°C goal.
 
        A specific Life Cycle Assessment (LCA) and elements of Environmental Impact Assessment (EIA) will
            ensure that targeted GHG savings are really achieved throughout the supply chain by circularity and that
@@ -5717,10 +5717,10 @@ still novel for offshore areas which present several disadvantages (exposure to 
 
 4 https://etipwind.eu/set-plan/
 5 Thi Thu Em Vo, Hyeyoung Ko, Junho Huh, and Namje Park. Overview of Possibilities of Solar Floating Photovoltaic Systems in the OffShore Industry. Page 6.
-6 Santafé, M.R.; Gisbert, P.F.; Sanchez-Romero, F.-J.; Soler, J.B.T.; Gozálvez, J.J.F.; Gisbert, C.M.F. Implementation of a photovoltaic floating cover for irrigation reservoirs. J. Clean.
-Prod. 2014, 66, 568­570.
+6 SantafÃ©, M.R.; Gisbert, P.F.; Sanchez-Romero, F.-J.; Soler, J.B.T.; GozÃ¡lvez, J.J.F.; Gisbert, C.M.F. Implementation of a photovoltaic floating cover for irrigation reservoirs. J. Clean.
+Prod. 2014, 66, 568â€“570.
 
-                                                   101083342 SUREWAVE­ Part B ­ Page number 4 of 39
+                                                   101083342 SUREWAVEâ€“ Part B â€“ Page number 4 of 39
                                                                                                               Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 aquatic species, all of which affect the life cycle and efficiency of energy production). There are few studies related
@@ -5801,13 +5801,13 @@ for the structural integrity.
 This project aims to show how floating breakwaters can break or attenuate the waves that are harmful to the
 floating PV systems. At the same time, the overall structure should safely and non-destructively conduct
 
-7 Yousuf, H.; Khokhar, M.Q.; Zahid, M.A.; Kim, J.; Kim, Y.; Cho, E.C.; Cho, Y.H.; Yi, J.S. A Review on Floating Photovoltaic Technology (FPVT). Curr. Photovolt. Res. 2020, 8, 67­78.
+7 Yousuf, H.; Khokhar, M.Q.; Zahid, M.A.; Kim, J.; Kim, Y.; Cho, E.C.; Cho, Y.H.; Yi, J.S. A Review on Floating Photovoltaic Technology (FPVT). Curr. Photovolt. Res. 2020, 8, 67â€“78.
 8 COPYRIGHT: CLEMENT GERMANY
-9 Biesheuvel. "Effectiveness of Floating Breakwaters ­ Wave attenuating floating structures" 2013, TU Delft).
+9 Biesheuvel. "Effectiveness of Floating Breakwaters â€“ Wave attenuating floating structures" 2013, TU Delft).
 10 Cox & Stangland, Designing floating wave attenuators for long period waves, 2014.
-11Ferreras, Peña, López & López, Structural Performance of a Floating Breakwater for Different Mooring Line Typologies, 2014.
+11Ferreras, PeÃ±a, LÃ³pez & LÃ³pez, Structural Performance of a Floating Breakwater for Different Mooring Line Typologies, 2014.
 
-                                                      101083342 SUREWAVE­ Part B ­ Page number 5 of 39
+                                                      101083342 SUREWAVEâ€“ Part B â€“ Page number 5 of 39
                                                                                                             Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 associated forces into the anchorage also in the case of very long waves, even if they do not impair the
@@ -5837,7 +5837,7 @@ extreme conditions Accordingly, the TRL starts at 2  at least the achievement of
 with the technology concept formulated but not yet   of the hydrodynamic simulation together with the
 experimented even at proof-of-concept level.         component validation and basin testing.
 
-Challenge 2: Development of new circular concrete materials for structural offshore component ­ breakwater
+Challenge 2: Development of new circular concrete materials for structural offshore component â€“ breakwater
 shell
 The shell of the breakwater is made of conventional concrete, but SUREWAVE aims to design advanced concrete
 formulation to optimise the weight to performance ratio: Two formulations are investigated in this project: The
@@ -5845,7 +5845,7 @@ UHPFRC (Ultra-High Performance Fibre-Reinforced Concrete) and/or LWAC (Light Wei
 Ultra-High-Performance Fibre-Reinforced Concrete (UHPFRC): 1) optimized packing density of the matrix, with
 no coarse aggregates; 2) ductility enhancement by introduction of fibers to obtain strain-hardening behaviour in
 tension; 3) compressive strength in the range of 120 or more MPa (very much higher than the conventional
-reinforce concrete ­ 35-60 MPa); 4) ability to self-heal and seal cracks during their lifetime thanks to its own
+reinforce concrete â€“ 35-60 MPa); 4) ability to self-heal and seal cracks during their lifetime thanks to its own
 autogenous healing capacity and to the addition of crystalline waterproofing admixtures; and 5) high durability
 is achieved due to of high compactness and low w/b, therefore, the total amount of pores in the microstructure
 is very low (from 3 to 5 %) and they are non-interconnected scale. This feature gives them quite exceptional
@@ -5868,9 +5868,9 @@ PROGRESS BEYOND THE STATE OF THE ART:
 SUREWAVE Project aims to reduce the high amount of cement necessary in UHPFRC (from 850 kg cement/m3 of
 concrete to 350 kg/m3) by substituting it with a combination of ground granulated blast furnace slag (GGBFS)
 
-12 Hassanpour M, Shafigh P, Mahmud HB (2012) Lightweight aggregate concrete fiber reinforcement--a review. Constr Build Mater 37:452­461
+12 Hassanpour M, Shafigh P, Mahmud HB (2012) Lightweight aggregate concrete fiber reinforcement--a review. Constr Build Mater 37:452â€“461
 
-                                                   101083342 SUREWAVE­ Part B ­ Page number 6 of 39
+                                                   101083342 SUREWAVEâ€“ Part B â€“ Page number 6 of 39
                                                                                                             Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 and fly ash (class F), both industrial waste materials. In both cases, also silica fume is used (a co-product from the
@@ -5897,7 +5897,7 @@ admixtures, decreasing the cement content up to a relevant conditions with reduc
 
 60% has been formulated at proof-of-concept level. prototype in exposed marine environment in harbor.
 
-Challenge 3: Development of new Circular concrete materials for non-structural offshore component ­
+Challenge 3: Development of new Circular concrete materials for non-structural offshore component â€“
 
 Breakwater inner core
 
@@ -5955,7 +5955,7 @@ Sapporo, Japan. June 2018.
 17 Bandringa, H., Helder, J., Jaouen, F., Koop, A. "VALIDATION OF CFD FOR RUN-UP AND WAVE IMPACT ON A SEMI SUBMERSIBLE", 3rd International Conference on Violent Flows
 (VF-2016), Osaka, Japan. March 2016.
 
-                                                      101083342 SUREWAVE­ Part B ­ Page number 7 of 39
+                                                      101083342 SUREWAVEâ€“ Part B â€“ Page number 7 of 39
                                                    Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 in terms of its hydrodynamic performance18 19 20.
@@ -6049,13 +6049,13 @@ Methods in Marine Engineering, MARINE 2017
 Civil Engineering, Vol. 13, No. 3, Transaction A: Civil Engineering, September 2015
 22 Schrefler BA, Gawin D, Pesavento F. A Multiphase Model for Concrete: Numerical Solutions and Industrial Applications [A]. Progress in Industrial Mathematics at ECMI 2004 [C],
 2006, pp. 337-350
-23 Videla C, Lo´pez M (2000) Mixture proportioning-- methodology for structural sand-lightweight concrete. ACI Mater J 97(3):281­289
+23 Videla C, LoÂ´pez M (2000) Mixture proportioning-- methodology for structural sand-lightweight concrete. ACI Mater J 97(3):281â€“289
 24 Paulson AJ, Prabhavathy RA, Rekh S, Brindha E (2019) Application of neural network for prediction of compressive strength of silica fume concrete. Int. J. Civ. Eng. Technol. (IJCIET)
-10(2):1859­1867
-25 Ayat H, Kellouche Y, Ghrici M, Boukhatem B (2018) Compressive strength prediction of limestone filler concrete using artificial neural networks. Adv Comput Des 3(3):289­302.
+10(2):1859â€“1867
+25 Ayat H, Kellouche Y, Ghrici M, Boukhatem B (2018) Compressive strength prediction of limestone filler concrete using artificial neural networks. Adv Comput Des 3(3):289â€“302.
 https:// doi.org/10.12989/acd.2018.3.3.289
 
-                                                   101083342 SUREWAVE­ Part B ­ Page number 8 of 39
+                                                   101083342 SUREWAVEâ€“ Part B â€“ Page number 8 of 39
                                                  Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 in the present project. Some efforts must be made to carefully select an adapted ANN type, the input parameters,
@@ -6146,10 +6146,10 @@ harsh conditions for the FPV and secondly to resist to the quick variability of 
 hydrodynamic) and degrading conditions of marine environment. To have a clear understanding of such technical
 challenges, first it is necessary to have an overview of the main technical concepts of the proposed solution (see
 
-26 A. Wholer, Uber die Festigkeitsversuche mit Eisen und Stahl, Zeitschrift fur Bauwesen, vol. 20, pp. 73­106, 1870
-27 Thibbotuwa, U.C.; Cortés, A.; Irizar, A. Ultrasound-Based Smart Corrosion Monitoring System for Offshore Wind Turbines. Appl. Sci. 2022, 12, 808.
+26 A. Wholer, Uber die Festigkeitsversuche mit Eisen und Stahl, Zeitschrift fur Bauwesen, vol. 20, pp. 73â€“106, 1870
+27 Thibbotuwa, U.C.; CortÃ©s, A.; Irizar, A. Ultrasound-Based Smart Corrosion Monitoring System for Offshore Wind Turbines. Appl. Sci. 2022, 12, 808.
 
-                                                      101083342 SUREWAVE­ Part B ­ Page number 9 of 39
+                                                      101083342 SUREWAVEâ€“ Part B â€“ Page number 9 of 39
                                                                                                                Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 Figure 1-1). SUREWAVE concept is based on the development on an innovative external floating breakwater
@@ -6195,7 +6195,7 @@ clearly justified considering the analysis of the offshore extreme conditions. I
 from the breakwater will be maximised for wave periods distributed around 4 to 5s, which are the most detrimental
 wave periods for the installation. Especially the high-frequency wave energy content is critical to the structural
 
-                                                   101083342 SUREWAVE­ Part B ­ Page number 10 of 39
+                                                   101083342 SUREWAVEâ€“ Part B â€“ Page number 10 of 39
                                                                                                               Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 integrity of the PV, as it may induce (i) high slamming loads on the PV through wave breaking and (ii) large
@@ -6290,7 +6290,7 @@ sandwich materials). Within SUREWAVE, it is aimed at optimising both parts of th
 
 28 Original illustration (without SUREWAVE comments and materials) of a schematic example of typical pontoon breakwater from MARINETEK
 
-                                                     101083342 SUREWAVE­ Part B ­ Page number 11 of 39
+                                                     101083342 SUREWAVEâ€“ Part B â€“ Page number 11 of 39
                                                                                                                Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 On one hand, several structural circular material solutions will be researched for the structural shell, mainly
@@ -6355,7 +6355,7 @@ loads exchanged between the breakwaters. All investigations of
 the geometry also take into account the possibilities of
 anchoring in terms of making them less complex as possible.
 
-                                                   101083342 SUREWAVE­ Part B ­ Page number 12 of 39
+                                                   101083342 SUREWAVEâ€“ Part B â€“ Page number 12 of 39
                                                      Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 As shown in Figure 1-9. The SHMS processes inputs from: 1) FIGURE 1-8: EXAMPLE OF WAVE-FIELD ANALYSIS OF WAVE
@@ -6415,7 +6415,7 @@ the SUREWAVE offshore FPV system.
 The methodology followed in the project can be split into three main phases, each connected to a WP structure
 and tasks (see Figure 3-1):
 
-PHASE 1) Offshore FPV ­ GLOBAL FRAMEWORK DEFINITION
+PHASE 1) Offshore FPV â€“ GLOBAL FRAMEWORK DEFINITION
 
 This phase will be carried out through the implementation of the WP2 (General framework definition) and also with
 task 8.1 (Societal engagement) to avoid social barriers. It aims at establishing a basis, general framework,
@@ -6442,16 +6442,16 @@ Breakwater (as external protective-damping structural element); 2) Anchoring/moo
 joints/connexion elements; 4) Energy connection systems; as well as an analysis focusing on the integration
 requirements among the different key elements involving transversal disciplines (electric system, transport,
 
-                            101083342 SUREWAVE­ Part B ­ Page number 13 of 39
+                            101083342 SUREWAVEâ€“ Part B â€“ Page number 13 of 39
                                                                                                               Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 installation, O&M, decommissioning) but also with specific emphasis on specifying the needs on the mechanical
 joining of the breakwater and FPV array as a critical aspect potentially affecting both the structural system
 behaviour and also the cost of the solution. The results of this stage will be the reference point for the other two
 phases at development and validation level, but also for the analysis of exploitation plan and business strategy for
-the SUREWAVE deployment. Offshore FPV ­ TECHNOLOGIES DEVELOPMENT
+the SUREWAVE deployment. Offshore FPV â€“ TECHNOLOGIES DEVELOPMENT
 
-PHASE 2) Offshore FPV ­ TECHNOLOGIES DEVELOPMENT
+PHASE 2) Offshore FPV â€“ TECHNOLOGIES DEVELOPMENT
 
 From the scenario and requirements defined in phase 1, the novel FPV design will
 
@@ -6508,7 +6508,7 @@ and mooring lines will be assessed; 3) Coupled aero-hydrodynamic analysis and de
 optimization toolkit to accurately determine the required gap between the breakwater and the PV panel modules
 in worst-case scenarios.
 
-101083342 SUREWAVE­ Part B ­ Page number 14 of 39
+101083342 SUREWAVEâ€“ Part B â€“ Page number 14 of 39
                                                                   Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 The breakwater itself will endure severe loads as a protective barrier (Wave slamming and pressure load from the
@@ -6581,7 +6581,7 @@ of the computational tools will be done to calibrate and validate the developed 
 using the data produced by targeted validation campaigns (WP4 for the breakwater circular material properties
 and WP6 for the whole system).
 
-PHASE 3) Offshore FPV ­ TESTING AND VALIDATION
+PHASE 3) Offshore FPV â€“ TESTING AND VALIDATION
 
 The third phase of SUREWAVE aims to mature the offshore FPV technology up to TRL5 using a double assessment
 approach: Technical assessment and integral sustainability assessment:
@@ -6596,7 +6596,7 @@ assessment aims to achieve and validate a robust and reliable simulation framewo
 
 29 Park, J.-S.; Kim, Y.J.; Cho, J.-R.; Jeon, S.-J. Early-Age Strength of Ultra-High Performance Concrete in Various Curing Conditions. Materials 2015, 8, 5537-5553
 
-                                                     101083342 SUREWAVE­ Part B ­ Page number 15 of 39
+                                                     101083342 SUREWAVEâ€“ Part B â€“ Page number 15 of 39
                                                                                                               Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 the FPV solution thus having a better understanding of the device's real-life performance allowing a safe reduction
@@ -6662,7 +6662,7 @@ results. It will include the development of a business plan for the replication 
 Health Management System integrating a complete simulation framework useful as a design and dimensioning tool
 for any offshore FPV design, lowering the design costs and de-risking the design and implementation of the solution.
 
-                                                  101083342 SUREWAVE­ Part B ­ Page number 16 of 39
+                                                  101083342 SUREWAVEâ€“ Part B â€“ Page number 16 of 39
                    Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 1.2.3 NATIONAL OR INTERNATIONAL R&D ACTIVITES RELATED TO THE PROJECT
@@ -6752,7 +6752,7 @@ SFI BLUES, Norway  SINTEF is leading a Norwegian Centre for Innovation with focu
 
 In addition, the project will engage strategic technical (T2.1) stakeholders (PV plant operators, project
 
-                   101083342 SUREWAVE­ Part B ­ Page number 17 of 39
+                   101083342 SUREWAVEâ€“ Part B â€“ Page number 17 of 39
                                                                                                               Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 development entities, installers, O&M experts, policy-makers, marine associations) and key social actors (T8.1).
@@ -6815,16 +6815,16 @@ produced in the context of the project and that will not be subjected to commerc
 restrictions will be made available as open data, following the FAIR (Findable, Accessible, Interoperable and
 Reusable) principle. In particular, open data that can be used by third parties, possibly in different contexts, to
 
-30 Wind energy ­ A gender perspective. International Renewable Energy Agency (IRENA). 2020. https://www.irena.org/publications/2020/Jan/Wind-energy-A-gender-perspective
+30 Wind energy â€“ A gender perspective. International Renewable Energy Agency (IRENA). 2020. https://www.irena.org/publications/2020/Jan/Wind-energy-A-gender-perspective
 
-                                                  101083342 SUREWAVE­ Part B ­ Page number 18 of 39
+                                                  101083342 SUREWAVEâ€“ Part B â€“ Page number 18 of 39
                                                                                                               Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 generate new beneficial results, including new open data. In addition, prior to releasing any scientific publication,
 the partner involved will contact the Project Management Committee for revision and validation.
 
 SUREWAVE will provide open access (OA) to research outputs (e.g., publications, data, software, models,
-algorithms, components´ designs, material mixes, etc) through deposition in trusted repositories. In fact, partners
+algorithms, componentsÂ´ designs, material mixes, etc) through deposition in trusted repositories. In fact, partners
 will provide OA to peer-reviewed scientific publications relating to their results. The authors of all peer-reviewed
 scientific publications will choose the most appropriate way of publishing their results, and these publications will
 be stored in an OA trusted repository, during and after the project's life following Article 17 and Annex 5 of the GA.
@@ -6888,7 +6888,7 @@ Reliability: Specifically, reliability will be improved by:
 31 Goswami, Anik, and Pradip Kumar Sadhu. "Degradation analysis and the impacts on feasibility study of FPV systems." Sustainable Energy, Grids and Networks 26 (2021): 100425
 32 Jordan, Dirk C., and Sarah R. Kurtz. "Photovoltaic degradation rates--an analytical review." Progress in photovoltaics: Research and Applications 21.1 (2013): 12-29
 
-                                                     101083342 SUREWAVE­ Part B ­ Page number 19 of 39
+                                                     101083342 SUREWAVEâ€“ Part B â€“ Page number 19 of 39
                                                                                                               Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
        1) The solar panel flat-low design directly in contact with water reduces the potential damages (by 70%)
@@ -6941,7 +6941,7 @@ simulation to enable the quick, accurate, efficient and easy replication and cus
 system based in the novel SUREWAVE concept. This SHSM tool will allow to assess the combination of optimal
 designs of internal FPV components, mechanical joints, external breakwaters for a specific or a combination of
 required offshore conditions not only for worst scenarios but in middle and good scenarios for application in other
-sea basins, allowing a safe reduction in the over-engineering of the offshore FPV devices´ specifications.
+sea basins, allowing a safe reduction in the over-engineering of the offshore FPV devicesÂ´ specifications.
 
 The SHSM platform will be developed to integrate the novel breakwater solution for offshore extreme conditions
 with the internal FPV structures and considering different parametrizable mechanical connections (anchoring,
@@ -6955,7 +6955,7 @@ at project start and end, using a recognised calculation methodology)
 
 SUREWAVE will reduce FPV CAPEX mainly with the circular concrete breakwater concept, and other aspects:
 
-                                                  101083342 SUREWAVE­ Part B ­ Page number 20 of 39
+                                                  101083342 SUREWAVEâ€“ Part B â€“ Page number 20 of 39
                                                                                                                Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
         Reduction of design & fabrication costs: 1) internal FPV strings from pressed, rolled marine grade
@@ -7019,13 +7019,13 @@ Project case: A simulation has been performed using PVsyst (referent SW tool for
 33 [Global Market Trends and Statistics of Floating Solar Celine Paton, SERIS, NUS 12 October 2021]
 34 Calculated example for 10 MWp ground mounted PV system according to NREL: Model of Operation and Maintenance Costs for Photovoltaic Systems
 
-                                                      101083342 SUREWAVE­ Part B ­ Page number 21 of 39
+                                                      101083342 SUREWAVEâ€“ Part B â€“ Page number 21 of 39
                                                                                                               Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 following results. There have not been made any optimization of the physical footprint of the installation or
 electrical optimization. There has not been assumed any transmission losses from the site. The calculated thermal
 losses are -5.4 %. There has not been accounted for any additional gains due to cooling, which can be substantially
-more than 5 %, due to the average air and water temperature being below standard testing condition (25°C).
+more than 5 %, due to the average air and water temperature being below standard testing condition (25Â°C).
 
 The following assumptions have been done for the SUREWAVE solution, assuming that it reaches commercial, high-
 
@@ -7052,11 +7052,11 @@ production costs, labour, installation, soft                 wave)
 costs. The CAPEX of land locked system to be
 used in SUREWAVE project is assumed to 606         Material                  Price Low              Tall
 /kWp which is lower than the existing 780
-/kWp because the mooring and anchoring             Concrete                  120/m3 17.1 m³  25.5 m³
+/kWp because the mooring and anchoring             Concrete                  120/m3 17.1 mÂ³  25.5 mÂ³
 system designed for the breakwater will be
 used for FPV solutions. In addition, it is likely  Reinforcement             1375/t 3.3 t    4.8 t
 that installations may not require
-breakwaters on all four sides. It is also likely   Polystyrene               115/m3 63 m³    106.5 m³
+breakwaters on all four sides. It is also likely   Polystyrene               115/m3 63 mÂ³    106.5 mÂ³
 
                                                    Ancillary components 2,500/unit 1         1
 
@@ -7081,7 +7081,7 @@ the general price reduction trend from SERIS market report indicates continued p
 technology advances. SUREWAVE does not claim that the CAPEX of the system will be lower than land-locked
 solutions in the future, but it is likely that both will continue to go down in price.
 
-101083342 SUREWAVE­ Part B ­ Page number 22 of 39
+101083342 SUREWAVEâ€“ Part B â€“ Page number 22 of 39
                           Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
           FIGURE 2-1: ANNOUNCED CAPEX DEVELOPMENT 35
@@ -7119,10 +7119,10 @@ OPEX      25.4 /kWp/year  12.7 /kW/y (50% reduction)
 LCoE      161 /MWh        54 /MWh
 
 35 https://www.seris.nus.edu.sg/doc/publications/Annual-Reports/
-36 C. Kost, S. Shammugam, V. Julch, H.-T. Inguyen y T. Schlegl, «Levelized cost of electricity renewable energy technologies,» Fraunhofer ISE, 2018
+36 C. Kost, S. Shammugam, V. Julch, H.-T. Inguyen y T. Schlegl, Â«Levelized cost of electricity renewable energy technologies,Â» Fraunhofer ISE, 2018
 37 Solar PV PPA prices Europe by country 2021 | Statista
 
-                                                     101083342 SUREWAVE­ Part B ­ Page number 23 of 39
+                                                     101083342 SUREWAVEâ€“ Part B â€“ Page number 23 of 39
 Influence on                        CAPEX     Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
                                                       OPEX
@@ -7209,7 +7209,7 @@ Enhanced sustainability of renewable energy and renewable fuels value chains, ta
 
 38 https://www.iea.org/data-and-statistics/charts/annual-direct-co2-emissions-avoided-per-1-gw-of-installed-capacity-by-technology-and-displaced-fuel
 
-                                                  101083342 SUREWAVE­ Part B ­ Page number 24 of 39
+                                                  101083342 SUREWAVEâ€“ Part B â€“ Page number 24 of 39
                                                                                                               Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 economic and environmental aspects in line with the European Green Deal priorities. SUREWAVE will not only
@@ -7222,7 +7222,7 @@ directly contribute to an effective market uptake of the solar PV energy in the 
 
 In addition, SUREWAVE will contribute to the following Key Strategic Objectives of Horizon Europe: KSO C, `Making
 Europe the first digitally led circular, climate-neutral and sustainable economy through the transformation of its
-mobility, energy, construction and production systems´; KSO A, `Promoting an open strategic autonomy by leading
+mobility, energy, construction and production systemsÂ´; KSO A, `Promoting an open strategic autonomy by leading
 the development of key digital, enabling and emerging technologies, sectors and value chains to accelerate and
 steer the digital and green transitions through human-centered technologies and innovations.'
 
@@ -7256,13 +7256,13 @@ Societal impacts: thanks to consider the needs of key social actors by design an
 
 the future exploitation strategy, SUREWAVE will facilitate the coastal local use of energy thus maximizing wellbeing
 
-of the coastal populations (less contamination), reducing coastal citizens´ electricity bills and boosting coastal
+of the coastal populations (less contamination), reducing coastal citizensÂ´ electricity bills and boosting coastal
 
 local industry growth for the offshore FPV multi-disciplinary necessary skills and facilities.
 
 Societal impacts                                                                                           Value
 
-Number of electricity households´ coverage with project solution by 2032 (People Equivalent)41 1,335,608
+Number of electricity householdsÂ´ coverage with project solution by 2032 (People Equivalent)41 1,335,608
 
 Jobs created (1.5 million jobs42 and 537,527 MW43 installed of RES in EU in 2018  2.79 jobs/MW 3,460
 
@@ -7286,7 +7286,7 @@ Infrastructure, SDG-12. Responsible Consumption and Production and SDG-13. Clima
 42 Czako, V. Employment in the Energy Sector. JRC SCIENCE FOR POLICY REPORT. Status Report 2020. Link
 43 https://www.statista.com/statistics/864189/total-renewable-capacity-in-europe/
 
-                                                     101083342 SUREWAVE­ Part B ­ Page number 25 of 39
+                                                     101083342 SUREWAVEâ€“ Part B â€“ Page number 25 of 39
                                                                                                               Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 2.1.3 BARRIERS FOR THE OUTCOMES & IMPACTS ACHIEVEMENT
@@ -7335,7 +7335,7 @@ adaptors in the offshore energy sector. Goal 2: Engaging in a dialogue with stak
 opportunities both for commercialization and further research based on SUREWAVE solutions. Goal 3: Transferring
 knowledge to partners and stakeholders. Goal 4: Increasing acceptance of the proposed technical solutions, in
 particular the potential environmental & cost benefits. Goal 5: Replicating the SUREWAVE solutions beyond the
-project´s lifetime based on suitable business models and exploitation pathways.
+projectÂ´s lifetime based on suitable business models and exploitation pathways.
 
 Dissemination strategy: SUREWAVE will identify (1) relevant journals, topics and events to publish its results to
 reach a highly relevant audience. The dissemination activities will include presenting and publishing the results in
@@ -7347,7 +7347,7 @@ impact factor of journals, altimetric and feedback forms during events.
 
 44 Sika Gadzanku, Laura Beshilas, and Ursula (Bryn) Grunwald. Review of Barriers to FPV Deployment in Southeast Asia. Enabling FPV deployment. NREL. June 2021
 
-                                                  101083342 SUREWAVE­ Part B ­ Page number 26 of 39
+                                                  101083342 SUREWAVEâ€“ Part B â€“ Page number 26 of 39
                                                                                                               Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 Exploitation strategy: The project will identify (5) Key Exploitable Results (KERs), target markets and potential users
@@ -7370,7 +7370,7 @@ SUREWAVE dissemination actions will focus on sharing knowledge and participating
 stakeholders. The academic partners will publish research papers under the framework of globally recognized
 scientific journals and conferences that count with high impact index. A preliminary list of envisaged actions:
 
-Scientific publications (open access) and conference presentations  Goals 1,3,4,5             M12 ­ M36
+Scientific publications (open access) and conference presentations  Goals 1,3,4,5             M12 â€“ M36
 
 Key motivation: exchange scientific knowledge, provide technical details and share open data
 
@@ -7388,7 +7388,7 @@ Computational Fluid Mechanics (8.3)
 
 KPIs: >10 peer-reviewed publications reaching >300 academics and leading to > 140 citations
 
-External events like conferences and fairs                          Goals 1-5                 M12 ­ M36
+External events like conferences and fairs                          Goals 1-5                 M12 â€“ M36
 
 Key motivation: present scientific + technological concepts, approaches, results and their impact
 
@@ -7396,13 +7396,13 @@ Target audience: academic community (materials, aero & hydrodynamics, structural
 
 predictive tools) offshore energy structure technology industries, energy utilities, etc.
 
-Target Events: International Ocean and Polar Engineering Conference ­ ISOPE), International Conference on
+Target Events: International Ocean and Polar Engineering Conference â€“ ISOPE), International Conference on
 
-Ocean, Offshore & Arctic Engineering ­ OMAE, 2023-2024-2025), Solar Energy Expo, Floating Solar PV forum,
+Ocean, Offshore & Arctic Engineering â€“ OMAE, 2023-2024-2025), Solar Energy Expo, Floating Solar PV forum,
 
 Marine Energy Week;             KPIs: >10 presentations and >3 conference workshops reaching > 250 experts
 
-Technical Brochure                                                  Goals 1,3,4,5             M24 ­ M36
+Technical Brochure                                                  Goals 1,3,4,5             M24 â€“ M36
 
 Key motivation: provide an overview of all key technical results and methodologies in a clear and concise way
 
@@ -7410,7 +7410,7 @@ Target audience: stakeholders from the offshore energy industry, investors, engi
 
 KPIs: 20+ page brochure distributed to > 150 stakeholders
 
-Clustering activities                                               Goals 3                   M12 ­ M36
+Clustering activities                                               Goals 3                   M12 â€“ M36
 
 Key motivation: exchange news and ideas in workshops, webinars, or in common outreach actions
 
@@ -7439,7 +7439,7 @@ on an innovative external floating structure of breakwater using new circular ma
 development of optimal structural integrity management tools will ensure the feasible and cost-effective
 installation of solar PV power massively in offshore deep and high-demanding waters. In addition, secondary
 
-                                101083342 SUREWAVE­ Part B ­ Page number 27 of 39
+                                101083342 SUREWAVEâ€“ Part B â€“ Page number 27 of 39
                                                                                                               Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 exploitable results will be analysed to assess their potential as future products and services. To that end, a step-by-
@@ -7465,13 +7465,13 @@ management strategy considering the nature of the background and foreground of t
 business potential of the results identified, will be analysed through SWOT analysis. 3) Business model generation
 for those results with a high business potential through well-known methodologies such as Lean-Canvas or Value-
 proposition Canvas. 4) IPR analysis to define IP mechanisms required to protect the foreground produced. 5)
-Business/Exploitation plan development considering the results achieved and partners´ exploitation strategies:
+Business/Exploitation plan development considering the results achieved and partnersÂ´ exploitation strategies:
 
                               TABLE 2-5: PRELIMINARY KEY EXPLOITABLE RESULTS OF SUREWAVE
 
 EXPECTED RESULT                       TYPE           OWNER    BUSINESS STRATEGY           TARGET MARKET
                                                      CLEMENT  Direct sales providing
-Floating breakwater for in harsh wind Product ­               turnkey customized          FPV plant builders /
+Floating breakwater for in harsh wind Product â€“               turnkey customized          FPV plant builders /
                                                      ACC      offshore breakwater
 and wave conditions with protective floating         ACC      Direct use in               Protection      for
                                                      MARIN &  ACCIONA's
@@ -7528,12 +7528,12 @@ reliable and cost-effective solution. This solution will be marketed through SIS
 with the payment of licenses/ royalties for the results that contribute to the solution. The large-scale product is
 expected to be a plant about 50MWp, with a power peak of 150W/m2 (e.g. 578m square or 652m diameter).
 
-                                   101083342 SUREWAVE­ Part B ­ Page number 28 of 39
+                                   101083342 SUREWAVEâ€“ Part B â€“ Page number 28 of 39
                                                                                                               Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 A preliminary product evolution strategy is defined: 1) SUREWAVE R&D (mid-2022 to mid-2025); 2) 25MW pilot
 demonstration offshore, hopefully under umbrella of HORIZON EUROPE (From 2025 to 2027); 3) Commercialization
-& contracts´ awards (from 2026 and beyond); 4) 1st commercial products deployment (from 2028 to 2030); 5)
+& contractsÂ´ awards (from 2026 and beyond); 4) 1st commercial products deployment (from 2028 to 2030); 5)
 Multiple SUREWAVE solution operating (from 2032 and beyond).
 
 The preliminary market approach that sets the exploitation scope of the project:
@@ -7597,9 +7597,9 @@ convey in a meaningful and accessible way project activities, its outcomes, and 
 
                                                      TABLE 2-6: SUREWAVE COMMUNICATION ACTIVITIES
 
- Online presence: SUREWAVE website supported by social media activities Goals 1-6 M4 ­ M36
+ Online presence: SUREWAVE website supported by social media activities Goals 1-6 M4 â€“ M36
 
-                                                     101083342 SUREWAVE­ Part B ­ Page number 29 of 39
+                                                     101083342 SUREWAVEâ€“ Part B â€“ Page number 29 of 39
                                                          Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 Key motivation: communicate project objectives, partners activities. Build a community of interested
@@ -7610,7 +7610,7 @@ Target audience: all stakeholders and interested public
 
 KPIs: 12,000/year web visits, >36.000 in total by cross-linking and SEO, >500 followers on Twitter + LinkedIn
 
-Promotional content: graphics, videos                                           Goals 1-6 M4 ­ M36
+Promotional content: graphics, videos                                           Goals 1-6 M4 â€“ M36
 
 Key motivation: promote the project and provide relevant information to potential adopters of the results.
 
@@ -7620,7 +7620,7 @@ KPIs: 6 infographics, 3 factsheets, various posters and roll-ups, 2 promotional 
 
 brochure reaching > 2,000 industry stakeholders and potential adopters of SUREWAVE solutions
 
-Journalistic content: expert interviews, journalistic articles, press releases Goals 1-5 M6 ­ M36
+Journalistic content: expert interviews, journalistic articles, press releases Goals 1-5 M6 â€“ M36
 
 Key motivation: inform about the concept of breakwater floating PV solution for open sea harsh conditions, the
 
@@ -7632,7 +7632,7 @@ associations and their newsletters
 
 KPIs: 6 journalistic articles, 9 expert interviews, press releases at the start and at milestones of the project
 
-Mobilization of industry, technology and media outlets and associations.        Goals 1-5 M3 ­ M36
+Mobilization of industry, technology and media outlets and associations.        Goals 1-5 M3 â€“ M36
 
 Key motivation: create a dedicated communication flow; provision of content for publication by media
 
@@ -7642,15 +7642,15 @@ Target audience: media outlets, associations, relevant journals and newsletter p
 
 KPIs: >25 publications of SUREWAVE content reaching 75,000 readers
 
-Internal Communication Training                                                 Goal 4  M6 ­ M24
+Internal Communication Training                                                 Goal 4  M6 â€“ M24
 
 Key motivation: Ensure active communication activities from all consortium members and increase outreach
 
-through the partner´s own network. Target audience: consortium members
+through the partnerÂ´s own network. Target audience: consortium members
 
 KPIs: 2 trainings - 1 on social media and 1 on outreach actions when scientific publications are released
 
-101083342 SUREWAVE­ Part B ­ Page number 30 of 39
+101083342 SUREWAVEâ€“ Part B â€“ Page number 30 of 39
                                                                                                                      Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 2.3 SUMMARY                                             TABLE 2-7: CANVAS SCHEME OF THE SUREWAVE IMPACT PATHWAY      D & E & C MEASURES
@@ -7661,7 +7661,7 @@ KPIs: 2 trainings - 1 on social media and 1 on outreach actions when scientific 
  environments (wind loads, wave loads, currents,        test, advanced basin-concept validation and empiric          1) SUREWAVE R&D (mid-2022 to mid-2025); 2)
  corrosion, biofouling). The specific design and        long-term degradation in sea conditions) to be able to       25MW pilot demonstration offshore, hopefully
  structure of the FPV influence its output power        operate in offshore extreme conditions, enabling the         under umbrella of HORIZON EUROPE (From 2025 to
- generation, durability and investment cost. The        solar PV sector to maximize affordable solar energy in       2027); 3) Commercialization & contracts´ awards
+ generation, durability and investment cost. The        solar PV sector to maximize affordable solar energy in       2027); 3) Commercialization & contractsÂ´ awards
  offshore FPV challenges are subjected to ensure        the oceans. It is conceived to be future scaled up to be     (from 2026 and beyond); 4) 1st commercial products
  competitive levels of offshore reliability, lifetime,  a plant about 50MWp, with a power peak of 150W/m2            deployment (from 2028 to 2030); 5) Multiple
  easy installability and predictive structural O&M.     (e.g. 578m square or 652m diameter).                         SUREWAVE solution operating (from 2032).
@@ -7672,8 +7672,8 @@ KPIs: 2 trainings - 1 on social media and 1 on outreach actions when scientific 
  protect FPV system against severe load conditions.     breakwater); 4) Anchoring & Mooring.                         will be exploited by its developers.
  Challenge 2 & 3: Development of new circular           It is based on the following exploitable results:            DISSEMINATION: Scientific publications (>10
  concrete materials for breakwater: 2) structural       (R2) Floating breakwater for in harsh wind and wave          publications; >140 citations); Conferences/fairs (>10
- offshore component ­ breakwater shell & 3) for         conditions with protective effect for the FPV-system         presentations; >3 conference; reaching >250
- non-structural offshore component ­ Breakwater         (R3 & R4) Low-cost & low-carbon circular concrete            experts), 1 Technical Brochure (reaching > 150
+ offshore component â€“ breakwater shell & 3) for         conditions with protective effect for the FPV-system         presentations; >3 conference; reaching >250
+ non-structural offshore component â€“ Breakwater         (R3 & R4) Low-cost & low-carbon circular concrete            experts), 1 Technical Brochure (reaching > 150
  inner core                                             materials for the breakwater: UHPFRC for structural          stakeholders), Clustering activities with EU projects
  Challenge 4: Development of coupled -                  shell and cellular LW for non-structural inner core.         (2 joint events leading to >100 new contacts from
  aerodynamic modelling and optimization tool            (R5) Improved modelling of combined current-wave-            science/wastewater sector); Final conference
@@ -7690,7 +7690,7 @@ KPIs: 2 trainings - 1 on social media and 1 on outreach actions when scientific 
  with regulation and cost-efficiency of the entire      for project design & for SH evaluation during operation
  life-cycle of the system.                              (R11) Integrated Sustainability Assessment framework
 
-                                                        101083342 SUREWAVE­ Part B ­ Page number 31 of 39
+                                                        101083342 SUREWAVEâ€“ Part B â€“ Page number 31 of 39
 TARGET GROUPS                                         OUTCOMES                                                             Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 END-USERS: As FPV designer and provider, SIS will     SUREWAVE's innovative concept consists of an
 engage and gather advise of energy utilities,         external floating breakwater made of new circular        IMPACTS
@@ -7700,7 +7700,7 @@ the SUREWAVE offshore FPV plant product               The combination of R&D on 
 acceptance and reliability for proper market          new circular concrete material solutions for structural  citations, and 1 new PhD. 4 new R&D lines on: Coupled
 uptake as indicated in the Business Plan section.     breakwater concept together with the development         aero & Hydrodynamic simulation; Structural Health
 OFFSHORE ENERGY ECOSYSTEM: As FPV designer            of AI & Data predictive computational modelling          Management; Concrete circular mixes; Material
-and provider, SIS stakeholders´ channels will be      framework for ensuring structural integrity of the       properties modelling. SUREWAVE will contribute to the
+and provider, SIS stakeholdersÂ´ channels will be      framework for ensuring structural integrity of the       properties modelling. SUREWAVE will contribute to the
 used for optimal solving non-technical barriers for   system by-design and also in service for smart O&M,      Energy research & innovation strategy and to the
 offshore FPV deployment, by engaging and              allow to solve current paradigms on offshore FPV.        Strategic Energy Technology (SET) Plan.
 gathering advise from: 1) project developers                                                                   EU STRATEGIC IMPACT: Contribution to the: Horizon
@@ -7735,7 +7735,7 @@ Ocean)                                                                          
                                                       achieve a Levelized Cost of Energy of 54 /MWh for
                                                       the offshore FPV by 2030.
 
-                                                      101083342 SUREWAVE­ Part B ­ Page number 32 of 39
+                                                      101083342 SUREWAVEâ€“ Part B â€“ Page number 32 of 39
                                                                                                               Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 3. QUALITY AND EFFICIENCY OF THE IMPLEMENTATION
@@ -7766,7 +7766,7 @@ main blocks of WPs:
        The third block (WP6 and WP7) entails the testing and validation at technical, social, economic and
            environmental level of the solution to achieve the TRL5 for the novel SUREWAVE floating PV solution.
 
-                                                             TABLE 3.1 A ­ LIST OF WORK PACKAGES
+                                                             TABLE 3.1 A â€“ LIST OF WORK PACKAGES
 
 WP                                 WP Title                      Leader PMs Start End
 
@@ -7794,7 +7794,7 @@ WP                                 WP Title                      Leader PMs Star
 
                                                     Total person-months 341,7
 
-              101083342 SUREWAVE­ Part B ­ Page number 33 of 39
+              101083342 SUREWAVEâ€“ Part B â€“ Page number 33 of 39
                                                                                                                                                        Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
                                                             3.1.2 TIMING OF THE DIFFERENT WORK PACKAGES AND THEIR COMPONENTS
@@ -7851,7 +7851,7 @@ Task 8.1
 Task 8.2  TECHNICAL VALIDATION OF THE FLOATING PV SOLUTION
 Task 8.3
 Task 8.4  Advanced sensing and monitoring solutions for basin tests and concrete component                                                                             D                           MS8   MS11
-Task 8.5  Critical connections´ ultimate strenght performances                                                                                                                              D
+Task 8.5  Critical connectionsÂ´ ultimate strenght performances                                                                                                                              D
           Critical components Fatigue performance
           Basin system validation                                                                                                                                                        D
 
@@ -7877,12 +7877,12 @@ Task 8.5  Critical connections´ ultimate strenght performances                  
 
                                                             FIGURE 3-2. SUREWAVE GANTT CHART, INCLUDING DELIVERABLES (D) AND MILESTONES (MS)
 
-                                                                                            101083342 SUREWAVE­ Part B ­ Page number 34 of 39
+                                                                                            101083342 SUREWAVEâ€“ Part B â€“ Page number 34 of 39
                                         Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 3.1.3 SUMMARY OF STAFF EFFORT
 
-                             TABLE 3.1 F ­ NUMBER OF PERSON-MONTHS REQUIRED
+                             TABLE 3.1 F â€“ NUMBER OF PERSON-MONTHS REQUIRED
 
             Participant      WP1 WP2 WP3 WP4 WP5 WP6 WP7 WP8 Total
 
@@ -7904,15 +7904,15 @@ Task 8.5  Critical connections´ ultimate strenght performances                  
 
 3.1.4 SUBCONTRACTING COSTS
 
-                      TABLE 3.1 G ­ DESCRIPTION AND JUSTIFICATION OF "SUBCONTRACTING COSTS"
+                      TABLE 3.1 G â€“ DESCRIPTION AND JUSTIFICATION OF "SUBCONTRACTING COSTS"
 
 Participant Costs ()                    Description of tasks and justification
 
-2 ­ SIS         15,000 Specialized mechanical prototyping for fabrication of prototype samples of the
+2 â€“ SIS         15,000 Specialized mechanical prototyping for fabrication of prototype samples of the
 
                          improved internal FPV interconnection elements for its validation in Tasks 6.2 and 6.3.
 
-3 ­ ACC         30,000 Specialized engineering support with expertise in precast elements with advanced
+3 â€“ ACC         30,000 Specialized engineering support with expertise in precast elements with advanced
 
                          concretes. It will support ACC in the development of the UHPC for the structural shell of
 
@@ -7923,9 +7923,9 @@ None of the partners have relevant sum of "purchase costs" higher than the 15% o
 
 3.1.6 OTHER COST CATEGORIES
 
-                         TABLE 3.1 I ­ JUSTIFICATION FOR "OTHER COST CATEGORIES"
+                         TABLE 3.1 I â€“ JUSTIFICATION FOR "OTHER COST CATEGORIES"
 
-4 ­ MARIN        Cost () Justification
+4 â€“ MARIN        Cost () Justification
 
 D2- Internally 57,400 (10,000 ): Internal usage of High-Performance Calculation Cluster for running aero
 
@@ -7934,11 +7934,11 @@ invoiced goods           and hydrodynamic simulations in Task 5.2; (47,400 ): In
 & services               tests (200 h x 237 euros/h) for the basin-model advanced testing in Task 6.4.
 
 3.1.7 SPECIAL GA ARTICLES TO BE CONSIDERED
-    · All depreciation costs for equipment, infrastructure or other assets in the project are in compliance with
+    Â· All depreciation costs for equipment, infrastructure or other assets in the project are in compliance with
          Article 6 and will be recorded in the appropriate beneficiary's accounts, purchased in accordance with
          Article 6.2.C of the grant agreement and written off in accordance with international accounting standards
          and the beneficiary's usual accounting practices
-    · The beneficiaries must base their contracts/subcontracts according to the principles for best value for
+    Â· The beneficiaries must base their contracts/subcontracts according to the principles for best value for
          money and absence of any conflict of interest (according to Article 6.2 and 9.3 of GA. Beneficiaries that are
          `contracting authorities' or `contracting entities' (within the meaning of the EU public procurement
          Directives 2004/18/EC and 2004/17/EC or any EU legislation that replaces these Directives) must moreover
@@ -7964,7 +7964,7 @@ and validation through advanced material testing facilities
 
                                                                                   FIGURE 3-3: EU COVERAGE MAP
 
-                               101083342 SUREWAVE­ Part B ­ Page number 35 of 39
+                               101083342 SUREWAVEâ€“ Part B â€“ Page number 35 of 39
                                                                                                                Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
                              SIS is a technology start-up for FPV marine design and implementation with extensive
@@ -7987,7 +7987,7 @@ maritime sector, government and society. MARIN has experience in model testing a
 renewable energy concepts including floating PV panels. MARIN's expertise further extends to the hydrodynamic
 behaviour of large (hybrid) floating islands and floating breakwater design.
 
-                             ACCIONA Construcción, S.A. (ACC) is a leading European construction company (presence
+                             ACCIONA ConstrucciÃ³n, S.A. (ACC) is a leading European construction company (presence
                              in more than 40 countries, turnover 2.8 billion ) of ACCIONA group, in charge of
                              engineering design, construction, O&M of large-scale transport and energy infrastructures.
 It participates in SUREWAVE through the "Cement & Concrete Group" of its R&D Technological Centre with cutting-
@@ -8020,7 +8020,7 @@ and expertise of each partner within the project are defined above:
 
         SIS will be the industrial partner leading the WP2 for the global framework and general specifications
             definition for the floating PV solution, with specific focus on the integration requirements of the PV with
-            breakwater and critical components and leading the technical stakeholders´ advisory board. It will also
+            breakwater and critical components and leading the technical stakeholdersÂ´ advisory board. It will also
             take relevant role in the design of the individual floating PV components and of the coupled global
             solution within WP3 as well as in the global system prototyping, assembly and open-sea validation in WP6.
             Finally, SIS will lead the economic/LCoE analysis in WP7 and the exploitation, dissemination &
@@ -8031,7 +8031,7 @@ and expertise of each partner within the project are defined above:
     management system, at the time than leading the specific deployment of an advanced real-time monitoring
     system in WP6 to feed the integrity management system developed in WP5.
 
-                                                   101083342 SUREWAVE­ Part B ­ Page number 36 of 39
+                                                   101083342 SUREWAVEâ€“ Part B â€“ Page number 36 of 39
                                                                                                                Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
  MARIN will be focused on conceptual design of the floating breakwater and coupling with PV floaters with
@@ -8081,7 +8081,7 @@ CLEMENT  advanced and accurate CFD (Computational Fluid Dynamics) Development of
 IFEU     Concrete and mortar lab: Fully equipped lab for concrete R&D and testing: humidity & climate
          chamber, flexural and compression presses, concrete mixer, permeability test, occluded air,
          workability tests, shrinkage ring and gauges, concrete thermal hydration curve determination, etc.
-         Open-sea demo site: R&D marine environment area located at El Musel Port, in Gijón, Spain, to
+         Open-sea demo site: R&D marine environment area located at El Musel Port, in GijÃ³n, Spain, to
          validate the structural integrity and durability and corrosion of the concrete small prototype.
          Dlubal RFEM software family: FEA program for structural and dynamic calculation as well as design
          of models with beams, plates, walls, shells, solid elements, etc.
@@ -8102,7 +8102,7 @@ conditions. These roles are classified as:
 (1) Marine R&D TECHNOLOGY                   FIGURE 3-4: SUREWAVE INDUSTRIAL & COMMERCIAL VALUE CHAIN
 EXPERTS SINTEF, CEIT and MARIN, as
 
-         101083342 SUREWAVE­ Part B ­ Page number 37 of 39
+         101083342 SUREWAVEâ€“ Part B â€“ Page number 37 of 39
                                                                                                               Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 R&D organization experts for aerodynamics, hydrodynamics, structural integrity modelling tools, material
@@ -8119,7 +8119,7 @@ and social level, as well as societal engagement, thus integrating social scienc
 sciences into an overall integrated sustainability picture to provide recommendations for the sustainable
 implementation of the SUREWAVE solution.
 
-                                                  101083342 SUREWAVE­ Part B ­ Page number 38 of 39
+                                                  101083342 SUREWAVEâ€“ Part B â€“ Page number 38 of 39
                            Associated with document Ref. Ares(2022)6486115 - 20/09/2022
 
 4. ETHICS SELF-ASSESSMENT
@@ -8170,7 +8170,7 @@ This will be done in full compliance of the main legislation and directives and 
 personal data and the free movement of such data, and the EU General Data Protection Regulation (GDPR). In
 addition, the project will fully comply with specific national legislation of the countries involved in the project.
 
-                           101083342 SUREWAVE­ Part B ­ Page number 39 of 39
+                           101083342 SUREWAVEâ€“ Part B â€“ Page number 39 of 39
 Grant Agreement number: 101083342 -- SUREWAVE -- HORIZON-CL5-2021-D3-03
 
                                                                                                                                                                                                                                                                   Associated with documHenEt RMeGf.AAr--es(M20u2lt2i)&64M86o1n1o5:-v210./009/2022
@@ -8615,7 +8615,7 @@ SIGN HERE
                                                  A.3 Seconded persons
 
                                Forms of funding  Actual costs          Unit costs (usual    Unit costs5         Actual costs             Actual costs  Actual costs                    Actual costs                [ Actual costs]     Unit costs (usual                                                            5                          5            [ Actual costs]       [ Unit costs5]             [ Actual costs]             [ Actual costs]               Flat-rate costs6
-XX ­ [short name beneficiary/affiliated entity]                           accounting                                                                                                                                                accounting practices)                                               [ Unit costs ]             [ Unit costs ]
+XX â€“ [short name beneficiary/affiliated entity]                           accounting                                                                                                                                                accounting practices)                                               [ Unit costs ]             [ Unit costs ]
                                                                            practices)
 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                        e=
@@ -9513,5 +9513,5 @@ the costs (unit costs or actual costs or a combination of the two).
    Portal.
    (https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/support/faq)
 
-Commission européenne/Europese Commissie, 1049 Bruxelles/Brussel, BELGIQUE/BELGIË - Tel. +32 22991111
+Commission europÃ©enne/Europese Commissie, 1049 Bruxelles/Brussel, BELGIQUE/BELGIÃ‹ - Tel. +32 22991111
 

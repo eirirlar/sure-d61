@@ -1,6 +1,6 @@
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                   EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                   EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
           Proposal Part B: technical description
 
@@ -20,7 +20,7 @@ No. *  Participant organization name                                            
        onderzoek TNO
 9      Fraunhofer Gesellschaft zur Forderung der Angewandten Forschung EV          Fraunhofer            Germany
 10     Foundation Deltares                                                         Deltares              Netherlands
-11     Association Compaz                                                          Compáz                Switzerland
+11     Association Compaz                                                          CompÃ¡z                Switzerland
 12     SABIC Global Technologies BV                                                SABIC                 Netherlands
 
 List of abbreviations
@@ -72,7 +72,7 @@ Table of Contents              Page 2                         2.2 Measures to ma
                                                             Part B - Page 1 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                   EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                   EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 1  Excellence
 
@@ -124,12 +124,12 @@ Table 1.1: Relation of SuRE to EU strategic priorities.     Contribution of SuRE
     The European            The European Strategic Energy Technology Plan (SET Plan) aims to boost the transition
    Strategic Energy         towards a climate neutral energy system through the development of low-carbon
    Technology Plan          technologies in a fast and cost-competitive way. The objectives of SuRE are perfectly
-                            aligned with the two first SET plan key actions ("N°1 in renewables").
+                            aligned with the two first SET plan key actions ("NÂ°1 in renewables").
 
    REPower EU               The EU has published the plan REPower EU to rapidly reduce dependence on Russian
                             fossil fuels and fast forward the green transition. As part of the REPower EU plan, the
                             European Commission aims to bring online over 320 GW of PV by 2025 and almost 600
-                            GW by 2030. SuRE can accelerate FPV rollout ­responsibly­ to be an important wedge
+                            GW by 2030. SuRE can accelerate FPV rollout â€“responsiblyâ€“ to be an important wedge
                             of the PV pie to provide "a truly interconnected and resilient EU energy network."
 
    The EU Solar Energy      Amid the energy crisis and geopolitical tensions, the implementation of the Strategy and
@@ -140,12 +140,12 @@ Table 1.1: Relation of SuRE to EU strategic priorities.     Contribution of SuRE
                                                             Part B - Page 2 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                   EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                   EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 The Paris Agreement   face competing uses of land and public acceptance challenges" by making FPV, a non-
                       land based RE more cost competitive and sustainable.
     The European
- Industrial Strategy  To keep mean global temperatures well below 2 °C above pre-industrial levels,
+ Industrial Strategy  To keep mean global temperatures well below 2 Â°C above pre-industrial levels,
                       decarbonization must accelerate. SuRE aims to contribute to this, while increasing
                       society's ability to foster climate resilience by, for example, pairing PV production with
                       water-reservoir stewardship and avoiding competition with food production lands.
@@ -194,7 +194,7 @@ floater-module integrated FPV system. They have several pilot projects in Norweg
 
 decrease resource burden and production cost by using SuRE to bring new technologies into their production line.
 
-During the project, SuRE will build a 105 kW pilot at Singløya, Norway. Augmenting these 3 independent FPV value
+During the project, SuRE will build a 105 kW pilot at SinglÃ¸ya, Norway. Augmenting these 3 independent FPV value
 
 chains, SuRE includes SABIC (Netherlands) as a technical innovator of bio- and circular plastics for the FPV market.
 
@@ -208,7 +208,7 @@ sustainably. Four research institutes and one science communication association 
 
 independent knowledge institute in water and                There is no clear classification of FPV technologies for
 subsurface. All four institutes have been forerunners
-of driving FPV science and technology. Compáz               application on inland and/or offshore waters. To specify
+of driving FPV science and technology. CompÃ¡z               application on inland and/or offshore waters. To specify
 (Switzerland) is a collective of visionary scientists
 and artists who push social progress in Europe.             wave conditions the FPV technologies are designed for, we
 Together the SuRE consortium is exceptionally well
@@ -232,7 +232,7 @@ in Table 1.2. Key Performance Indicators (KPIs) describe how SOs will be measure
                                                             Part B - Page 3 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                   EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                   EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 Table 1.2: High-Level call Objectives and corresponding Specific Objectives in SuRE.
 
@@ -274,10 +274,10 @@ Table 1.2: High-Level call Objectives and corresponding Specific Objectives in S
  HLO2. Ensure reliable operation and extend the application of low-cost FPV technologies to offshore conditions
  SO4: Demonstrate system components that satisfy structural and functional requirements for the entire lifecycle.
  How SuRE achieves it: 2.1a) Expand ZIM Float design standards from Sea State Code 3 (SSC 3) WMO - Slight,
- wave height 0.5 ­ 1.25 m) to SSC 4 (Moderate, wave height 1.25 - 2.5 m) through optimization and increased
+ wave height 0.5 â€“ 1.25 m) to SSC 4 (Moderate, wave height 1.25 - 2.5 m) through optimization and increased
  structural integrity of their steel components, and development of new mooring solutions. 2.1b) Perform
  environmental stress fatigue crack testing of floater interconnects 2.1c) Test and verify steel coatings applicable in
- higher salinity water. 2.1d) Validate Sunlit design up to SSC 5 (Rough, 2.5 ­ 4 m) with respect to structural integrity
+ higher salinity water. 2.1d) Validate Sunlit design up to SSC 5 (Rough, 2.5 â€“ 4 m) with respect to structural integrity
  and moisture ingress 2.1e) Develop and verify plastics components with satisfactory UV stability. 2.1e) Analysis of
  reliability challenges resulting from soiling and fouling and potential mitigation measures at module level. 2.1f)
  Analyze expected increased loads on mooring and floating structures due to algae growth. 2.1g) Analyze
@@ -294,7 +294,7 @@ Table 1.2: High-Level call Objectives and corresponding Specific Objectives in S
                                                             Part B - Page 4 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                   EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                   EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
  SO6: Develop realistic targets, measurements, and monitoring to assess FPV sustainability
  How SuRE achieves it: 3.1a) Fraunhofer and Deltares will develop and validate monitoring and modelling
@@ -355,7 +355,7 @@ potential negative impacts and enhance positive impacts on biodiversity and clim
                                                             Part B - Page 5 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                   EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                   EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 Carbon footprint and life-cycle impact of FPV technology. In addition to local impacts at the deployment location,
 the production of the components making up the FPV system also has sustainability implications. Preliminary
@@ -419,7 +419,7 @@ ZIM's markets, drive down cost, and lower material-use by avoiding over-engineer
                                                             Part B - Page 6 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                   EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                   EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 Digital optimization cycle for Sunlit's floater design. Sunlit applied for two patents in 2019, has a production
 facility in Askim, Norway, has built 10 prototypes for R&D, and recently shipped its first commercial delivery. Sunlit
@@ -478,12 +478,12 @@ Integrated model-chain for Sunlit    Current limitation: Inconvenient and expens
 floater optimization (Al pressing,   improvements of Al float.
 heat transfer & structural integr.)  Partners: Sunlit, IFE. TRL2/TRL6, WPs: 6, 1, 2, 3
 
-#§PRJ-OBJ-PO§#
+#Â§PRJ-OBJ-POÂ§#
 
                                                             Part B - Page 7 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                   EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                   EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 1.2 Methodology #@CON-MET-CM@# #@COM-PLE-CP@#
 
@@ -546,7 +546,7 @@ the overall SuRE objectives. The innovations and associated pilots to be built i
                                                             Part B - Page 8 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                   EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                   EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 1.2.1 Towards Sustainable, Reliable and Efficient FPV Power plants
 
@@ -611,7 +611,7 @@ European waterbodies differentiated by waterbody type and different FPV designs.
                                                             Part B - Page 9 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                            EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                            EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 The potential of positive local environmental impact from FPV deployment. SuRE strives beyond minimizing
 negative local impacts and explores possibilities to achieve positive local impacts of the FPV system. This will be
@@ -676,7 +676,7 @@ FPV degradation modes, as summarized in Table 1.4. Building on this, SuRE will p
                                                                               Part B - Page 10 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 establish the first statistically relevant mapping of degradation modes in the FPV configuration.
 
@@ -729,7 +729,7 @@ for mid-life and wear-out degradation modes such as delamination, corrosion, or 
 applicability of current test frameworks, both on short- and long-term, requires knowledge about actual stress levels,
 which is currently lacking for FPV. SuRE will map out the profiles of key stressors for selected floating PV
 technologies by deploying targeted sensors at selected sites. These profiles will be compared to stress profiles for
-GPV6­8 to assess where the largest differences are; hence the potential shortcomings of the current test framework.
+GPV6â€“8 to assess where the largest differences are; hence the potential shortcomings of the current test framework.
 A special focus will be on the implications for mid-life and late-life degradation.
 
                                                                  Accelerating the reliability learning cycle by help of
@@ -749,7 +749,7 @@ modelling chain will be established capable of assessing mechanical loads throug
                                                             Part B - Page 11 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 specific components. This modelling chain can assess different combinations of technology, anchoring/mooring, and
 water body conditions. Second, the effects on the PV module of the increased humidity stress in the FPV
@@ -797,33 +797,33 @@ most degradation processes as they are typically thermally activated.
 
 Table 1.5 ZIM's approach to rougher waters in both generalizable WPs 1-3 and in WP 5
 
-Materials and        · Corrosion protection for higher salinity and further corrosion categories
+Materials and        Â· Corrosion protection for higher salinity and further corrosion categories
 
-component design     · Accommodation of water icing in different scenarios
+component design     Â· Accommodation of water icing in different scenarios
 
-                     · Long-time UV protection with HDPE additives
+                     Â· Long-time UV protection with HDPE additives
 
-                     · Structure design and material selection for profile design, connection, etc.
+                     Â· Structure design and material selection for profile design, connection, etc.
 
-Modelling            · Higher wind speed and WMO SSC 4, including wave barrier concepts
+Modelling            Â· Higher wind speed and WMO SSC 4, including wave barrier concepts
 
-                     · Simulations for higher snow loads
+                     Â· Simulations for higher snow loads
 
-Lab tests for        · Corrosion tests to represent targeted new water conditions
+Lab tests for        Â· Corrosion tests to represent targeted new water conditions
 
-individual           · Testing HDPE to represent targeted new water conditions
-components           · Fatigue simulations and tests for cables, inverters, connectors, etc.
+individual           Â· Testing HDPE to represent targeted new water conditions
+components           Â· Fatigue simulations and tests for cables, inverters, connectors, etc.
 
-                     · Vibration of electrical components, connections points
+                     Â· Vibration of electrical components, connections points
 
-Force tests          · Resilience of structure and components adapted from WP2 methods
+Force tests          Â· Resilience of structure and components adapted from WP2 methods
 
-Testing, 5 MW pilot  · Adapt system design to incorporate innovative components/concepts
+Testing, 5 MW pilot  Â· Adapt system design to incorporate innovative components/concepts
 
                                                             Part B - Page 12 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 1.2.1.3 Increased efficiency and cost-competitiveness of FPV power plants (WP3 + WP4-6)
 The approach of SuRE to improve efficiency and cost-competitiveness of FPV will be two-fold. First, important
@@ -877,7 +877,7 @@ performance, yield and, subsequently, LCOE of the FPV power plant in PVsyst.
 Quantifying wave-induced mismatch losses for FPV. TNO introduced the WIML concept 201917. IFE complemented
 the work with an alternative methodology in 202218. Initial estimates have been computed for only a few wave states
 and no technology-specific calculations have been made. Computed losses are yet to be field-verified. DNV GL's
-best-practice handbook16 suggests a simplified approach of using a ± 2° devitaion and setting the lowest performing
+best-practice handbook16 suggests a simplified approach of using a Â± 2Â° devitaion and setting the lowest performing
 value as the power output. Such coarseness lacks seasonal effects, wave state specifics and technology dependence:
 it reflects the lack of, and need for more, precise and standardized methodology to determine mismatch losses.
 
@@ -887,7 +887,7 @@ PV modules per float, float dimensions, floater interconnection properties, elec
                                                             Part B - Page 13 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 components are all important. SuRE will provide a classification for FPV systems, sea states and the potential effects
 of WIML. The goal is to establish WIML for different sea states to derive the net annual WIML for the three FPV
@@ -950,7 +950,7 @@ angle of incidence. It is possible to increase transmission of light at non-stan
                                                             Part B - Page 14 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 modifying the module glass. One such option is prismatic glass, with small physical modulations that aid light
 transmission, and thereby electricity production, without needing to modify anything other than the glass that
@@ -997,7 +997,7 @@ Fraunhofer, IFE, TNO    industry participants. Workshops, webinars, publication 
 
 Standardization TC82/2106 Standardization effort within the International Electrotechnical Commission
 
-Fraunhofer, BayWa       (IEC) Technical Specification, FPV power plants ­ Design guidelines and
+Fraunhofer, BayWa       (IEC) Technical Specification, FPV power plants â€“ Design guidelines and
 
                         recommendations. Well-coordinated with SuRE through Fraunhofer and BayWa.
 
@@ -1036,7 +1036,7 @@ AC Yield (Dutch TKITOE Research project on thermal behaviour of a 2 MWp FPV plan
                                                             Part B - Page 15 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 1821301) TNO, BayWa      the cooling effects of FPV vs GPV plant. Cooling models as used in WPs 3, 4-5.
 MariSol (Norway 317808)  Development of Sunlit's FPV concept. Work on reliability and performance
@@ -1058,7 +1058,7 @@ between a large set of disciplines, including, but not limited to, power plant d
 analysis, biology and biodiversity, sustainable plastics, aluminium and steel manufacture, PV modules, business case
 development, exploitation of research and technical outcomes, technoeconomic analysis, and public engagement
 through visual arts. The 12 partners of the SuRE consortium bring a balance to achieve the Outcomes set in the Call
-and to contribute beyond the state of art. Through the art-meets-science vision of Compáz who leads the
+and to contribute beyond the state of art. Through the art-meets-science vision of CompÃ¡z who leads the
 communication activities, SuRE promotes public acceptance and mutual understanding at the society-policymakers-
 developer nexus. Such interactions are key to rapid, responsible, and sustainable renewable energy deployment.
 
@@ -1081,12 +1081,12 @@ gender dimensions clearly impact the planning of our developments:
  Communication and dissemination activities, including work related to public acceptance of FPV power plants
 
     and policies related to permitting. The relationship between gender and environmental impact, and gender and
-    technology are relevant here. Compáz addresses this part of SuRE specifically (See WP7 and Sec 2.2.1)
+    technology are relevant here. CompÃ¡z addresses this part of SuRE specifically (See WP7 and Sec 2.2.1)
 
  Training of researchers and personnel for the renewable energy industry is an important Societal Impact in SuRE.
 
 It is of outmost importance for the gender balance within the energy industry to focus on the gender dimension in
-recruiting and training. A recent report from IEA21 shows that despite making up 39% of global labor force ­ women
+recruiting and training. A recent report from IEA21 shows that despite making up 39% of global labor force â€“ women
 only account for 22% of the traditional energy sector. For management levels the numbers are even lower22. The low
 employment rate of women in the energy sector is also certainly in part due to a pipeline problem, since there is still
 a disproportionately low number of women with STEM degrees, reducing the pool of potential female applicants for
@@ -1102,10 +1102,10 @@ individual companies to encourage a larger fraction of female employees. Increas
                                                             Part B - Page 16 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 binary scientists can inspire members of underrepresented communities to join the field, hence we will strive for
-gender balance in all dissemination activities. Both SuRE and its communication partner, Compáz, are led by women.
+gender balance in all dissemination activities. Both SuRE and its communication partner, CompÃ¡z, are led by women.
 Towards the end of the project period, we will perform an evaluation amongst the partners on how gender
 perspectives were implemented in practice, what consequences it had for the research and development in the project,
 and whether the work to address gender dimensions in SuRE also influenced the company in a broader sense, which
@@ -1158,12 +1158,12 @@ movements towards all 6 environmental objectives: Climate change mitigation; Cli
 sustainable use and protection of water and marine resources; The transition to a circular economy; Pollution
 prevention and control; and The protection and restoration of biodiversity and ecosystems.
 
-#§CON-MET-CM§# #§COM-PLE-CP§# #§REL-EVA-RE§#
+#Â§CON-MET-CMÂ§# #Â§COM-PLE-CPÂ§# #Â§REL-EVA-REÂ§#
 
                                                             Part B - Page 17 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 2  Impact #@IMP-ACT-IA@#
 
@@ -1193,8 +1193,8 @@ the Outcomes and Impacts (in Section 2.3).
 
    TARGET GROUP                                             SEGMENTS                        FOCUS
 
-   1. Main end-users      · Utility companies               · Consultancies                 HIGH
-                          · Investors                       · Engineering companies
+   1. Main end-users      Â· Utility companies               Â· Consultancies                 HIGH
+                          Â· Investors                       Â· Engineering companies
 
    Includes main off takers of the FPV technology developed within the project. SuRE engages with this target
 
@@ -1202,9 +1202,9 @@ the Outcomes and Impacts (in Section 2.3).
 
    Contribute to expanding the FPV market, iii) Reduce investor hesitancy from uncertainty
 
-   2. FPV industry        · FPV technology providers        · Materials & Component         HIGH
-                          · Asset managers                      suppliers (incl. software)
-                          · Certification bodies
+   2. FPV industry        Â· FPV technology providers        Â· Materials & Component         HIGH
+                          Â· Asset managers                      suppliers (incl. software)
+                          Â· Certification bodies
 
    Includes the premise suppliers and the broader FPV industry. SuRE engages with the wider FPV industry to i)
 
@@ -1214,9 +1214,9 @@ the Outcomes and Impacts (in Section 2.3).
 
    important for scale-ups and further improvements in sustainability and cost-efficiency along the value chain.
 
-   3. Public authorities  · Policy makers                   · European Commission           HIGH
+   3. Public authorities  Â· Policy makers                   Â· European Commission           HIGH
 
-                          · Concession granting bodies · Regulators
+                          Â· Concession granting bodies Â· Regulators
 
    Includes entities responsible for setting rules and incentives for designing and implementing FPV power plants,
 
@@ -1226,9 +1226,9 @@ the Outcomes and Impacts (in Section 2.3).
 
    scientific knowledge and best-practices is key to ensure sustainable, safe, and cost-efficient deployment of FPV.
 
-   4. Scientific Com.     · Energy and power systems · Marine technology                    MEDIUM
+   4. Scientific Com.     Â· Energy and power systems Â· Marine technology                    MEDIUM
 
-                          · Environmental Sciences          · Materials technology
+                          Â· Environmental Sciences          Â· Materials technology
 
    FPV is highly interdisciplinary in nature, and SuRE will interact with a broad scientific community to; i) ensure
 
@@ -1238,7 +1238,7 @@ the Outcomes and Impacts (in Section 2.3).
 
    has access to the relevant, new and updated knowledge from within the field of FPV and from other disciplines.
 
-   5. General Public      · General public                                                  MEDIUM
+   5. General Public      Â· General public                                                  MEDIUM
 
    SuRE encourages a common understanding and trust in the positive impact of increased production of RE
 
@@ -1247,7 +1247,7 @@ the Outcomes and Impacts (in Section 2.3).
                                                             Part B - Page 18 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 2.1.1 Contribution of SuRE towards the Impact specified in the Destination and Outcomes of the Topic
 SuRE will contribute substantially and uniquely to all expected outcomes of the call, and to five of the Impacts of
@@ -1282,7 +1282,7 @@ the wider destination theme "Global leadership in RE".
  users, 2) FPV industry, 3) Public authorities, 4) Scientific community, and 5) General Public.
  Impact 2: Enhanced security and autonomy of energy supply in EU, while accelerating the green transition
  Outcome 2: Expand the application of FPV for inland and offshore waters.
- Through SuRE, ZIM will expand their FPV design standards from SSC 3 (WMO SSC: Slight, wave height 0.5 ­
+ Through SuRE, ZIM will expand their FPV design standards from SSC 3 (WMO SSC: Slight, wave height 0.5 â€“
  1.25 m) to SSC 4 (Moderate, wave height 1.25 to 2.5) through optimization and increased structural integrity of
  their steel components, and development of new interconnects and mooring solutions. Sunlit has built pilots up to
  SSC3/4 and aim to validate their design up to SSC 5. The design modifications of all three FPV designs will enable
@@ -1311,7 +1311,7 @@ the wider destination theme "Global leadership in RE".
                                                             Part B - Page 19 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 SuRE aims to reduce the observed hesitance to enter and/or invest in FPV and to increase societal acceptance of
 FPV. The consortium has identified uncertainty as a hindrance for greater market uptake of FPV. There is
@@ -1375,7 +1375,7 @@ AERES he will disseminate the results of SuRe in his yearly courses on water qua
                                                             Part B - Page 20 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 engage several students in fieldwork and research projects on FPV and 20 students a year at AERES will be
 
@@ -1461,7 +1461,7 @@ calculations. To reduce conflict, we seek to foster multilateral dialogue among 
 
 research teams, FPV industry. WP7 Communication and Dissemination integrates the FPV piloting processes
 
-with public engagement through art. The WP leader, Compáz, combines their vision for both art and PV to
+with public engagement through art. The WP leader, CompÃ¡z, combines their vision for both art and PV to
 
 maximize uptake of new technology by ensuring FPV suits both producers and consumers.
 
@@ -1476,7 +1476,7 @@ content.                                                    will be carried out 
                                                             Part B - Page 21 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 The SuRE consortium provides a uniqe arena for innovation-based growth in the European FPV industry. Projects
 
@@ -1526,7 +1526,7 @@ uncertain. The combined results of LCOE reductions, increased application offsho
 
 related to permitting and sustainability-concerns, all outcomes of SuRE, will lead to a more rapid market growth
 
-than the benchmark scenario of 25%. ZIM/BayWa's SuRE­target is to reduce BoS cost with 15%, translating
+than the benchmark scenario of 25%. ZIM/BayWa's SuREâ€“target is to reduce BoS cost with 15%, translating
 
 into a ~ 5% reduction in LCOE. Combining the LCOE reductions with the plans for enhanced sustainability,
 
@@ -1550,19 +1550,19 @@ Sunlit NA  60% 7,5% (2026) ~ 75% 445                                            
 
 Indicator: Number of FTE jobs created, and jobs maintained in  FTEs working in SuRE: ~20 FTEs/year.
 beneficiary entities for the FP project.                       Additional FTEs within the consortium:
-                                                               by 2026 - 240, by 2030 ­ 660.
+                                                               by 2026 - 240, by 2030 â€“ 660.
 
 Leveraging investment in research and innovation
 
-· To fully exploit the developments carried out in SuRE CTI must invest an estimated 2M in new production
+Â· To fully exploit the developments carried out in SuRE CTI must invest an estimated 2M in new production
 
 tools to produce and assemble the targeted 600 MW capacity.
 
-· Two 5 MW pilots will be installed during SuRE. The external investments related to the pilots will surpass
+Â· Two 5 MW pilots will be installed during SuRE. The external investments related to the pilots will surpass
 
 5 M each.
 
-· With the aid of the cost reductions in SuRE, Sunlit plans to increase the production to 455 MW/year. This
+Â· With the aid of the cost reductions in SuRE, Sunlit plans to increase the production to 455 MW/year. This
 
 goal will require a 23 M investment in production facilities and automation. A 105-kW pilot will be
 
@@ -1579,7 +1579,7 @@ whether we are able to achieve the planned outcomes and impacts.
                                                             Part B - Page 22 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 Table 2.1 Potential BarriersRisk of                            How SuRE will address the barriers
    technology                            Close collaboration between industrial actors and research organizations
@@ -1650,12 +1650,12 @@ GPV27,28, and the rate of cost reductions will significantly influence the marke
                                                             Part B - Page 23 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 The uncertainty of the predictions highlights the sensitivity of FPV deployment with respect to future costs and
 policies. Sensitivity analysis shows that installed FPV system cost is most sensitive to float costs and module
 efficiency, followed by local loads28. Depending on system size, the structural balance of system (SBoS) cost
-constitutes 25% ­30% of the total CAPEX. SuRE targets all the most critical parameters to reduce LCOE. The
+constitutes 25% â€“30% of the total CAPEX. SuRE targets all the most critical parameters to reduce LCOE. The
 main technology developments in SuRE are directed towards reducing SBoS costs. In addition, we address
 optimization of module cost versus efficiency for FPV applications, and more accurate predictions of loads to reduce
 overengineering. For the business analysis carried out for this proposal, the consortium has predicted an annual
@@ -1671,8 +1671,8 @@ growth of 25%.
 SuRE will enable the further deployment of FPV in Europe will be implemented with a substantially higher level
 of circularity and a substantial lower risk for the environment. Despite the potential, European countries have been
 slow to embrace FPV. The dominating market has been Asia. This is partly due to a lack of empirical data, but mostly
-due to the specific conditions that must be met ­ in terms of design, materials, system components, operation, and
-environmental impact ­ when working with bodies of water29. Long-term environmental sustainability is a vital
+due to the specific conditions that must be met â€“ in terms of design, materials, system components, operation, and
+environmental impact â€“ when working with bodies of water29. Long-term environmental sustainability is a vital
 requirement that FPV plants must fulfill if they are going to be approved for use in many European markets. The lack
 of knowledge on sustainability also infers that economic analysis lacks the full value proposition of FPV systems in
 detail because lifetime analysis of cost and revenues encompassing the impact of the energy-water-nexus is required
@@ -1692,7 +1692,7 @@ SuRE will apply an impact-driven dissemination, exploitation and communication s
 designed to maximize the potential short-term outcomes and long-term impacts of the project and the wide scale roll-
 out of Key Exploitable Results (KERs). Compaz will be responsible for dissemination and communication, and a
 detailed Communication and Dissemination Plan (CDP) provided by M6 of the project (D7.1). The exploitation plan,
-provided by M12 (Exploitation Plan ­ D7.2) will have it's outspring from the Partners individual exploitation plans,
+provided by M12 (Exploitation Plan â€“ D7.2) will have it's outspring from the Partners individual exploitation plans,
 but with joint consortium efforts to
 leverage the individual plans and
 collaborate for increased impact
@@ -1714,7 +1714,7 @@ including IEA PVPS, Solar Power
                                                             Part B - Page 24 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 Europe and national clusters. The research partners will contribute to dedicated FPV workshops for industry and
 policy makers. Through collaboration with three universities (University of Oslo,University of Freiburg, Utrecht
@@ -1759,7 +1759,7 @@ recommendations.
 20 Awareness Publications. The project releases and contributes to over 20 publications
 in articles, blog posts, position papers, factsheets, and other non-scientific publications
 to reach a critical mass, targeting a less specialised public. Reference media: CORDIS
-Research*EU Magazine, AI-on-demand Web Cafés.
+Research*EU Magazine, AI-on-demand Web CafÃ©s.
 Open Access Research
 SuRE facilitates an online repository to manage and publish material with different
 access permissions, including peer-reviewed publications and shareable scientific
@@ -1777,7 +1777,7 @@ leading to the exploitation and further implementation. All partners will be dir
                                                             Part B - Page 25 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 bringing relevant options for market uptake. The role each partner plays in this strategy is different according to its
 nature. Exploitation activities will be carried out primarily in the individual companies, supervised by the project
@@ -1845,7 +1845,7 @@ significantly from the deep knowledge of the FPV industry in the SuRE consortium
                                                             Part B - Page 26 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                            EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                            EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 2.2.2.2 Preliminary Business Plan
 Business models are the main instrument to support the exploitation of SuRE's results. A business model creates
@@ -1854,7 +1854,7 @@ has decided to make use of the CANVAS model as a key strategic management tool a
 preliminary Business Plan for the three FPV technology providers and value chains. This will be further used,
 individualized, and improved as SuRE progresses. The Business Model Canvas (BMC) explains a business model
 graphically, by dividing it into 9 basic modules that reflect the logic that a company follows to raise revenue, covering
-the 4 main business areas: customers, value proposition offered, infrastructure and economic viability ­ finance. A
+the 4 main business areas: customers, value proposition offered, infrastructure and economic viability â€“ finance. A
 first CANVAS model analysis has been performed for SuRE and is shown in Fig. 9.
 
 2.2.2.3 Exploitation Plan
@@ -1884,10 +1884,10 @@ Table 2.5 Partner KERs and preliminary exploitation plans
                                                                               Part B - Page 27 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
  owners, drinking-water utilities, hydropower operators and public authorities to increase their awareness and to
- boost the likelihood of success of BayWa´s sales activity, and hence the number and size of projects that can be
+ boost the likelihood of success of BayWaÂ´s sales activity, and hence the number and size of projects that can be
  deployed. In addition to BayWa's active participation in dissemination measures in WP7, BayWa will make use
  of direct conference calls, in-person meetings, workshops, and discussions with municipalities and local
  communities, industry conferences and invitation of stakeholders to projects and pilot sites. Target groups: 1)
@@ -1945,7 +1945,7 @@ the value of R&I activity for societal challenges.
                                                             Part B - Page 28 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 2.2.2.4 IPR Strategy
 Because SuRE comprises separate value chains of ostensible competitors, but whose common aim is to grow
@@ -1990,7 +1990,7 @@ identity       Kit of Communication Materials (website, brochure, template,     
                flyers, video) will be developed to facilitate the CDP for both      media accounts
 Method         virtual and physical engagements of the consortium.                  established in M3
 Website        Activities Throughout the Project                                    KPI
-               The SuRE website will be the main communication tool to              News ­ 1 Item monthly
+               The SuRE website will be the main communication tool to              News â€“ 1 Item monthly
 Social and     present our activities and consortium as a whole. A dedicated        >10 000 unique views
 professional   private space for partners will be implemented. All notable and
 networking     public progress of SuRE will be published.                           >5000 followers total
@@ -2005,13 +2005,13 @@ Press media    The project coordinator will make press releases validated by    
                SuRE partners. Partners are encouraged to contact media
 Leaflets and   We will produce visual material to promote SuRE and its              4 leaflet versions; >1000
 Posters        activity at fairs, conferences, exhibitions, and other meetings.     reach
-Project movie  Compáz will make a movie of around 20 minutes. It will tell          5000 views within 1
+Project movie  CompÃ¡z will make a movie of around 20 minutes. It will tell          5000 views within 1
 documentary    the story of the FPV pilot development.                              year of release
 
                                                             Part B - Page 29 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-2.3 Summary                                                                                                                                            EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+2.3 Summary                                                                                                                                            EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 KEY ELEMENT OF THE IMPACT SECTION                                                                                                    D & E & C MEASURES
                                                                                                           Dissemination measures towards the 5 Target Groups:
@@ -2053,7 +2053,7 @@ KEY ELEMENT OF THE IMPACT SECTION                                               
                                                             Part B - Page 30 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                                                       EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                                                       EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
                TARGET GROUPS                                                          OUTCOMES                                                     IMPACTS
 
@@ -2064,7 +2064,7 @@ KEY ELEMENT OF THE IMPACT SECTION                                               
     Procurement and Construction                                                                                           power plants, inland and offshore.
     companies and consultancy firms working                     expanding the sales of new technology beyond LKY.
     within the field of FPV. Banks, funds, and                                                                          Deployment of FPV in Europe accelerate as investors
-    investors in FPV ­ to reduce hesitancy of                ZIM Float has increased expanded their market and
+    investors in FPV â€“ to reduce hesitancy of                ZIM Float has increased expanded their market and
     investing in FPV and reduce interest                                                                                   and project developers have a better understanding of
     rates which greatly affects LCOE.                           increased market shares outside of Europe.                 risk mitigation, predictive energy yield, improved
                                                                                                                            business case through reduced LCOE.
@@ -2072,13 +2072,13 @@ KEY ELEMENT OF THE IMPACT SECTION                                               
     Materials and components providers to                    Optimized cleaning routines are picked up by the           An increased market share for European FPV
     the FPV industry will be a target group
     for work related to specifying                              broader FPV industry and transferrable to other            technologies/industry (CTI from 15% to 20%, ZIM
-    requirements of different materials for                     O&M providers/utilities.                                   from 7-12% and Sunlit from NA ­ 7%).
+    requirements of different materials for                     O&M providers/utilities.                                   from 7-12% and Sunlit from NA â€“ 7%).
     various FPV applications.
                                                              Models and performance evaluations of different            A broader European value chain within FPV;
   Target Group 3) Public authorities.
     Policy makers, concession granting                          FPV technologies verified and published.                   Recyclable plastic components and cost-efficient PV
     bodies, standardization bodies, and other                                                                              modules for FPV applications produced in Europe.
-    public authorities ­ particularly relevant               The perceived risks and uncertainties related to FPV      Scientific:
+    public authorities â€“ particularly relevant               The perceived risks and uncertainties related to FPV      Scientific:
     off takers for the results on sustainability,
     recycling, and pre-normative tests for                      is decreased. Investors and project developers have a   New breakthrough scientific understanding of how
     components.                                                 better understanding of risk mitigation, electricity
@@ -2095,7 +2095,7 @@ KEY ELEMENT OF THE IMPACT SECTION                                               
     target-groups for work on sustainability
     and public acceptance.                                   Low-cost FPV technologies developed for low SSC            Appropriate regulatory frameworks for FPV
 
-#§IMP-ACT-IA§#                                                  expands their application to higher SSC.                   implemented in EU.
+#Â§IMP-ACT-IAÂ§#                                                  expands their application to higher SSC.                   implemented in EU.
 
                                                              A good initial knowledge base for the effect of FPV        Increased deployment rate of FPV in Europe,
 
@@ -2118,7 +2118,7 @@ KEY ELEMENT OF THE IMPACT SECTION                                               
                                                             Part B - Page 31 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 3  Quality and efficiency of the implementation #@QUA-LIT-QL@# #@WRK-PLA-WP@#
 
@@ -2199,7 +2199,7 @@ CAPEX, OPEX, and LCOE while increasing environmental benefit. Minimal informatio
                                                             Part B - Page 32 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 central WPs 4-6 provides independence to each technology developer to exploit their own results.
 
@@ -2209,7 +2209,7 @@ versed in commercialization communication, information protection, and multi-par
 responsible for SuRE info handling. WP7 gains access to all other WPs to extract information for sharing; WP7 is
 also subject to information-flow control of the coordinator (WP8) and the owners of the information.
 
-#§CON-SOR-CS§# #§PRJ-MGT-PM§#
+#Â§CON-SOR-CSÂ§# #Â§PRJ-MGT-PMÂ§#
 
 Table 3.1a: List of work packages
 
@@ -2234,7 +2234,7 @@ Table 3.1a: List of work packages
                                                             Part B - Page 33 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 Table 3.1b: Work package description
 
@@ -2320,7 +2320,7 @@ Lead: Deltares, Participants: All
                                                             Part B - Page 34 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 Deltares conducts scenario studies of high-yield, low-impact FPV, preferably for demonstrator sites in WP 4-6 and
 
@@ -2415,7 +2415,7 @@ stress profiles gathered in Task 2.2. The results will be compared with results 
                                                             Part B - Page 35 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 2.4 and GPV modelling to assess the need for extended or adapted humidity stress testing. FEM-based thermal
 
@@ -2507,7 +2507,7 @@ mismatch and compared to monitoring values for the technologies in the consortiu
                                                             Part B - Page 36 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 translated to moving POA irradiance given different sea states and the movement of the respective FPV technology.
 
@@ -2597,7 +2597,7 @@ materials meeting criteria of sourcing, mechanical fitness, water-stable, toxici
                                                             Part B - Page 37 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 performed for ageing, mechanical strength, and compatibility with industrial production. Materials used in pilot
 
@@ -2642,7 +2642,7 @@ will also be carried out, as examples, for installation of ponds for amphibians 
 monitoring, Deltares will visit the site pre-, mid- and post-install to measure the FPV plant and enhancement-
 measures impacts. Data sharing with WP1 to include in generalizable results, modelling, and guidelines.
 
-Task 4.6 Business case. Lead: CTI. Participants: LKY (M1 ­ M30)
+Task 4.6 Business case. Lead: CTI. Participants: LKY (M1 â€“ M30)
 
 CTI and LKY will study the business environment related to the project outcomes. The task will start from the
 
@@ -2679,7 +2679,7 @@ Task 5.1: Component updates, lab and field testing under simulated conditions (H
                                                             Part B - Page 38 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 Lead: ZIM. Participants: BayWa, TNO, IFE
 
@@ -2757,7 +2757,7 @@ model. Further, code developments will implement higher order plasticity element
 
 remeshing, and error bounded remeshing. Results are used in Tasks 6.2 (and further in 6.3-4)
 
-Task 6.2 Model harmonization and interfacing for holistic digital product development (M12 ­ M26)
+Task 6.2 Model harmonization and interfacing for holistic digital product development (M12 â€“ M26)
 Lead: IFE. Participants: Sunlit, TNO
 Digital product development cycle implementation, using all key design parameters of the aluminum float. Sunlit
 guide establishing and implementing interfaces between the following modelling tools: i) Combined FEM and CFD
@@ -2768,7 +2768,7 @@ developed in WT6.1 (IFE). iv) LCA model developed in WT1.3 (TNO). Especially imp
                                                             Part B - Page 39 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 and output data from the different models to enable automated mapping of the parameter space and rapid iteration
 
@@ -2776,7 +2776,7 @@ turnover. Results are modelling capabilities at different accuracy-levels will b
 
 parameter space and converge to promising design candidates. Results are used in Task 6.3 (and further in 6.4)
 
-Task 6.3 Pareto frontier mapping & prototype candidate selection (M20 ­ M32)
+Task 6.3 Pareto frontier mapping & prototype candidate selection (M20 â€“ M32)
 Lead: Sunlit. Participants: IFE, Fraunhofer, Metsolar
 Use modelling framework from Task 6.2 to efficiently map Pareto frontier of float-design parameter space. Key
 design parameters for exploration because of co-impact on sustainability, reliability, and cost are (1) Reduced
@@ -2789,7 +2789,7 @@ design. Further, Sunlit's bill of materials compendium will help identify more- 
 today's production. New, market-available optical components, PV cells and prismatic glass, will be examined to
 further push these fronts. Results are prototype designs from Pareto analysis, used in Task 6.4.
 
-Task 6.4 Prototype production and field deployment (M28 ­ M36) Lead: Sunlit. Participants: IFE, Metsolar
+Task 6.4 Prototype production and field deployment (M28 â€“ M36) Lead: Sunlit. Participants: IFE, Metsolar
 
 Informed by models and design process developed and carried out in Tasks 6.1-6.3, prototypes will be built. Protype
 
@@ -2803,7 +2803,7 @@ make full-size product. Financing for the tool is outside of SuRE, the Innovatio
 
 wave-tank tests will verify the design. Sunlit will build an (approximately) 100 kW pilot installation by the end
 
-SuRE (Singløya Nord, Norway) with guarantees of future access to production data SuRE research partners.
+SuRE (SinglÃ¸ya Nord, Norway) with guarantees of future access to production data SuRE research partners.
 
 WP number                        7
 
@@ -2821,7 +2821,7 @@ Description of work
 
 Task 7.1 Develop and implement communication and dissemination plan (CDP) (M1-M36)
 
-Lead: Compáz. Participants: All
+Lead: CompÃ¡z. Participants: All
 
 The task will be focused on the definition, coordination, and implementation of the CDP. In the first six months, the
 
@@ -2853,14 +2853,14 @@ project tasks on exploitation and defining the key exploitable results. The cons
 exploitation plans feeding into the Consortium exploitation plan delivered in M12. Innovation management will be
 discussed in every General Assembly, with concessions for limited-audience conversation when required.
 
-Task 7.3 FPV SuRE short films (M1-M36). Lead: Compáz. Participants: All
-Compáz will create yearly 2-min short films about the project goals and the global objectives and vision of the
+Task 7.3 FPV SuRE short films (M1-M36). Lead: CompÃ¡z. Participants: All
+CompÃ¡z will create yearly 2-min short films about the project goals and the global objectives and vision of the
 project. The films will be produced and released from the start of the project each year. The content of these videos
 
                                                             Part B - Page 40 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 will be the communication line and content of the communication activities and diffused on the social media. It will
 
@@ -2956,7 +2956,7 @@ No   Deliverable                  Short description               W             
                                                             Part B - Page 41 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
      Sustainability potential for biodiversity increase.
 
@@ -3036,7 +3036,7 @@ No   Deliverable                  Short description               W             
 
 6.4 Sunlit Pilot ~ 100 kW pilot installed w/monitoring                   6 Sunlit DEM PU         M34
 
-7.1 SuRE Film 3 x 2 min film from SuRE and FPV                           7 Compáz DEC PU 12,24,36
+7.1 SuRE Film 3 x 2 min film from SuRE and FPV                           7 CompÃ¡z DEC PU 12,24,36
 
 8.1 Risk & mana- Document describing management of                       8          IFE  R  PU   M6
 
@@ -3069,7 +3069,7 @@ number                                                        8                 
                                                             Part B - Page 42 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
                2022-D3-03-09                                                             workshop
 
@@ -3138,7 +3138,7 @@ Pilot site permits could be postponed or not granted 4, 5
 
 Insufficient standards that are applicable (low/high) 4, 5, 6
 
-Table 3.1f: Staff efforts #§RSK-MGT-RM§#
+Table 3.1f: Staff efforts #Â§RSK-MGT-RMÂ§#
 
 Staff efforts  WP1 WP2 WP3                   WP4            WP5  WP6      WP7       WP8  Total PM/ Participant
                                                9              6   15        6        28             132
@@ -3162,7 +3162,7 @@ Staff efforts  WP1 WP2 WP3                   WP4            WP5  WP6      WP7   
 
 10. Deltares   51,3 0 0
 
-11. Compáz     0  0                0
+11. CompÃ¡z     0  0                0
 
 12. SABIC      3  2                1
 
@@ -3171,7 +3171,7 @@ Total PM       107,8 101 94
                                                             Part B - Page 43 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 Table 3.1g: Subcontracting costs
 
@@ -3276,7 +3276,7 @@ projects in Part A of this proposal. The institutes have recognized publications
                                                             Part B - Page 44 of 45
 Call: [HORIZON-CL5-2023-D3-01-03] -- [Floating PV Systems]
 
-                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 ­ 15.11.2022
+                                                                                    EU Grants: Application form (HE RIA and IA): V3.2 â€“ 15.11.2022
 
 regularly invited to present their work at international conferences, workshops, and fairs. CTI is the second largest
 
@@ -3288,7 +3288,7 @@ which they are rapidly scaling up. SABIC and Metsolar support FPV technology dev
 
 expertise in the components. All partners are commercially active, R&D active, and committed to environmental
 
-positivity of FPV. Compáz, with experience at the nexus of communication-public engagement-solar energy, puts
+positivity of FPV. CompÃ¡z, with experience at the nexus of communication-public engagement-solar energy, puts
 
 SuRE in the limelight to showcase the technical, social, and environmental focus of our work. We are prepared, and
 
@@ -3323,34 +3323,34 @@ design as given in the WP description in Table 3.1b.
 (5) Aarseth et al. Detecting Permanently Activated Bypass Diodes in Utility-Scale PV Plant Data. IEEE J. Photovoltaics 2022, 12, 1230.
 (6) Assmus, M. et al. Measurement and Simulation of Vibrations of PV-Modules Induced by Dynamic Mechanical Loads: Measurement
 
-        and Simulation of Vibrations of PV-Modules. Prog. Photovolt: Res. Appl. 2011, 19 (6), 688­94.
-(7) Koehl, M. et al. Categorization of Weathering Stresses for Photovoltaic Modules. Energy Sci Eng 2018, 6 (2), 93­111.
+        and Simulation of Vibrations of PV-Modules. Prog. Photovolt: Res. Appl. 2011, 19 (6), 688â€“94.
+(7) Koehl, M. et al. Categorization of Weathering Stresses for Photovoltaic Modules. Energy Sci Eng 2018, 6 (2), 93â€“111.
 (8) Thiagarajan. Development of Mission Profiles for Humidity Models in the Reliability Testing of PV Inverters. Proc. EUPVSEC 2021.
 (9) Springer, M. et al. Future-proofing PV Module Reliability through a Unifying Predictive Modeling Framework.
-(10) Nygaard, T. A. et al. Development, Verification and Validation of 3DFloat. Energy Procedia 2016, 94, 425­33.
-(11) Liu, L. et al. Power Generation Efficiency and Prospects of Floating Photovoltaic Systems. Energy Procedia 2017, 105, 1136­42.
-(12) Oliveira-Pinto, S.; Stokkermans, J. Assessment of the Potential of Different Floating Solar Technologies ­ Overview and Analysis of
+(10) Nygaard, T. A. et al. Development, Verification and Validation of 3DFloat. Energy Procedia 2016, 94, 425â€“33.
+(11) Liu, L. et al. Power Generation Efficiency and Prospects of Floating Photovoltaic Systems. Energy Procedia 2017, 105, 1136â€“42.
+(12) Oliveira-Pinto, S.; Stokkermans, J. Assessment of the Potential of Different Floating Solar Technologies â€“ Overview and Analysis of
 
         Different Case Studies. Energy Conversion and Management 2020, 211, 112747.
 (13) World Bank Group et al. Where Sun Meets Water: Floating Solar Market Report; Washington, D.C., 2019.
 (14) Liu et al. Field Experience and Performance Analysis of FPV Technologies in the Tropics. Prog Photovolt Res Appl 2018, 26, 957.
 (15) Kumar, M. et al. Challenges and Opportunities towards the Development of Energy Mater. Sol. Cells 2021, 233, 111408.
 (16) DNV. DNV-RP-0584. Design, Development and Operation of Floating Solar Photovoltaic Systems, 2021.
-(17) Dörenkämper, M. et al. Influence of Wave Induced Movements on the Performance of Floating PV Systems. 36th European
+(17) DÃ¶renkÃ¤mper, M. et al. Influence of Wave Induced Movements on the Performance of Floating PV Systems. 36th European
 
         Photovoltaic Solar Energy Conference and Exhibition; 1759-1762 2019, 4 pages, 4896 kb.
 (18) Kumar et al. Impact of Water Waves on the Output Power of Floating PV Systems on Water Bodies, 2022.
 (19) Skomedal, A. et al. Endogenous Soiling Rate Determination and Detection of Cleaning Events. IEEE J. Photovoltaics 2019, 9 (3).
 (20) Nygard, M. M. et al. Combined Degradation and Soiling With Validation Against Independent Soiling Station Measurements. IEEE J.
 
-        Photovoltaics 2023, 13 (2), 296­304.
+        Photovoltaics 2023, 13 (2), 296â€“304.
 (21) IEA. Understanding Gender Gaps in Wages, Employment and Career Trajectories in the Energy Sector; 2022.
 (22) IRENA. Solar PV: A Gender Perspective, 2022.
 (23) Pouran, H. M. et al. Environmental and Technical Impacts of as an Emerging Clean Energy Technology. iScience 2022, 25 (11
-(24) Essak, L.; Ghosh, A. Floating Photovoltaics: A Review. Clean Technol. 2022, 4 (3), 752­69.
+(24) Essak, L.; Ghosh, A. Floating Photovoltaics: A Review. Clean Technol. 2022, 4 (3), 752â€“69.
 (25) Transparency Market Research. Floating Solar Panels Market; 2022.
 (26) DOE. Market Research Study Floating Solar Photovoltaics; Rochester, NY, USA, 2022.
-(27) Micheli, L. Energy and Economic Assessment of in Spanish Reservoirs Solar Energy 2021, 227, 625­34.
+(27) Micheli, L. Energy and Economic Assessment of in Spanish Reservoirs Solar Energy 2021, 227, 625â€“34.
 (28) Ramasamy, V.; Margolis, R. Floating Photovoltaic System Cost Benchmark. NREL/TP-7A40-80695, 1828287, MainId:77479.
 (29) InterSolar Europe. Trend Paper for Intersolar Europe: Floating Photovoltaics; Munich, Germany, 2022.
 

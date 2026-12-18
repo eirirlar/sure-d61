@@ -6,7 +6,7 @@
 
                      EU Grants
 
-        AGA ­ Annotated Grant Agreement
+        AGA â€“ Annotated Grant Agreement
 
                       EU Funding Programmes 2021-2027
 
@@ -18,7 +18,7 @@ This guide is aimed at assisting EU grant beneficiaries. It is provided for info
 intended to replace the binding legal agreements themselves, nor professional legal advice for specific cases.
 Neither the EU Commission nor its agencies and funding bodies (or any person acting on their behalf) can be
 held responsible for the use made of it.
-                        EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                        EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
                         HISTORY OF CHANGES
 
@@ -61,151 +61,151 @@ Version    Publication                     Changes
 
                          Introduction Clarifications in the participant table.
 
-                         Article 3 ­ Updated synergy actions specific case.
+                         Article 3 â€“ Updated synergy actions specific case.
 
-                         Article 4.2 ­ Clarification of the examples in the warning box on
+                         Article 4.2 â€“ Clarification of the examples in the warning box on
                             action duration (website maintenance if required).
 
-                         Article 6.1 ­ Addition of `Example 2' for ineligible activities for
-                            the general eligibility conditions; Addition of specific case ­
+                         Article 6.1 â€“ Addition of `Example 2' for ineligible activities for
+                            the general eligibility conditions; Addition of specific case â€“
                             Travel costs for the kick-off/closing meeting, deletion of `review'
                             to avoid confusion with project review cost.
 
-                         Article 6.2.A.1 ­ Clarifications for the horizontal ceiling, specific
+                         Article 6.2.A.1 â€“ Clarifications for the horizontal ceiling, specific
                             case `Parental leave', rounding correction in the example;
                             clarifications in the specific case `Project-based remuneration'.
 
-                         Article 6.2.A.2. ­ Clarification in section 3.2.4 in the warning
+                         Article 6.2.A.2. â€“ Clarification in section 3.2.4 in the warning
                             box (where relevant application of a max. declarable day-
                             equivalent ceiling based on the denominator used for the
                             calculation of the daily rate).
 
-                         Article 6.2.A.4 ­ Minor changes in the presentation
+                         Article 6.2.A.4 â€“ Minor changes in the presentation
 
-                         Article 6.2.A.5 ­ Addition of the unit cost table from the
+                         Article 6.2.A.5 â€“ Addition of the unit cost table from the
                             authorising decision; Instructions for how to add indirect costs
                             (if eligible under the call conditions).
 
-                         Article 6.2.A.6 ­ New section on HE personnel unit cost.
+                         Article 6.2.A.6 â€“ New section on HE personnel unit cost.
 
-                         Article 6.2.A.6 ­ Minor changes in the presentation concerning
+                         Article 6.2.A.6 â€“ Minor changes in the presentation concerning
                             the SMP ESS and Customs/Fiscalis unit costs.
 
-                         Article 6.2.B ­ Clarification that in some programmes the
+                         Article 6.2.B â€“ Clarification that in some programmes the
                             limitations on subcontracting are systematically lifted (e.g.
                             CEF); Clarification regarding competitive selection procedures
 
-                         Article 6.2.C ­ Clarification on the case of purchases between
+                         Article 6.2.C â€“ Clarification on the case of purchases between
                             participants with reference to the more detailed section on
                             subcontractors.
 
-                         Article 6.2.C.1 ­ New section on travel, accommodation and
+                         Article 6.2.C.1 â€“ New section on travel, accommodation and
 
                                                                                                  2
-                EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
     subsistence using actual costs; Warning boxes explaining
     relevant labels in the Grant Agreement; Clarification regarding
     breakfast; Correction in the distance bands for cost not covered
     by one of the unit costs; addition of ferry or boat travel.
 
- Article 6.2.C.2 ­ Two separate sections for depreciation and full
+ Article 6.2.C.2 â€“ Two separate sections for depreciation and full
     cost; Warning boxes explaining relevant labels in the Grant
     Agreement; Clarification on depreciation timing; .
 
- Article 6.2.D.[1] Financial support to third parties ­ Deletion of
+ Article 6.2.D.[1] Financial support to third parties â€“ Deletion of
     warning box with clarification per recipient (further discussions
     needed).
 
- Article 6.2.D.[2] Internally invoiced goods and services ­
+ Article 6.2.D.[2] Internally invoiced goods and services â€“
     Clarification concerning the pool of costs to determine the cost
     per unit
 
- Article 6.2.D.[X] ­ New section on HE personnel unit cost
+ Article 6.2.D.[X] â€“ New section on HE personnel unit cost
     (optional unit cost that can be requested for use in HE MGAs as
     from 1.5.2024).
 
- Article 6.2.D.[X] HE Access to Research infrastructure costs ­
+ Article 6.2.D.[X] HE Access to Research infrastructure costs â€“
     Minor changes in the presentation.
 
- Article 6.2.D.[X] AMIF EMN costs ­ Minor changes in the
+ Article 6.2.D.[X] AMIF EMN costs â€“ Minor changes in the
     presentation.
 
- Article 6.2.D.F Contributions ­ Updated text on contributions;
+ Article 6.2.D.F Contributions â€“ Updated text on contributions;
     Clarifications on how and where contributions are currently
     used.
 
- Article 6.3 ­ Further clarification for costs or contributions for
+ Article 6.3 â€“ Further clarification for costs or contributions for
     staff of a national (or regional/local) administration; update of
     VAT guidance incl. for public authorities; updated synergy
     actions specific case; new specific case for combining EU
     actions with RRF.
 
- Article 7 ­ Presentation on technical and financial liability
+ Article 7 â€“ Presentation on technical and financial liability
     aligned with new section on payments in Article 21; Clarification
     concerning `sole beneficiaries' within the meaning of Art 187(2)
     FR
 
- Article 9.2 ­ Additional clarifications for programmes with in-
+ Article 9.2 â€“ Additional clarifications for programmes with in-
     kind contributions (for free) as eligible cost.
 
- Article 9.3 ­ Warning box addition of best practice on
+ Article 9.3 â€“ Warning box addition of best practice on
     subcontractor identification and clarifications in the specific case
     of new subcontracts.
 
- Article 10.3 ­ Warning box clarification on need for positive
+ Article 10.3 â€“ Warning box clarification on need for positive
     pillar-assessment and cumulative application of Art 10.2 and
     10.3; Clarification in section on recoveries.
 
- Article 11 ­ Updated wording regarding obligation to comply
+ Article 11 â€“ Updated wording regarding obligation to comply
     with call conditions throughout the project.
 
- Article 13 ­ Clarification on security of information agreements
+ Article 13 â€“ Clarification on security of information agreements
     with third countries.
 
- Article 14 ­ New annotations on ethics and values (not covered
+ Article 14 â€“ New annotations on ethics and values (not covered
     before).
 
- Article 15 ­ New annotations on data privacy
+ Article 15 â€“ New annotations on data privacy
 
- Article 17 ­ Addition of a link to the guidelines on the use of the
+ Article 17 â€“ Addition of a link to the guidelines on the use of the
     EU emblem; Link to EU communication network indicators.
 
- Article 18 ­ New annotations on specific rules for carrying out
+ Article 18 â€“ New annotations on specific rules for carrying out
     the action.
 
- Article 19.1 ­ Change of the example on direct communication
+ Article 19.1 â€“ Change of the example on direct communication
     with the beneficiaries (not via coordinator).
 
- Article 19.2 ­ Clarifications concerning the update of
+ Article 19.2 â€“ Clarifications concerning the update of
     information directly in the Participant Register.
 
- Article 20.1 ­ Clarifications on sufficiency and appropriateness
+ Article 20.1 â€“ Clarifications on sufficiency and appropriateness
     of evidence; Clarifications and additional explanations on day-
 
                                                                                                         3
-                EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
     equivalent conversion methods; Clarifications on the rounding
     rules.
- Articles 21, 22 ­ New annotations on reporting and payments.
- Articles 23-26 ­ New annotations on guarantees, certificates,
+ Articles 21, 22 â€“ New annotations on reporting and payments.
+ Articles 23-26 â€“ New annotations on guarantees, certificates,
     audits and impact evaluation.
- Articles 27, 28 ­ New annotations on cost rejection and grant
+ Articles 27, 28 â€“ New annotations on cost rejection and grant
     reductions.
- Article 34 ­ New annotations on administrative sanctions.
- Article 36 ­ Minor changes of presentation; Reference to Article
+ Article 34 â€“ New annotations on administrative sanctions.
+ Article 36 â€“ Minor changes of presentation; Reference to Article
     147(1) FR; Correction regarding formal notifications after the
     payment of the balance (for 2021-2027 they are done only
     electronically; not on paper).
- Article 39 ­ Minor corrections.
- Annex 5 IPR ­ Changes in the two warning boxes on special
+ Article 39 â€“ Minor corrections.
+ Annex 5 IPR â€“ Changes in the two warning boxes on special
     obligations for IPR and open access.
 
 
 
                                                                                                         4
-                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 IMPORTANT NOTICE
 
@@ -257,7 +257,7 @@ for each EU programme (including legislation, work programme and templates).
 Terms are explained in the Funding & Tenders Portal Glossary.
 
                                                                                                                                                                     5
-                         EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                         EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 EU programmes 2021-2027
 
@@ -298,7 +298,7 @@ UCPM       Union Civil Protection Mechanism
 HUMA       Humanitarian Aid
 
                                                                                          6
-              EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+              EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
               TABLE OF CONTENTS
 
@@ -394,7 +394,7 @@ SECTION 2     SUSPENSION AND TERMINATION .......................................
 ARTICLE 29 -- PAYMENT DEADLINE SUSPENSION ....................................................................................................................269
 
                                                                                                                                                                                                            7
-           EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+           EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 ARTICLE 30 -- PAYMENT SUSPENSION .......................................................................................................................................271
 
@@ -463,14 +463,14 @@ Specific rules for ERC Grants (HE) .............................................
 ISSUES APPLICABLE TO PARTICULAR COUNTRIES ........................................................................................................................418
 
                                                                                                                                                                                                                8
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 I. EU GENERAL MODEL GRANT AGREEMENT (GENERAL
 MGA)
 
 INTRODUCTION
 
-General > Scope ­ Types of actions ­ Types of grant agreements?
+General > Scope â€“ Types of actions â€“ Types of grant agreements?
 
 1. Background and scope -- What types of actions are funded by EU grants --
    Types of grant agreements
@@ -524,7 +524,7 @@ depending on the complexity and nature of the action). What will be checked is i
 3 See Article 198 EU Financial Regulation 2018/1046.
 
                                                                                                                                                                        9
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 participants have sufficient operational and financial capacity to carry out the proposed
 action.
@@ -586,7 +586,7 @@ Register. Annotations in this AGA which refer to beneficiaries usually also appl
 entities (just like the provisions of the MGA themselves; see also MGA Preamble).
 
                                                                                                                                                                       10
-                            EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                            EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 More details on participant registration and PICs are explained in the Online Manual >
 Participant Register > Registration and validation of your organisation on the Funding &
@@ -647,7 +647,7 @@ margin for the supplier or subcontractors,     for the affiliated entity, nor fo
 but not for the beneficiary).                  beneficiary).
 
                                                                                                     11
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
           The beneficiary must award the contracts
           and subcontracts on the basis of best value
@@ -712,7 +712,7 @@ to avoid any potential conflicts of interest and ensure clear allocation of righ
 as well as certainty on cost eligibility.
 
                                                                                                                                                                       12
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 A combination of roles within the same action is only possible in the following very limited
 cases provided it is not used in a way to circumvent rules of the Grant Agreement:
@@ -743,7 +743,7 @@ cases provided it is not used in a way to circumvent rules of the Grant Agreemen
            Grant Agreement.
 
                                                                                                                                                                      13
-                                                                                                                                                                        EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                                                                                                                        EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 This table gives an overview of the different kinds of EU grants participants and indicates cost eligibility (not exhaustive):
 
@@ -783,7 +783,7 @@ Third parties receiving  NO (participate in the   Amount of support given    NO 
 ** Only if allowed in the call conditions.
 
                                                                                                                                                                                                                                        14
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 ANNOTATIONS
 
@@ -832,7 +832,7 @@ PREAMBLE
   The Agreement is composed of:
 
                                                                                                                                                                                            15
-                                                   EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                   EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Preamble
 
@@ -891,7 +891,7 @@ Generally speaking:
           his obligations).
 
                                                                                                                                                                                            16
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 The beneficiaries are bound by the grant terms and conditions. This means that they must:
 
@@ -951,7 +951,7 @@ managed through the Portal).
   19).
 
                                                                                                                                                                                            17
-                      EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                      EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 DATA SHEET
 
@@ -975,7 +975,7 @@ Project acronym: [acronym, e.g. TEJC]
 Call: [call ID, e.g. PROG-(SUBPROG-)YEAR-CALLABREV]
 Topic: [topic ID, e.g. PROG-(SUBPROG-)YEAR-CALLABREV-NN/TOPICABBREV]
 Type of action: [ToA, e.g. JUST Project Grants]
-Granting authority: [European Commission ­ EU] [European Commission ­ Euratom] [[name of Executive Agency]]
+Granting authority: [European Commission â€“ EU] [European Commission â€“ Euratom] [[name of Executive Agency]]
 
                          [[name of EU funding body]]
 Grant managed through EU Funding & Tenders Portal: [OPTION 1 for eGrants: Yes (eGrants)] [OPTION 2 for
@@ -1003,11 +1003,11 @@ Consortium agreement: [n/a] [[OPTION 1 by default: Yes] [OPTION 2 if selected fo
 [Additional information: [insert information]]
 
 1 This date must normally be the first day of a month and later than the entry into force of the agreement. The RAO can decide on another
-     date, if justified by the applicants. However, the starting date may not be earlier than the submission date of the grant application ­ except if
+     date, if justified by the applicants. However, the starting date may not be earlier than the submission date of the grant application â€“ except if
      provided for by the basic act or in cases of extreme urgency and conflict prevention (Article 193 EU Financial Regulation 2018/1046).
 
                                                                                                                                                                                        18
-                                                    EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                    EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 2. Participants
 List of participants:
@@ -1078,7 +1078,7 @@ Cost eligibility options: [n/a]
        - [[OPTION if selected for the call1: Additional purchasing rules]]
 
                                                                                                                                                                                        19
-                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
        - [Travel and subsistence:
 
@@ -1157,7 +1157,7 @@ Progress report  Month from  Month to
      objective of the action would be impossible or overly difficult to achieve.
 
                                                                                                                                                                                        20
-                                              EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                              EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 [OPTION 2 for paper grants:
 Standard deliverables: [insert standard deliverables]
@@ -1198,7 +1198,7 @@ RP No Month from Month to
                                                                            guarantee (if required)]] [OPTION 5: date of
                                                                            notification of the starting date/10 days before
                                                                            the starting date[/financial guarantee (if
-                                                                           required)]] ­ whichever is the latest]
+                                                                           required)]] â€“ whichever is the latest]
 
                                                                            [OPTION 2: if selected for the call: n/a]
 
@@ -1206,7 +1206,7 @@ RP No Month from Month to
 
                                 financing report  end of     financing     days from receiving additional pre-financing
 
-                                                  reporting                report[/financial guarantee (if required)] ­
+                                                  reporting                report[/financial guarantee (if required)] â€“
 
                                                   period                   whichever is the latest][OPTION 2: n/a]
 
@@ -1226,14 +1226,14 @@ RP No Month from Month to
 
                                                   period
 
-1 Progress report should be added if there are long reporting periods linked to payments (additional pre-financing or interim/final payment) ­
+1 Progress report should be added if there are long reporting periods linked to payments (additional pre-financing or interim/final payment) â€“
      depending on the programme, typically more than 12 or 18 months.
 
 1 Reports on cumulative expenditure must be added to the list of deliverables for grants of more than EUR 5 million, with pre-financing and
      reporting periods of more than 18 months.
 
                                                                                                                                                                                        21
-                                       EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                       EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Pre-financing payments and guarantees: [n/a]
 
@@ -1242,12 +1242,12 @@ Pre-financing payments and guarantees: [n/a]
              Type             Amount   Guarantee                          Division per participant
                                          amount
 
-Pre-financing 1 (initial)  150 000,00  [150 000,00] [n/a] 1 ­ [short name]             [n/a] [150 000,00]
+Pre-financing 1 (initial)  150 000,00  [150 000,00] [n/a] 1 â€“ [short name]             [n/a] [150 000,00]
 
-                                                          2 ­ [short name]
+                                                          2 â€“ [short name]
 
-Pre-financing 2            50 000,00   [50 000,00] [n/a]  1 ­ [short name]             [n/a] [50 000,00]
-(additional)                                              2 ­ [short name]
+Pre-financing 2            50 000,00   [50 000,00] [n/a]  1 â€“ [short name]             [n/a] [50 000,00]
+(additional)                                              2 â€“ [short name]
 
 Reporting and payment modalities (art 21, 22):
 
@@ -1302,7 +1302,7 @@ persons who are most in need
 - actions implemented only by non-profit organisations (i.e. all beneficiaries and affiliated entities are non-profit organisations)
 
 - grants with a maximum amount of not more than EUR 60 000 (low value grants).                                                                22
-                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 4.3 Certificates (art 24)
     [n/a]
@@ -1341,7 +1341,7 @@ persons who are most in need
                   - [BEN/AE legal name (short name)]]]
 
                                                                                                                                                                                        23
-                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 4.4 Recoveries (art 22)
 First-line liability for recoveries: [n/a]
@@ -1392,7 +1392,7 @@ Dispute settlement forum (art 43):
            - [BEN legal name (short name)]: Arbitration ]
 
                                                                                                                                                                                        24
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
    6. Other
    Specific rules (Annex 5): [No][Yes]
@@ -1433,7 +1433,7 @@ Red options are options which have been selected at programme- or type of action
 Green options are options that are selected either at call- or project-level.
 
                                                                                                                                                                                            25
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 CHAPTER 1 GENERAL
 
@@ -1461,7 +1461,7 @@ conditions of the grant that beneficiaries must comply with when implementing th
        `done for the European Commission' or any other EU granting authority.
 
                                                                                                                                                                                            26
-                                    EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                    EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 2 -- Definitions
 
@@ -1528,7 +1528,7 @@ Portal --        EU Funding & Tenders Portal; electronic portal and exchange sys
                  etc.).
 
                                                                                                                     27
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
     12 For the definition, see Article 187 Regulation (EU, Euratom) 2018/1046 of the European Parliament and of the Council of 18 July 2018
            on the financial rules applicable to the general budget of the Union, amending Regulations (EU) No 1296/2013, (EU) No 1301/2013,
@@ -1563,7 +1563,7 @@ Other terms that are not widely used are defined directly in the relevant articl
 Articles 16, 35, etc) and Annex 5 (if applicable).
 
                                                                                                                                                                                            28
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 CHAPTER 2 ACTION
 
@@ -1620,7 +1620,7 @@ authorities so that they can take measures to prevent double funding. For detail
 6.3.
 
                                                                                                                                                                                            29
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 4 -- Duration and starting date
 
@@ -1667,7 +1667,7 @@ starting date (starting date + months of duration).
        the website of the project if required, etc).
 
                                                                                                                                                                                            30
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 CHAPTER 3 GRANT
 
@@ -1736,7 +1736,7 @@ ARTICLE 5 -- GRANT
     19 See Article 125 EU Financial Regulation 2018/1046.
 
                                                                                                                                                                                            31
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 1. Form of grant
 
@@ -1797,7 +1797,7 @@ announced in the call conditions. Through the application of the funding rate (a
 the eligible cost), co-financing is ensured as the remaining no eligible cost will need to be
 
                                                                                                                                                                                            32
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 covered from other sources. Normally the granting authority does not require any further
 information on the sources of co-financing, unless specifically requested for the action.
@@ -1861,7 +1861,7 @@ The standard budget categories which usually apply are the following:
                 - Costs of personnel seconded by a third party against payment
 
                                                                                                                                                                                            33
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
                 - Costs for SME owners/beneficiaries that are natural persons without salary (not
                      all programmes)
@@ -1901,7 +1901,7 @@ budget categories may apply, for instance:
     - HUMA Field office costs (see Article 6.2.D.X FIELD)
 
                                                                                                                                                                                            34
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 These budget categories may be cost-based (actual costs, unit costs, flat-rate costs, lump
 sum costs, costs according to usual cost accounting practices) or contribution-based, i.e.
@@ -1967,7 +1967,7 @@ The following require either an amendment or a simplified approval procedure:
           6.2.
 
                                                                                                                                                                                            35
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Best practice: In case of doubt, the coordinator should consult the granting authority on
 whether a change requires an amendment or -- at least -- a simplified approval procedure.
@@ -1990,7 +1990,7 @@ the nature of the action and often requires also changes to the description of t
 Therefore, such a transfer normally requires an amendment of the Grant Agreement.
 
                                                                                                                                                                                            36
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6 -- Eligible costs/contributions
 
@@ -2048,7 +2048,7 @@ General > Article 6.1 General eligibility conditions
                                   afterwards; see Article 21)
 
                                                                                                                                                                                            37
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
         (d) for lump sum costs or contributions (if any):
                  (i) they must be declared under one of the budget categories set out in Article 6.2 and Annex 2
@@ -2096,7 +2096,7 @@ to costs); Article 6.2 refers to the specific eligibility conditions for each bu
   automatically ineligible as from the date of loss of eligibility.
 
                                                                                                                                                                                            38
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             For a consolidated list of eligibility issues relating to specific situations/legal framework in
   individual countries, see AGA -- List of country-specific issues.
@@ -2158,7 +2158,7 @@ In order to be eligible, actual costs must be:
             conditions.
 
                                                                                                                                                                                            39
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - identifiable and verifiable, i.e. come directly from the beneficiary/affiliated entity's
           accounts, be directly reconcilable with them and supported by documentation
@@ -2222,7 +2222,7 @@ Costs for reporting at the end of the action -- Costs related to drafting and su
 the final report are eligible even if they are incurred after the action duration.
 
                                                                                                                                                                                            40
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Those costs include the cost of certificates on the financial statements (CFS) required by the
 Grant Agreement and the cost of participating in a project review carried out by the granting
@@ -2287,7 +2287,7 @@ nor the calculation method will be set out in Annex 2a of the Grant Agreement.
 4. General eligibility conditions for flat-rate costs
 
                                                                                                                                                                                            41
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 In order to be eligible, flat-rate costs or contributions must be:
 
@@ -2350,7 +2350,7 @@ They are:
      - either costs that have been caused in full by the activities of the action
 
                                                                                                                                                                                            42
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - or costs that have been caused in full by the activities of several actions (projects),
           the attribution of which to a single action can, and has been, directly measured (i.e.
@@ -2414,14 +2414,14 @@ contributions. In this case, they should be declared under cost category D.2 Int
 invoiced goods and services (see Article 6.2.D.2). In that context, the rules on internal
 
                                                                                                                                                                                            43
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 invoicing apply (e.g. indirect (actual) costs of the third party can be included, depending on
 the usual cost accounting practices of the third party when calculating its unit cost for
 internally invoiced goods and services).
 
                                                                                                                                                                                            44
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 General > Article 6.2 Specific eligibility conditions
 
 6.2 Specific eligibility conditions
@@ -2443,7 +2443,7 @@ sections.
   individual countries, see AGA -- List of country-specific issues.
 
                                                                                                                                                                                            45
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Direct costs
 
@@ -2479,7 +2479,7 @@ unit costs (e.g. unit cost for SME owners and volunteers cost, if applicable).
 personnel cost category.
 
                                                                                                                                                                                            46
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.A.1 Employees
 
@@ -2529,7 +2529,7 @@ A.1 Employees (all programmes except SMP ESS, CUST/FISC)
         or written internal rules of the beneficiary applicable to work in projects funded by national schemes.
 
                                                                                                                                                                                            47
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
         If there is no such national law, collective labour agreement or written internal rules or if the project-
         based remuneration is not based on objective criteria, the national project reference will be the average
@@ -2577,7 +2577,7 @@ seconded staff, self-employed persons with a direct contract with the beneficiar
      or
 
                                                                                                                                                                                            48
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - unit costs in accordance with the usual cost accounting practices (`average personnel
           costs'; if option applies in Grant Agreement; option in HE, DEP, EDF, CEF, HUMA).
@@ -2642,7 +2642,7 @@ You may NOT include:
           there are remaining funds in the budget of a project).
 
                                                                                                                                                                                            49
-                  EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                  EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 `Objective conditions' means conditions which allow to identify who (e.g. what category of
 employees) will receive how much (e.g. 5  extra per hour, 10 % extra salary in each month
@@ -2691,7 +2691,7 @@ day-equivalents, see explanations in Article 20.
       period.
 
                                                                                                                                                                                            50
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             Horizontal 215-days ceiling -- In case of work on multiple actions per year, the total
        number of day-equivalents declared across EU grants for the person can NOT be higher than 215
@@ -2754,7 +2754,7 @@ equivalents separately for the months before and after this change of condition 
 up afterwards to calculate the maximum declarable day-equivalents for the reporting period.
 
                                                                                                                                                                                            51
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
       Example:
       In the reporting period from 01/01/2022 to 31/03/2023, you work full-time in 2022 and 50% part-
@@ -2820,7 +2820,7 @@ Specific cases (costs for employees or equivalent (A.1)):
 Teleworking -- Teleworking days are accepted if:
 
                                                                                                                                                                                            52
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - the beneficiary has in place clear rules allowing for teleworking, and
 
@@ -2884,7 +2884,7 @@ employment contract with the beneficiary during the reporting period (where allo
 applicable law), the beneficiary should calculate a single daily rate. The actual personnel
 
                                                                                                                                                                                            53
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 costs are the sum of the costs of all these employment contracts during the months within
 the reporting period. The maximum declarable day-equivalents are the sum of the maximum
@@ -2937,7 +2937,7 @@ works in (EU, national or other) projects.
       in a project.
 
                                                                                                                                                                                            54
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
              Employees whose salary does not increase when working in projects are covered by Case
        1A (not Case 1B); even when:
@@ -3001,7 +3001,7 @@ For project-based remuneration (Case 1B), the daily rate must be calculated as f
           If the regulatory requirements or your written internal remuneration rules:
 
                                                                                                                                                                                            55
-                                                               EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                               EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - provide for a bonus range (e.g. between 500 and 1000; between 10% and
           50%) or a maximum ceiling (e.g. up to 50) rather than a precise amount per
@@ -3064,7 +3064,7 @@ employee whose base salary (salary without bonuses) is the most similar to that
 person's.
 
                                                                                                                                                                               56
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Average personnel costs (option in HE, DEP, CEF, EDF, HUMA,) -- If this option is activated
 in the Grant Agreement , beneficiaries who consistently calculate average rates for their staff
@@ -3128,7 +3128,7 @@ must convert the hourly rate into a daily rate as follows:
         Daily rate = hourly rate x 8
 
                                                                                                                                                                                            57
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Alternative: If you have a usual cost accounting practice determining the standard number of
 annual productive hours of a full-time employee, you can alternatively multiply by the
@@ -3141,7 +3141,7 @@ number of hours resulting from the following formula (instead of by 8):
         215
 
                                                                                                                                                                                            58
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.A.2, A3 Natural persons with direct contract and seconded persons
 
@@ -3200,7 +3200,7 @@ comply with the eligibility conditions set out in Article 6.2.A.2 and 6.2.A.3, i
      - the person must be hired under either:
 
                                                                                                                                                                                            59
-                                                                      EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                      EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
           - a direct contract signed between you and the natural person (not through
                 another legal entity; e.g. a temporary work agency) or
@@ -3261,7 +3261,7 @@ comply with the eligibility conditions set out in Article 6.2.A.2 and 6.2.A.3, i
      person belongs in the sector of activity of the beneficiary and
 
                                                                                                                                                                                      60
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - the cost must correspond exclusively to the remuneration of the person and related
           eligible taxes.
@@ -3325,7 +3325,7 @@ Specific cases (costs for natural persons with direct contract and seconded
 personnel (A.2, A.3)):
 
                                                                                                                                                                                            61
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Persons seconded against payment from a third party located in a different country
 than the beneficiary -- As salary levels are not homogeneous across different countries,
@@ -3365,7 +3365,7 @@ of their remuneration. The other conditions set out in Article 6 have to be fulf
 university's accounts).
 
                                                                                                                                                                                            62
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.A.4 SME owners and natural person beneficiaries
 
@@ -3414,7 +3414,7 @@ salary corresponds exclusively to the management of the SME (and is therefore no
 the action).
 
                                                                                                                                                                                            63
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 1.2 The costs must be declared as unit cost, using the unit cost (daily rate) fixed by the
 authorising decision C(2020)71155 and set out in Annex 2a.
@@ -3462,7 +3462,7 @@ calculate the personnel costs (based on the parameters described above).
       work carried out by themselves under an action or work programme (C(2020)7715).
 
                                                                                                                                                                                            64
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.A.5 Volunteers
 
@@ -3513,7 +3513,7 @@ Denmark, Ireland, Luxembourg, Netherlands, Austria, Sweden,          157
       carried out by volunteers under an action or a work programme (C(2019)2646).
 
                                                                                                                                                                                            65
-EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
                                     Liechtenstein, Norway                 131
                                                                            78
@@ -3537,7 +3537,7 @@ Dominica, Gabon, Grenada, Ivory Coast, Former Yugoslav Republic of
       Peru, Saint Kitts And Nevis, Saint Lucia, Saint Vincent And the
    Grenadines, Sao Tome and Principe, Serbia, Seychelles, Thailand,
 
-         Türkiye, Ukraine, Uruguay, Venezuela, Zambia, Zimbabwe
+         TÃ¼rkiye, Ukraine, Uruguay, Venezuela, Zambia, Zimbabwe
 
  Afghanistan, Azerbaijan, Bahamas, Bolivia, Burkina Faso, Cameroon,
   China, Congo, Costa Rica, Djibouti, Dominican Republic, Ecuador, El
@@ -3553,7 +3553,7 @@ Paraguay, Senegal, South Africa, Surinam, Swaziland, Russia, Trinidad
       Algeria, Armenia, Bangladesh, Belarus, Belize, Benin, Bhutan,
 Botswana, Myanmar, Burundi, Cambodia, Cape Verde, Central African
 
-   Republic, Chad, Congo ­ Democratic Republic of the-, Cuba, Korea
+   Republic, Chad, Congo â€“ Democratic Republic of the-, Cuba, Korea
 (DPR), Egypt, Eritrea, Ethiopia, Equatorial Guinea, Fiji Island, Gambia,
 
        Ghana, Guinea, Guyana, Honduras, India, Indonesia, Kiribati,
@@ -3562,7 +3562,7 @@ Botswana, Myanmar, Burundi, Cambodia, Cape Verde, Central African
      Maldives, Mali, Marshall Islands, Mauritania, Mauritius, Moldova,
     Mongolia, Nauru, Nepal, Nicaragua, Niger, Niue, Pakistan, Palau,
  Philippines, Rwanda, Samoa, Sierra Leone, Solomon, Somalia, South
-  Sudan, Sri Lanka, Sudan, Syria, Tajikistan, Tanzania, Timor-Leste ­
+  Sudan, Sri Lanka, Sudan, Syria, Tajikistan, Tanzania, Timor-Leste â€“
  Democratic Republic of, Togo, Tonga, Tunisia, Turkmenistan, Tuvalu,
 
                          Uganda, Uzbekistan, Vietnam, Yemen
@@ -3595,7 +3595,7 @@ The formula for calculating the volunteer personnel costs is:
       {number of day-equivalents worked on the action}
 
                                                                                                    66
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 The daily rate is fixed in the authorising decision (see above).
 If a use per hour is necessary, you must convert the daily rate as follows: hourly rate = daily
@@ -3610,7 +3610,7 @@ costs, on top of the direct volunteers costs (i.e. calculate the indirect volunt
 in cost category A.5).
 
                                                                                                                                                                                            67
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.A.6 Other personnel costs
 
@@ -3641,7 +3641,7 @@ cost category.
 specific personnel cost category.
 
                                                                                                                                                                                            68
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.A.6 > HE Personnel unit costs
 
@@ -3691,12 +3691,12 @@ The formula for calculating the amount per unit (daily rate) is:
       Europe and Euratom Programmes.
 
                                                                                                                                                                                            69
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
       Amount per unit [daily rate] = {total staff costs of the beneficiary in the last closed full financial
                                                       year8}
                                                       divided by
-                                                      {annual work units in the last closed full financial year²}
+                                                      {annual work units in the last closed full financial yearÂ²}
                                                       divided by
                                                       {215 days}
 
@@ -3742,7 +3742,7 @@ particular:
 8 At the moment of the request for the unit cost (or the request for its update).
 
                                                                                                                                                                                            70
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
           Seconded persons against payment, or A.4 SME owners and natural person
           beneficiaries. Since in HE in-kind contributions are eligible, cost category A.6 may also
@@ -3772,7 +3772,7 @@ calculate the personnel costs (based on the parameters described above)
        Article 6.2.A.1).
 
                                                                                                                                                                                            71
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.A.6 and A.7 > SMP ESS Personnel costs and SMP ESS personnel costs based on deliverables
 
@@ -3816,7 +3816,7 @@ Grant Agreement.
       Eurostat.
 
                                                                                                                                                                                            72
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             For more information concerning the salary grid validation, see SMP ESS Unit cost grid
        validation procedure.
@@ -3865,7 +3865,7 @@ as follows:
       {number of deliverables produced for the action}
 
                                                                                                                                                                                            73
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.A.6 > Customs/Fiscalis personnel costs
 
@@ -3907,7 +3907,7 @@ particular:
       collaboration and training actions under the Customs and Fiscalis programmes.
 
                                                                                                                                                                                            74
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - fulfil the general conditions for unit costs to be eligible (i.e. units used during the
           action duration, necessary, linked to the action, correct calculation, etc; see Article
@@ -3926,7 +3926,7 @@ The daily rate is fixed by the granting authority, based on the salary grids of 
 beneficiary/affiliated entity in Annex 2b (see above).
 
                                                                                                                                                                                            75
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.B Subcontracting costs
 
@@ -3975,7 +3975,7 @@ described in the description of the action (DoA; Annex 1) that are not implement
 beneficiary itself, but by a subcontractor.
 
                                                                                                                                                                                            76
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             Subcontracts are normally wide in scope (implementation of a part of the project, i.e. action
        tasks). If a contract covers only individual equipment or consumables that do not constitute an
@@ -4034,7 +4034,7 @@ lowest price AND no conflict of interest, for instance by showing:
       2004/17/EC (OJ L 94, 28.3.2014, p. 243).
 
                                                                                                                                                                                            77
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - that no suitable offers have been submitted in response to a prior competitive
           selection procedure
@@ -4098,7 +4098,7 @@ other tasks listed in Article 7) -- Can NOT be subcontracted (they can only be d
 under certain circumstances, to an entity with `authorisation to administer' or in the case of
 
                                                                                                                                                                                            78
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 `sole beneficiaries' within the meaning of Article 187(2) of the Financial Regulation
 2018/1046; see Article 7).
@@ -4131,7 +4131,7 @@ lowest price and absence of conflict of interest. The framework contract does no
 have to be concluded before the start of the action.
 
                                                                                                                                                                                            79
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.C Purchase costs
 
@@ -4181,7 +4181,7 @@ particular:
           duration, necessary, linked to the action, etc; see Article 6.1(a))
 
                                                                                                                                                                                            80
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - be based either on the best value for money (considering the quality of the service,
           good or work proposed, i.e. the best price-quality ratio) or on the lowest price
@@ -4241,7 +4241,7 @@ assimilated to an invoice and accepted as eligible purchase costs.
       2004/17/EC (OJ L 94, 28.3.2014, p. 243).
 
                                                                                                                                                                                            81
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Best value for money can be assured if the providers do not make a profit and their access
 costs are calculated according to a well-defined methodology. To this extent, sufficient details
@@ -4259,7 +4259,7 @@ grant to change a specific purchase of service assessed during proposal evaluati
 introduce a new specific purchase of service during the action implementation.
 
                                                                                                                                                                                            82
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.C.1 Travel and subsistence
 
@@ -4316,7 +4316,7 @@ particular:
           action duration, necessary, linked to the action, etc.; see Article 6.1(a)) and
 
                                                                                                                                                                                            83
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - be in line with the beneficiary's usual practices on travel.
 
@@ -4378,7 +4378,7 @@ This budget category covers travels needed for the action, broken down in the fo
 categories:
 
                                                                                                                                                                                            84
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - Travel
      - Accommodation
@@ -4421,9 +4421,9 @@ The formulas for calculating the travel are:
       (C(2021)35) as amended by Commission Decision C(2023)4928 of 26.07.2023.
 
                                                                                                                                                                                            85
-                               EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                               EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
-      - land travel (50 ­ 399km) in 1 Member State: {amount for intra-Member State x number of
+      - land travel (50 â€“ 399km) in 1 Member State: {amount for intra-Member State x number of
             journeys}
 
       - land travel (50-399km) between 2 Member States: {amount for inter-Member State travel x
@@ -4450,13 +4450,13 @@ the location of the meeting.
 If, following the event, the person will travel to a place other than the start point, the amount
 to be declared will be the theoretical cost of returning to the same starting point, unless the
 different destination is necessary for the implementation of the action. In that case, the unit
-cost can be calculated using the longer of the distances (e.g. if travel from Dublin ­ Brussels
-­ Athens is justified for the action, the unit cost to be applied can be calculated on basis of
-the longer flight from Brussels ­ Athens).
+cost can be calculated using the longer of the distances (e.g. if travel from Dublin â€“ Brussels
+â€“ Athens is justified for the action, the unit cost to be applied can be calculated on basis of
+the longer flight from Brussels â€“ Athens).
 
 Where the trip involves 3 journeys and is necessary for the implementation of the action (e.g.
-Madrid ­ Brussels ­ Berlin ­ Madrid), the unit costs can be calculated on the basis of 2
-separate return flights: Madrid ­ Brussels and Berlin ­ Madrid.
+Madrid â€“ Brussels â€“ Berlin â€“ Madrid), the unit costs can be calculated on the basis of 2
+separate return flights: Madrid â€“ Brussels and Berlin â€“ Madrid.
 
 For checking the distance of travel to/from places more than 400km from a primary airport,
 the following are the `primary airports' to be used:
@@ -4484,7 +4484,7 @@ Greece        Athens (ATH)     Thessaloniki (SKG)
 Hungary       Budapest (BUD)
 
                                                                                                            86
-                               EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                               EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Netherlands  Amsterdam (AMS)   Rotterdam (RTM)
 Portugal     Lisbon (LIS)      Porto (OPO)
@@ -4521,7 +4521,7 @@ The formula for calculating the subsistence is:
             {days spent on travel}
 
                                                                                                                                                                                            87
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Subsistence unit costs are for a 24-hour period. The amount of unit costs to be declared
 should be calculated by rounding up or down to the nearest full number of days, except for
@@ -4568,7 +4568,7 @@ during the action duration, in connection with the action as described in Annex 
 underlying travel is necessary for the action's implementation.
 
                                                                                                                                                                                            88
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.C.2 Equipment
 
@@ -4631,7 +4631,7 @@ C.2 Equipment
         [same for more equipment]
 
                                                                                                                                                                                            89
-                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 costs may exceptionally be declared as full capitalised costs, if they fulfil the cost eligibility conditions
 applicable to their respective cost categories.
@@ -4685,7 +4685,7 @@ Costs for renting or leasing equipment, infrastructure or other assets are also 
 the depreciation costs of similar equipment, infrastructure or assets and do not include any financing fees.]
 
                                                                                                                                                                                        90
-                                                                        EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                        EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 [OPTION 2 full cost only (if selected for the call25):
 Purchases of equipment, infrastructure or other assets specifically for the action (or developed as part of
@@ -4740,7 +4740,7 @@ their respective cost categories.
 29 Depreciation option and conditions must be specified in the call.
 
                                                                                                                                                                                        91
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
    `Capitalised costs' means:
         - costs incurred in the purchase or for the development of the equipment, infrastructure or other assets
@@ -4790,7 +4790,7 @@ cost under the action must be a direct cost under the beneficiary's cost account
 1.2 The costs must be declared as actual costs.
 
                                                                                                                                                                                            92
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 1.3 The costs must comply with the eligibility conditions set out in Article 6.2.C.2, in
 particular:
@@ -4854,7 +4854,7 @@ understood across countries.
             beneficiary recorded in its accounts at 31 December a full year of depreciation for the item.
 
                                                                                                                                                                                            93
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 The depreciation costs must be calculated for each reporting period.
 
@@ -4919,7 +4919,7 @@ particular:
            principles).
 
                                                                                                                                                                                            94
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
            The beneficiary has also its own employees involved in the assembling of the other parts of the
            prototype. In that case, the related personnel costs are eligible if they comply with Article
@@ -4985,7 +4985,7 @@ charge the annual depreciation costs that correspond to the part of the equipmen
 the action.They can NOT charge the full price in one single year -- even if their usual
 
                                                                                                                                                                                            95
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 accounting practice is to record the equipment's total purchase costs as an expense in one
 year.
@@ -5033,7 +5033,7 @@ and Article 6.2.C). The costs must be calculated according to the following prin
           of depreciation for three years).
 
                                                                                                                                                                                            96
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.C.3 Other goods, works and services
 
@@ -5086,7 +5086,7 @@ What not? If it is the beneficiary's usual accounting practice to consider some 
 particular:
 
                                                                                                                                                                                            97
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - fulfil the general conditions for actual costs to be eligible (i.e. incurred during the
           action duration, necessary, linked to the action, etc; see Article 6.1(a)) and
@@ -5148,7 +5148,7 @@ etc).
 The following are however NOT eligible (or eligible only within certain limits):
 
                                                                                                                                                                                            98
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
       - royalties for an exclusive licence: are eligible only if it can be shown that the
           exclusivity (and thus the higher royalties) is absolutely necessary for the
@@ -5179,7 +5179,7 @@ eligibility criteria, publication fees are ONLY eligible when publishing in full
 publishing venues (see Annex 5 > Communication, dissemination and visibility).
 
                                                                                                                                                                                            99
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.D Other cost categories
 
@@ -5222,7 +5222,7 @@ Such cost categories exist in several EU programmes:
 actual costs (or any other cost type, e.g. unit cost, flat rate or lump sum).
 
                                                                                                                                                                                          100
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 1.3. The costs must comply with the eligibility conditions set out in each specific cost
 category.
@@ -5230,7 +5230,7 @@ category.
 specific cost category.
 
                                                                                                                                                                                          101
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.D.1 > Financial support to third parties
 
@@ -5279,7 +5279,7 @@ themselves in turn a financial contribution to third parties) grants, prizes or 
        Partnerships).
 
                                                                                                                                                                                          102
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Financial support to third parties may be given to natural persons (e.g. allowance,
 scholarship, fellowship) or legal persons (e.g. non-repayable financial assistance to local
@@ -5342,7 +5342,7 @@ in particular:
                      reimbursement of the costs incurred by the recipients when implementing the
 
                                                                                                                                                                                          103
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
                      supported activities); for the purposes of the EU grant, these remain however
                      actual costs.
@@ -5409,7 +5409,7 @@ These conditions must also already be part of the proposal.
        complemented by specific rules for carrying out the action within the meaning of Article 18.
 
                                                                                                                                                                                          104
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 1.4. Regarding the actual cost calculation, the costs must correspond to the eligible costs
 actually incurred (i.e. the amounts paid by the beneficiary for the cascading grants, prizes or
@@ -5422,7 +5422,7 @@ duration of the action and the Grant Agreement, Annex 1 must provide for specifi
 on cost eligibility and acceptance.
 
                                                                                                                                                                                          105
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.D.2 > Internally invoiced goods and services
 
@@ -5482,7 +5482,7 @@ wind tunnel, one genomic test, one electronic wafer fabricated internally, etc) 
 methodology to determine the cost of the unit.
 
                                                                                                                                                                                          106
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 It is NOT necessary to have a document called `internal invoice' to support these costs, but
 the beneficiary should have a documented methodology how to determine them (such a
@@ -5546,7 +5546,7 @@ accounts, excluding any ineligible costs or costs already included in other budg
                      the same costs, see Article 6.1(a)(i))
 
                                                                                                                                                                                          107
-                                                                      EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                      EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
                   Example: The beneficiary uses internal invoices for water chemistry analyses, based on
                   a unit cost per water sample analysed. The methodology to calculate the unit cost
@@ -5588,67 +5588,67 @@ accounts, excluding any ineligible costs or costs already included in other budg
    Example (costs for use of an animal housing facility):
    Generally eligible as part of the unit cost:
 
-           ­ staff working for the facility (e.g. keepers, veterinarians and other persons directly
+           â€“ staff working for the facility (e.g. keepers, veterinarians and other persons directly
                assigned to run the animal house)
 
-           ­ consumables used for the animal housing (e.g. animal food, bedding)
-           ­ depreciation of cages and other equipment directly used to the housing of the animals
-           ­ generic supplies like electricity or water used in the facility
-           ­ specific maintenance and cleaning of the animal house facility
-           ­ costs of shared infrastructures where the animal housing is located (e.g. central heating,
+           â€“ consumables used for the animal housing (e.g. animal food, bedding)
+           â€“ depreciation of cages and other equipment directly used to the housing of the animals
+           â€“ generic supplies like electricity or water used in the facility
+           â€“ specific maintenance and cleaning of the animal house facility
+           â€“ costs of shared infrastructures where the animal housing is located (e.g. central heating,
 
                air-conditioning system) and their shared maintenance costs, allocated via usual key
                driver
-           ­ shared services with allocation of the costs incurred for the animal house facility via usual
+           â€“ shared services with allocation of the costs incurred for the animal house facility via usual
                key driver (e.g. shared cleaning services of the building where the animal housing is
                located)
-           ­ depreciation costs of shared buildings allocated via usual key driver (e.g. if the animal
+           â€“ depreciation costs of shared buildings allocated via usual key driver (e.g. if the animal
                housing is part of a main building of the beneficiary)
       Generally ineligible as part of the unit cost:
-             ­ bank interests
-             ­ provisions for future expenses
-             ­ cost declared under other cost categories (e.g. personnel cost, equipment depreciation
+             â€“ bank interests
+             â€“ provisions for future expenses
+             â€“ cost declared under other cost categories (e.g. personnel cost, equipment depreciation
 
                  cost) and indirect cost (e.g. facility management costs allocated on the basis of the
 
                                                                                                                                                                                    108
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
                        square meters the shelter occupies, general administrative costs such as those
                        stemming from the HR, legal or accounting departments)
-                   ­ any other ineligible costs (see Article 6.3)
+                   â€“ any other ineligible costs (see Article 6.3)
 
            Example (costs for use of a wind tunnel facility):
            Generally eligible as part of the unit cost:
 
-                 ­ staff working for the facility (e.g. technicians, engineers and other persons directly
+                 â€“ staff working for the facility (e.g. technicians, engineers and other persons directly
                      assigned to the functioning of the wind tunnel)
 
-                 ­ depreciation of the equipment, including specific software and hardware necessary for the
+                 â€“ depreciation of the equipment, including specific software and hardware necessary for the
                      functioning of the wind tunnel
 
-                 ­ generic supplies like electricity used for the wind tunnel
-                 ­ insurance of the wind tunnel (or the premises in which it is located)
-                 ­ specific maintenance and cleaning of the wind tunnel equipment (e.g. air cooling system)
-                 ­ calibration/metrology tests of the wind tunnel
-                 ­ costs of shared infrastructures where the wind tunnel is located, allocated via usual key
+                 â€“ generic supplies like electricity used for the wind tunnel
+                 â€“ insurance of the wind tunnel (or the premises in which it is located)
+                 â€“ specific maintenance and cleaning of the wind tunnel equipment (e.g. air cooling system)
+                 â€“ calibration/metrology tests of the wind tunnel
+                 â€“ costs of shared infrastructures where the wind tunnel is located, allocated via usual key
 
                      driver (e.g. central heating, air-conditioning system) and their related shared
                      maintenance costs
 
-               ­ depreciation costs of shared buildings allocated via usual key driver (e.g. if the building
+               â€“ depreciation costs of shared buildings allocated via usual key driver (e.g. if the building
 
                      where the wind tunnel is located is part of a main building of the beneficiary)
              Generally ineligible as part of the unit cost:
 
-                 ­ bank interests
-                 ­ provisions for future expenses
-                 ­ cost declared under other cost categories (e.g. personnel cost, equipment depreciation
+                 â€“ bank interests
+                 â€“ provisions for future expenses
+                 â€“ cost declared under other cost categories (e.g. personnel cost, equipment depreciation
 
                      cost) and indirect cost (e.g. power supply costs allocated to a clean room on the basis of
                      the square meters it occupies, general administrative costs such as those stemming from
                      the HR, legal or accounting departments)
-                 ­ any other ineligible costs (see Article 6.3)
+                 â€“ any other ineligible costs (see Article 6.3)
 
 Specific cases (costs of internally invoiced goods and services (D.X)):
 
@@ -5671,7 +5671,7 @@ third party for the co-owned resource do not need to be removed if:
           resource, exclude ineligible costs, etc).
 
                                                                                                                                                                                          109
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.D.3 and D.4 > HE Access to research infrastructure costs
 
@@ -5724,7 +5724,7 @@ The budget category covers direct and indirect access costs for providing transn
 to research infrastructure (i.e. the installation's operating costs and costs related to logistical,
 
                                                                                                                                                                                           110
-                       EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                       EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 technological and scientific support for users, including ad-hoc user training and the
 preparatory and closing activities needed to use the installation).
@@ -5778,7 +5778,7 @@ The formula for calculating the amount per unit (unit of access rate) is:
       access in Research Infrastructure actions.
 
                                                                                                                                                                                          111
-                                                                 EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                 EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
              {total virtual access costs to the installation (over the last year)
 
@@ -5859,7 +5859,7 @@ The averages must be based on:
  Example (amount per unit):
 
                                                                                                                                                                               112
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             Assuming that a telescope provided 6 100 hours of access in year N-1 and 5 900 hours of
             access in year N-2 and that the total access costs (for the provision of these total quantities of
@@ -5907,7 +5907,7 @@ The unit of access rate is fixed by the granting authority, based on the rates p
 beneficiaries in Annex 2b (see above).
 
                                                                                                                                                                                          113
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.D.5 > HE PCP/PPI procurement costs
 
@@ -5963,7 +5963,7 @@ D.5 HE PCP/PPI procurement costs
 with PCP/PPI ToA).
 
                                                                                                                                                                                          114
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             This cost category is used ONLY for calls that run as PCP/PPI type of action (i.e. where also
        the Annex 5 > HE PCP and PPI procurements provisions apply).
@@ -6025,7 +6025,7 @@ categories, even when they involve the procurement of (non PCP/PPI) goods or ser
        charged under cost category B.
 
                                                                                                                                                                                          115
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
        Purchase costs: For travel tickets, consumables and equipment that needs to be bought by the
        buyers group to test innovative solutions of the providers that win the PCP/PPI contracts must be
@@ -6074,7 +6074,7 @@ award notices for the PCP/PPI call for tenders.
        date when you submitted the notice to the OJEU Publication Office.
 
                                                                                                                                                                                          116
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             Additional transparency requirements (including timing and exceptions) are set out in Annex 5
        > PCP and PPI procurements and General Annex H of the HE Work Programme.
@@ -6103,7 +6103,7 @@ price invoiced for the PCP/PPI procurement(s).
 15 See Article 14 of Directive 2014/24, Article 32 of Directive 2014/25 and Article 13(f)(j) of Directive 2009/81.
 
                                                                                                                                                                                          117
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.D.7 and D.8 > HE ERC additional funding
 
@@ -6157,7 +6157,7 @@ particular:
           was awarded.
 
                                                                                                                                                                                          118
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 1.4. Regarding the calculation, the costs must correspond to the eligible costs actually
 incurred (i.e. the amount paid by the beneficiary) and must be calculated according to the
@@ -6224,7 +6224,7 @@ contact the granting authority before deciding on any change.
          Examples (change that would not be accepted):
 
                                                                                                                                                                                          119
-                                                                  EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                  EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 1. The additional funding was awarded to finance a scientific expedition to Antarctica. After
 successfully executing the expedition, the PI proposes to use remaining additional funding to
@@ -6235,7 +6235,7 @@ funding to recruit new team members in order to explore and develop alternative 
 research. This change would not be accepted.
 
                                                                                                                                                                                120
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.D.2 and D.3 > AMIF EMN ad hoc queries
 
@@ -6287,7 +6287,7 @@ The formula for calculating the amount per unit (rate per query) is:
 16 Decision of 21 May 2021 authorising the use of unit costs under the European Migration Network for 2021-2027.
 
                                                                                                                                                                                          121
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
                               multiplied by
                               total number of hours spent on ad hoc queries (over past two years))}
@@ -6345,7 +6345,7 @@ The rate per query is fixed by the granting authority, based on the rate propose
 beneficiary/affiliated entity in Annex 2b (see above).
 
                                                                                                                                                                                          122
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 2. AMIF EMN translation of ad hoc queries (D.3): Types of costs -- Form --
    Eligibility conditions -- Calculation
@@ -6396,7 +6396,7 @@ by the beneficiary/affiliated entity in Annex 2b (see above).
 17 Decision of 21 May 2021 authorising the use of unit costs under the European Migration Network for 2021-2027.
 
                                                                                                                                                                                          123
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.E Indirect costs
 
@@ -6453,7 +6453,7 @@ For Horizon Europe, all specific cost categories except D.7 ERC additional costs
 (i.e. do NOT count for the flat-rate).
 
                                                                                                                                                                                          124
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
          Example:
          A public university is a beneficiary under a Grant Agreement and has incurred the following costs:
@@ -6518,7 +6518,7 @@ To demonstrate cost separation, the following conditions must be fulfilled:
 Beneficiaries that cannot fulfil these conditions must either:
 
                                                                                                                                                                                           125
-                                                                      EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                      EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 - keep the operating grant, but sign the action grant without indirect costs or request
      no indirect costs at reporting stage (i.e. lower the pre-filled amount in the indirect cost
@@ -6532,7 +6532,7 @@ Best practice: In case of overlapping EU action and operating grants, contact th
 authority for advice.
 
                                                                                                                                                                                    126
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.2.F Contributions
 
@@ -6579,7 +6579,7 @@ the ex-ante calculation of the amount). This means that there is no need to appl
 funding rate to the amount claimed by the recipient in a request for payment.
 
                                                                                                                                                                                          127
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Currently no EU programme uses simplified contributions inside their actual cost grants (i.e.
 all budget categories are calculated with a funding rate).
@@ -6587,7 +6587,7 @@ By contrast, full lump sum or unit grants (e.g. in HE, DEP, CEF, INNOVFUND, JTM,
 usually contribution-based (meaning no funding rate needed in the budget table in Annex 2).
 
                                                                                                                                                                                          128
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 6.3 Ineligible costs/contributions
 
@@ -6656,7 +6656,7 @@ General > Article 6.3 Ineligible costs/contributions
    If a beneficiary declares costs or contributions that are ineligible, they will be rejected (see Article 27).
 
                                                                                                                                                                                          129
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
   This may also lead to other measures described in Chapter 5.
 
@@ -6715,7 +6715,7 @@ What? Costs and contributions are ineligible, if one of the following applies:
            - excessive or reckless expenditure
 
                                                                                                                                                                                          130
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
                    `Excessive' means paying significantly more for products, services or personnel
                    than the prevailing market rates or the usual practices of the beneficiary (and
@@ -6777,7 +6777,7 @@ What? Costs and contributions are ineligible, if one of the following applies:
       11.12.2006, p. 1).
 
                                                                                                                                                                                          131
-                                                           EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                           EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      Thus, the cost and revenue accounts should exclude deductible and refundable
      VAT; such VAT should be recorded in separate payable or receivable accounts,
@@ -6843,7 +6843,7 @@ What? Costs and contributions are ineligible, if one of the following applies:
      representatives of EU institutions, bodies or agencies
 
                                                                                                                                                                         132
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
            - for restricted calls: costs or contributions for activities that do not take place in
 
@@ -6909,7 +6909,7 @@ normally not possible to combine RRF funding with other EU funding for the same 
 activities (and costs). If the same project should nonetheless receive funding from an EU
 
                                                                                                                                                                                          133
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 programme and the RRF, the project must be designed as separate actions, clearly
 delineated and separated for each part (without overlaps of activities (and costs)).
@@ -6926,7 +6926,7 @@ by the operating grant). For detailed conditions, see Article 6.2.E.
        (CEN, CENELEC, ETSI).
 
                                                                                                                                                                                           134
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 CHAPTER 4 GRANT IMPLEMENTATION
 
@@ -6980,7 +6980,7 @@ ARTICLE 7 -- BENEFICIARIES
                          particular:
 
                                                                                                                                                                                          135
-                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
                       - submit the pre-financing guarantees to the granting authority (if any)
                       - request and review any documents or information required and verify their quality
@@ -7035,7 +7035,7 @@ their consortium agreement, covering for instance:
       Union equivalent to those offered by legal persons."
 
                                                                                                                                                                                       136
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
         - the areas where close collaboration/synchronisation is needed (e.g. on management of outputs,
              common approaches towards standardisation, links with regulatory and policy activities, common
@@ -7093,7 +7093,7 @@ however, depending on the programme and Grant Agreement, be certain situations w
 beneficiaries may be held responsible for their partners (financial liability):
 
                                                                                                                                                                                          137
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - for programmes without MIM (all programmes except HE): the financial liability is as
           follows:
@@ -7163,7 +7163,7 @@ The general division of roles and responsibilities within the consortium is as f
           successful implementation of the grant (i.e. contribute to the proper implementation
 
                                                                                                                                                                                          138
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
           of the action, comply with their own obligations under the Grant Agreement and
           support the coordinator in his obligations).
@@ -7230,7 +7230,7 @@ entity including other beneficiaries, affiliated entities, subcontractors, or as
 They can only be delegated, under certain circumstances, to entities with `authorisation to
 
                                                                                                                                                                                          139
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 administer' or in the case of `sole beneficiaries' within the meaning of Article 187(2) of the
 Financial Regulation 2018/1046 (see below).
@@ -7291,7 +7291,7 @@ eligibility conditions set out in Article 6.
       Research Infrastructure Consortium (OJ L 206, 08.08.2009, p.1).
 
                                                                                                                                                                                           140
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 The participants should (mandatory for multi-beneficiary grants, if required in the Data
 Sheet) conclude a consortium agreement to ensure a smooth and successful action
@@ -7353,7 +7353,7 @@ as on the internal organisation and decision processes of the linked actions. If
 useful, it can also foresee common boards and advisory structures. These will complement
 
                                                                                                                                                                                          141
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 the governance of each of the linked actions; they can NOT replace the consortium and other
 project governance mechanisms that are required for the EU action (if applicable).
@@ -7364,7 +7364,7 @@ project governance mechanisms that are required for the EU action (if applicable
   granting authority.
 
                                                                                                                                                                                          142
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 8 -- Affiliated entities
 
@@ -7420,7 +7420,7 @@ deliverables, etc).
      Characteristics of implementation by affiliated entities:
 
                                                                                                                                                                                          143
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
           They do not sign the Grant Agreement (and are therefore not beneficiaries).
 
@@ -7487,7 +7487,7 @@ companies or subsidiaries and vice-versa, but also the case of affiliates betwee
        such under the applicable national law. The beneficiary must provide to the granting authority, a
 
                                                                                                                                                                                          144
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
        copy of the resolution, law, decree, decision, attesting the relationship between the beneficiary and
        the affiliated entity(ies), or a copy of the document establishing the joint research unit, or any
@@ -7552,7 +7552,7 @@ original to the beneficiary (by registered post with proof of delivery), who mus
 a scanned PDF copy) in the system.
 
                                                                                                                                                                                          145
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 The liability is for any amount owned by the beneficiary under the Grant Agreement, and up
 to the affiliated entity's maximum EU contribution in Annex 2.
@@ -7583,7 +7583,7 @@ Best practice: It is recommended to describe in the DoA Annex 1 the relation bet
 beneficiary and the foundation/spin-off and its impact on the Grant Agreement.
 
                                                                                                                                                                                           146
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 9 -- Other participants
 
@@ -7643,7 +7643,7 @@ Associated partners do NOT need to have a (capital or legal) link to any benefic
 may have one).
 
                                                                                                                                                                                          147
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Since they do not receive EU funding, associated partners do NOT have to comply with the
 eligibility conditions (but they may)).
@@ -7679,7 +7679,7 @@ granting authority, the European Court of Auditors (ECA), the European Anti-Frau
 associated partners, particular concerning the action implementation.
 
                                                                                                                                                                                          148
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 9.2 Third parties giving in-kind contributions
 
@@ -7722,7 +7722,7 @@ counted towards the project budget (not eligible costs).
       3. A graphic company providing for free the design of booklets.
 
                                                                                                                                                                                          149
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             In-kind contributions refers only to the case where a third party makes available some of its
        resources to a beneficiary for free (i.e. without any payment; new for 2021-2027). In this case,
@@ -7767,7 +7767,7 @@ beneficiaries bear however the risk that the granting authority might not approv
 contribution and reject the costs at interim or final payment-stage later on.
 
                                                                                                                                                                                          150
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 9.3 Subcontractors
 
@@ -7825,7 +7825,7 @@ mentions them and defines their role (rights and obligations).
             photography and analysis.
 
                                                                                                                                                                                          151
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 The action tasks to be subcontracted and the estimated costs (not necessarily the
 subcontractor, especially if not known yet) must be identified and justified in Annex 1 (Article
@@ -7885,7 +7885,7 @@ granting authority might not approve the new subcontracting of the task(s) and r
 costs at interim or final payment-stage later on.
 
                                                                                                                                                                                          152
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 9.4 Recipients of financial support to third parties
 
@@ -7930,7 +7930,7 @@ relevant/applicable based on the nature of the action:
           Record-keeping (see Article 20).
 
                                                                                                                                                                                          153
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 It is the beneficiaries' responsibility to ensure that these obligations are accepted by the
 recipients (e.g. via cascading call conditions or contractual arrangements, scholarship
@@ -7942,7 +7942,7 @@ recipients, and in particular to audit the payments received. If access is denie
 recipient, the costs will be rejected.
 
                                                                                                                                                                                          154
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 10 -- Participants with special status
 
@@ -8005,7 +8005,7 @@ undertake to comply with all their obligations under the Grant Agreement and com
           Fraud Office (OLAF))
 
                                                                                                                                                                                          155
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Moreover, since non-EU participants are regularly located outside the jurisdiction of the EU
 courts (General Court, Court of Justice), disputes will be settled by the courts of Brussels,
@@ -8023,7 +8023,7 @@ If an international organisation is pillar-assessed, the provisions of Article 1
 addition.
 
                                                                                                                                                                                          156
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 10.2 International Organisations
 
@@ -8085,14 +8085,14 @@ Thus, for instance,:
      - dispute settlement is normally not brought before national or EU courts but referred to
 
                                                                                                                                                                                          157
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
           the Permanent Court of Arbitration (see Article 43.2).
 Additional specific rules apply moreover if the international organisation is also pillar-
 assessed (see Article 10.3).
 
                                                                                                                                                                                          158
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 10.3 Pillar-assessed participants
 
@@ -8164,7 +8164,7 @@ General > Article 10.3 Pillar-assessed participants
                   are responsible.
 
                                                                                                                                                                                          159
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
    Participants whose pillar assessment covers procurement and granting procedures may also do purchases,
    subcontracting and financial support to third parties (Article 6.2) in accordance with their internal rules and
@@ -8214,7 +8214,7 @@ participants, but simply participants (e.g. beneficiary, affiliated entity, asso
 that are also `pillar-assessed'.
 
                                                                                                                                                                                          160
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             Article 10.3 applies only to entities with a positive pillar-assessment. Entities with ongoing
        pillar-assessment procedures must apply the standard rules under the Grant Agreement until
@@ -8281,7 +8281,7 @@ also for the grant (if it would like to rely on its own systems, rules and proce
        from EU funds on the entity's website, the pillar-assessed entity will have to follow this measure
 
                                                                                                                                                                                          161
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
        also for the financial support to third parties given under the Grant Agreement, if it intends to rely
        on its own systems, rules and procedures.
@@ -8346,7 +8346,7 @@ between the European Commission and the pillar-assessed entity, the grant-releva
 provisions in the financial framework partnership agreement may be applied, provided they
 
                                                                                                                                                                                          162
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 do not fall under the list of provisions that would breach the principle of equal treatment or
 call into question the decision awarding the grant , e.g. regarding audits.
@@ -8359,7 +8359,7 @@ call into question the decision awarding the grant , e.g. regarding audits.
        costs.
 
                                                                                                                                                                                          163
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 SECTION 2 RULES FOR CARRYING OUT THE ACTION
 
@@ -8416,7 +8416,7 @@ data protection, confidentiality; see also Annex 5).
          conduct of the survey as described in the action and ensure submission of the deliverable within
 
                                                                                                                                                                                          164
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
          the time limits of the action under the terms of the grant, you also have to comply with the rules
          on subcontracting, any applicable data protection rules etc. Otherwise, the granting authority
@@ -8484,7 +8484,7 @@ Grant Agreement (see also specific case above). Any potential security issues sh
 immediately be notified to the granting authority.
 
                                                                                                                                                                                          165
-                                                                     EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                     EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Example: According to national rules a personnel security clearance (PSC) may be required for
 accessing information even below CONFIDENTIEL UE/EU CONFIDENTIAL level. If this prevents the
@@ -8494,7 +8494,7 @@ authority will take the necessary measures (e.g. rejection of cost due to lack o
 documents).
 
                                                                                                                                                                                  166
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 12 -- Conflict of interests
 
@@ -8552,7 +8552,7 @@ terms of:
           offering best value for money or lowest price.
 
                                                                                                                                                                                          167
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Conflicts of interests must be avoided irrespective of whether they actually affect quality or
 cost, or whether the persons involved actually gain any benefit (or not).
@@ -8616,14 +8616,14 @@ authority so that steps can be agreed to resolve the situation and avoid cost re
 reduction of the grant.
 
                                                                                                                                                                                          168
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 This may result in the requirement by the granting authority to put in place certain
 measures, in particular for persons with a perceivable risk of conflict of interest to withdraw
 from any decision-making that could affect their direct or indirect interest.
 
                                                                                                                                                                                          169
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 13 -- Confidentiality and security
 
@@ -8667,7 +8667,7 @@ ARTICLE 13 -- CONFIDENTIALITY AND SECURITY
    Such breaches may also lead to other measures described in Chapter 5.
 
                                                                                                                                                                                          170
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 1. Sensitive information -- Confidentiality
 
@@ -8717,7 +8717,7 @@ These are in particular:
       industrial security with regard to classified grants (OJ L 58, 19.2.2021, p. 55).
 
                                                                                                                                                                                          171
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
              Security of information agreements concluded by the EU with third countries or international
        organisations may also be indirectly relevant in certain ways (for instance, may be a pre-
@@ -8737,7 +8737,7 @@ Depending on the programme, additional rules may be set out in Annex 5 (e.g. HE,
 CEF, EMFAF, AMIF/ISF/BMVI, UCPM, EDF).
 
                                                                                                                                                                                          172
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 14 -- Ethics and values
 
@@ -8783,7 +8783,7 @@ Activities exposed to ethics risks usually run an ethics review as part of their
 procedures (HE, DEP and EDF). Other programmes may perform manual checks.
 
                                                                                                                                                                                           173
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             For more guidance, see How to complete your ethics self-assessment (can be used for all
     programmes and especially for HE, DEP and EDF).
@@ -8836,7 +8836,7 @@ Depending on the programme, additional rules may be set out in Annex 5 (e.g. HE,
 EMFAF, AMIF/ISF/BMVI, EDF, EU4H, Euratom).
 
                                                                                                                                                                                          174
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 15 -- Data protection
 
@@ -8886,7 +8886,7 @@ subjects (e.g. processing of data relating to health), the European Data Protect
 23 Available at http://ec.europa.eu/dpo-register/search.htm.
 
                                                                                                                                                                                          175
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 2. Right to access and correct personal data
 
@@ -8905,7 +8905,7 @@ Best practice: Please contact first contact the data controller (see above) to c
 or solve problems regarding your data.
 
                                                                                                                                                                                          176
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 15.2 Data processing by the beneficiaries
 
@@ -8953,7 +8953,7 @@ national law on data protection (in particular, with the General Data Protection
       repealing Directive 95/46/EC (OJ L 119, 4.5.2016, p. 1).
 
                                                                                                                                                                                          177
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             The data protection obligations (e.g. to ensure that personal data is processed lawfully, fairly
        and in a transparent manner) are a contractual obligation under the Grant Agreement and apply
@@ -9019,7 +9019,7 @@ either manually or by automatic means. This includes:
        names
 
                                                                                                                                                                                          178
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Personal data must be processed according to certain principles and conditions that aim to
 ensure both data quality and confidentiality25.
@@ -9055,10 +9055,10 @@ regulatory framework of the international organisation.
 Pillar-assessed participants -- Entities that are pillar-assessed may rely on their own
 positively assessed systems, rules and procedures for data protection (see Articles 10.3).
 
-25 See Articles 5­11 GDPR Regulation 2016/679.
+25 See Articles 5â€“11 GDPR Regulation 2016/679.
 
                                                                                                                                                                                          179
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 16 -- IPR -- Background and results -- Access rights and rights of use
 
@@ -9113,7 +9113,7 @@ ARTICLE 16 -- INTELLECTUAL PROPERTY RIGHTS (IPR) -- BACKGROUND AND
         (f) archiving, in line with applicable document-management rules
 
                                                                                                                                                                                          180
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
         (g) the right to authorise third parties to act on its behalf or sub-license to third parties the modes of use
              set out in Points (b), (c), (d) and (f), if needed for the information, communication and publicity
@@ -9129,7 +9129,7 @@ ARTICLE 16 -- INTELLECTUAL PROPERTY RIGHTS (IPR) -- BACKGROUND AND
    authorisations from the rights holders concerned).
    Where applicable, the granting authority will insert the following information:
 
-           "© ­ [year] ­ [name of the copyright owner]. All rights reserved. Licensed to the [name of granting authority] under conditions."
+           "Â© â€“ [year] â€“ [name of the copyright owner]. All rights reserved. Licensed to the [name of granting authority] under conditions."
 
    16.4 Specific rules on IPR, results and background
    Specific rules regarding intellectual property rights, results and background (if any) are set out in Annex 5.
@@ -9161,7 +9161,7 @@ Organisation26), it suffices that the application was filed before the grant is 
       Available at http://www.wipo.int/treaties/en/convention/trtdocs_wo029.html.
 
                                                                                                                                                                                           181
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 If access to background is subject to restrictions due to the rights of third parties, the
 beneficiary should inform the other beneficiaries -- before signing the grant -- to ensure that
@@ -9229,7 +9229,7 @@ If the granting authority needs to edit or redraft the material, it will be care
 any content.
 
                                                                                                                                                                                          182
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 4. Specific rules in Annex 5
 
@@ -9237,7 +9237,7 @@ Depending on the programme, additional (or different) rules may be set out in An
 programmes).
 
                                                                                                                                                                                          183
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 General > Article 17 -- Communication and visibility
 
 ARTICLE 17 -- COMMUNICATION, DISSEMINATION AND VISIBILITY
@@ -9268,7 +9268,7 @@ ARTICLE 17 -- COMMUNICATION, DISSEMINATION AND VISIBILITY
    any other means.
 
                                                                                                                                                                                          184
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
    17.3 Quality of information -- Disclaimer
    Any communication or dissemination activity related to the action must use factually accurate information.
@@ -9326,7 +9326,7 @@ perspective sought, e.g. by addressing aspects such as:
           - contribution to competitiveness and to solving societal challenges
 
                                                                                                                                                                                          185
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
           - impact on everyday lives (e.g. creation of jobs, development of new technologies,
                 better quality products, more convenience, improved life-style, etc)
@@ -9362,7 +9362,7 @@ wrong information.
 Depending on the programme, additional (or different) rules may be set out in Annex 5.
 
                                                                                                                                                                                          186
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 General > Article 18 -- Specific rules for carrying out action
 
 ARTICLE 18 -- SPECIFIC RULES FOR CARRYING OUT THE ACTION
@@ -9387,7 +9387,7 @@ essential part of the obligations that must be complied with, in order to proper
 the action.
 
                                                                                                                                                                                          187
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 SECTION 3 GRANT ADMINISTRATION
 
@@ -9447,7 +9447,7 @@ Unless the Grant Agreement specifies direct communication with the other benefic
 see Articles 7, 21, 25, 26, 39), the granting authority will (usually) contact the coordinator to
 
                                                                                                                                                                                          188
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 provide the information requested. All beneficiaries have to keep their contact information
 updated in the Portal also after the end of the action, see Article 19.2.
@@ -9459,7 +9459,7 @@ All information exchanges should in principle take place through the the Portal,
 granting authority explicitly instructs or authorises otherwise (see Article 36).
 
                                                                                                                                                                                          189
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 General > Article 19.2 Participant Register update
 
 19.2 Participant Register data updates
@@ -9489,7 +9489,7 @@ More details on participant registration are explained in the Online Manual > Pa
 Register.
 
                                                                                                                                                                                          190
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 19.3 Information about events and circumstances which impact the action
 
@@ -9545,7 +9545,7 @@ Best practice: It is recommended that these type of communications are done in w
 only orally).
 
                                                                                                                                                                                          191
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             Register update -- In many cases, the change may also require an update of the Participant
   Register. Consult your LEAR and ask them to make the update.
@@ -9603,7 +9603,7 @@ Best practice: In case of doubt, the beneficiary should inform the granting auth
 coordinator) for clarification.
 
                                                                                                                                                                                          192
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 20 -- Record-keeping
 
@@ -9659,7 +9659,7 @@ ARTICLE 20 -- RECORD-KEEPING
    and other supporting documentation until the end of these procedures.
 
                                                                                                                                                                                          193
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
    The beneficiaries must keep the original documents. Digital and digitalised documents are considered
    originals if they are authorised by the applicable national law. The granting authority may accept non-
@@ -9706,7 +9706,7 @@ procedures end.
 27 International Standard on Auditing ISA 500 `Audit Evidence'.
 
                                                                                                                                                                                          194
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 2. Original documents
 
@@ -9771,7 +9771,7 @@ financing not linked to cost, keeping of financial records on the actual cost in
 the action is NOT required.
 
                                                                                                                                                                                          195
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             While the EU Grant Agreement does not require to keep financial records on the actual cost
        incurred, this does NOT release the beneficiary from record-keeping rules under applicable
@@ -9835,7 +9835,7 @@ documents to:
             claimed under category C.1 Travel and subsistence).
 
                                                                                                                                                                                          196
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             2. For internally invoiced goods and services (HE, DEP, EDF): evidence that shows that there is
             no profit/margin/mark-up included in the internally invoiced goods and services (e.g. different
@@ -9903,7 +9903,7 @@ into day-equivalents to calculate the personnel costs for the grant (see Article
 To convert hours into day-equivalents:
 
                                                                                                                                                                                          197
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             {number of hours worked by the person on the action during the reporting period
 
@@ -9969,7 +9969,7 @@ You have three options to determine the number of hours of a day equivalent:
           value of a day-equivalent as follows:
 
                                                                                                                                                                                          198
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
                         {(the higher between the standard number of annual productive hours of a full-time
                         employee and 90 % of the standard annual workable hours of a full-time employee)
@@ -9994,7 +9994,7 @@ granting authority may ask the coordinator or responsible beneficiary to provide
 necessary documents.
 
                                                                                                                                                                                          199
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 21 -- Reporting
 
@@ -10042,7 +10042,7 @@ schedule set out for them. Both the schedule and templates to be used (if any) a
 through the Deliverables screen.
 
                                                                                                                                                                                          200
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 21.2 Periodic reporting
 
@@ -10095,7 +10095,7 @@ implementation of the action. This is the periodic reporting.
        1; see Article 21.1)
 
                                                                                                                                                                                          201
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 How & When? The reports for payment must be submitted through the Portal Periodic
 Reporting tool after the end of each reporting period (including the final one; for the
@@ -10156,7 +10156,7 @@ For interim or final payments, each beneficiary/affiliated entity must fill out 
 financial statement (individually), and then signed and formally submitted to the coordinator
 
                                                                                                                                                                                          202
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 (for beneficiaries, directly in the Portal; for affiliated entities, through their beneficiary). This
 includes the coordinator, who must also submit the individual financial statement for itself.
@@ -10193,7 +10193,7 @@ submitted. For example, the beneficiary can create a PDF export from the system 
 it to the affiliated entity for confirmation.
 
                                                                                                                                                                                          203
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 21.3 Currency for financial statements and conversion into euros
 
@@ -10248,7 +10248,7 @@ The rules on conversion (of costs incurred in other currencies into euros) are a
                                 ECB website.
 
                                                                                                                                                                                          204
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
                                 How to calculate the rate on the ECB website:
                                       Step 1 -- Go to the ECB website.
@@ -10292,7 +10292,7 @@ For eligible costs related to drafting and submitting the final reports incurred
 duration, the exchange rate to be used is the one for the last reporting period.
 
                                                                                                                                                                                          205
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 General > Article 21.4 Reporting language
 
 21.4 Reporting language
@@ -10312,7 +10312,7 @@ end of the Grant Agreement, next to the signatures of the parties), unless the g
 authority agreed differently.
 
                                                                                                                                                                                          206
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 22 -- Payments and recoveries -- Calculation of amounts due
 
@@ -10371,7 +10371,7 @@ If there are issues with the payment request or with the costs declared which ma
 impossible to continue with the payment, the granting authority will suspend the deadline
 
                                                                                                                                                                                           207
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 (see Article 29). The granting authority can also, in specific circumstances, suspend
 payments (see Article 30).
@@ -10398,7 +10398,7 @@ the coordinator, unless:
     - if the participation of one or more beneficiary is terminated (see Article 22.3.2).
 
                                                                                                                                                                                          208
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 22.2 Recoveries
 
@@ -10457,7 +10457,7 @@ The financial liability for recoveries depends on the programme:
                      if the coordinator does not pay (irrespective of the reason), the granting
 
                                                                                                                                                                                          209
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
                      authority will enforce recovery (through offsetting, drawing on the pre-
                      financing guarantee, joint and several liability of other beneficiaries or affiliated
@@ -10526,7 +10526,7 @@ recover the undue amounts from the beneficiary that owes the money (including un
 amounts paid for costs declared by its affiliated entities, if any).
 
                                                                                                                                                                                          210
-                          EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                          EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 In case of recovery, each beneficiary's financial responsibility is normally limited to its own
 debt (which includes undue amounts paid for costs declared by its affiliated entities, if any).
@@ -10571,7 +10571,7 @@ declaration and then complete the contradictory procedure with the beneficiary (
 needed, adjust or cancel the provisional declaration).
 
                                                                                                      211
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 22.3 Amounts due
 
@@ -10626,7 +10626,7 @@ financial support to third parties (FSTP)) for the implementation of the action 
 used for other commitments anymore.
 
                                                                                                                                                                                           212
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 The additional pre-financing payment will be reduced if -- according to the statement on use
 of the previous pre-financing payment -- less than 70% of the previous pre-financing was
@@ -10638,7 +10638,7 @@ actually used.
        and one additional pre-financing of EUR 50 000. The consortium reports in the statement of the
        use of previous pre-financing payment that only EUR 65 000 have been used so far. The
        additional pre-financing payment will be:
-       {50 000 ­ ((100 000 x 0.7) ­ 65 000)} = 45 000
+       {50 000 â€“ ((100 000 x 0.7) â€“ 65 000)} = 45 000
 
 Pre-financing amount:
 The amount of the initial and additional pre-financings (if any) are fixed by the granting
@@ -10658,14 +10658,14 @@ automatically deducted from the initial pre-financing payment and transferred to
 
 Financial support to third parties (FSTP)-- Where an action includes financial support to
 third parties (e.g. in the form of grants), the commitments entered into by the beneficiaries
-vis-à-vis their third parties receiving financial support can be included in the `additional pre-
+vis-Ã -vis their third parties receiving financial support can be included in the `additional pre-
 financing report' for the purpose of calculating the 70% usage threshold, even if no payments
 have been made -- provided it is the usual accounting practice of the beneficiaries to
 consider the corresponding amounts as committed/used and thus no longer available for
 other purposes.
 
                                                                                                                                                                                          213
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 22.3.2 Beneficiary termination
 
@@ -10716,7 +10716,7 @@ General > Article 22.3.2 Beneficiary termination
    The amounts will later on also be taken into account for the next interim or final payment.
 
                                                                                                                                                                                          214
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 1. Amount due at beneficiary termination -- Recoveries?
 
@@ -10776,7 +10776,7 @@ Calculation of the amount due at beneficiary termination:
                       lump sum contributions and financing not linked to costs.
 
                                                                                                                                                                                          215
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
                                     If the coordinator fails to submit the termination report (within the 60
                           days of the date on which termination takes effect), costs and contribution that were
@@ -10819,11 +10819,11 @@ Accepted EU contribution: Beneficiary A goes bankrupt in the middle of the actio
 at month 18 (of 36), just before the end of RP1.
 Costs declared by beneficiary A in the termination report = EUR 62 500.
 Costs rejected for beneficiary A following audit = EUR 12 500.
-Accepted costs beneficiary A: EUR 62 500 ­ EUR 12 500 = EUR 50 000.
+Accepted costs beneficiary A: EUR 62 500 â€“ EUR 12 500 = EUR 50 000.
 Application of funding rate: EUR 50 000 (total accepted EU contribution).
 Beneficiary balance: Payments received by beneficiary A (according to the report on the distribution
 of payments): EUR 60 000.
-Beneficiary A balance = EUR 50 000 (accepted EU contribution) ­ EUR 60 000 (payments received)
+Beneficiary A balance = EUR 50 000 (accepted EU contribution) â€“ EUR 60 000 (payments received)
 = EUR -10 000 (excess payments of EUR 10 000).
 Recovery: Amount to be recovered from beneficiary A: EUR 10 000 (negative balance of EUR 10 000
 must be returned to the consortium).
@@ -10839,7 +10839,7 @@ is paid back to the consortium (who will need the missing float to successfully 
 project). The procedure depends on the type of programme (with or without MIM):
 
                                                                                                                                                                                           216
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 For programmes without MIM (all programmes except HE), the granting authority will
 inform the beneficiary concerned about the amount that needs to be returned to the
@@ -10853,7 +10853,7 @@ the granting authority may call on the MIM to intervene and then recover the amo
 MIM (if needed by enforcing the recovery, using the mechanisms set out in Article 22.4).
 
                                                                                                                                                                                          217
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 22.3.3 Interim payments
 
@@ -10904,7 +10904,7 @@ interim) payments already made.
        review, audit or investigation finds out that they were not eligible.
 
                                                                                                                                                                                          218
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Calculation of interim payments:
 
@@ -10963,14 +10963,14 @@ After checking the reports EUR 25 000 claimed by beneficiary A and EUR 15 000 cl
 beneficiary B are considered not eligible. The granting authority therefore rejects EUR 40 000.
 Total accepted costs RP1: EUR 585 000.
 Application of funding rate: 100% = EUR 585 000 (total accepted EU contribution).
-Limit to 90% of the maximum grant amount minus pre-financing = EUR 900 000 ­ EUR 333 334
+Limit to 90% of the maximum grant amount minus pre-financing = EUR 900 000 â€“ EUR 333 334
 [pre-financing payment] = EUR 566 666.
 Amount to be paid out to the consortium as interim payment for RP1: EUR 566 666 [EUR 585 000
 accepted contribution capped by the interim payment ceiling of EUR 900 000 minus pre-financing of
 EUR 333 334].
 
                                                                                                                                                                                          219
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 The difference between 566 666 and 585 000 will be cleared from the pre-financing.
 Interim payment RP 2:
@@ -10996,9 +10996,9 @@ Costs declared by beneficiary B for RP1: EUR 143 750.
 Costs declared by beneficiary C for RP1: EUR 112 500.
 Total costs declared RP1: EUR 62 500 + EUR 143 750 + EUR 112 500 = EUR 318 750.
 Some costs declared by beneficiary B are rejected for an amount of EUR 12 500. Total accepted costs
-RP 1: EUR 318 750 ­ EUR 12 500 = EUR 306 250.
+RP 1: EUR 318 750 â€“ EUR 12 500 = EUR 306 250.
 Application of the funding rate 100%: EUR 306 250 (total accepted EU contribution).
-Limit to 90 % of the maximum grant amount minus pre-financing = EUR 450 000 [ceiling] ­ EUR
+Limit to 90 % of the maximum grant amount minus pre-financing = EUR 450 000 [ceiling] â€“ EUR
 200 000 [pre-financing payment] = EUR 250 000.
 Amount to be paid out to the consortium as interim payment for RP1: EUR 250 000 [EUR 306 250
 accepted contribution capped by the interim payment ceiling of EUR 450 000 minus pre-financing of
@@ -11016,9 +11016,9 @@ Costs declared by beneficiary B for RP1: EUR 143 750.
 Costs declared by beneficiary C for RP1: EUR 112 500.
 Total costs declared RP1: EUR 118 750 + EUR 143 750 + EUR 112 500 = EUR 375 000.
 Some direct costs declared by beneficiary A are rejected for an amount of EUR 12 500.
-Total accepted costs RP 1: EUR 375 000 ­ EUR 12 500 = EUR 362 500.
+Total accepted costs RP 1: EUR 375 000 â€“ EUR 12 500 = EUR 362 500.
 Application of the funding rate 100%: EUR 362 500 (total accepted EU contribution).
-Limit to 90 % of the maximum grant amount minus pre-financing: EUR 450 000 ­ EUR 200 000 = EUR
+Limit to 90 % of the maximum grant amount minus pre-financing: EUR 450 000 â€“ EUR 200 000 = EUR
 250 000.
 Amount to be paid out to the consortium as interim payment for RP1: EUR 250 000.
 Interim payment RP2:
@@ -11030,7 +11030,7 @@ Costs rejected for beneficiary B at RP2: EUR 12 500.
 Costs rejected for beneficiary C at RP2: EUR 6 250.
 
                                                                                                                                                                                          220
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Total accepted costs RP2 = EUR 81 250.
 Application of the funding rate 100%: EUR 81 250 (total accepted EU contribution).
@@ -11043,7 +11043,7 @@ The granting authority will inform the coordinator about the interim payment cal
 give them the possibility to submit observations (payment letter and final letter).
 
                                                                                                                                                                                          221
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 22.3.4 Final payment
 
@@ -11095,7 +11095,7 @@ General > Article 22.3.4 Final payment
    governing the Mechanism).]
 
                                                                                                                                                                                          222
-                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 The final payment (or part of it) may be offset (without the beneficiaries' consent) against amounts owed by
 a beneficiary to the granting authority -- up to the amount due to that beneficiary.
@@ -11152,7 +11152,7 @@ If payment is not made by the date specified in the debit note, the granting aut
 accordance with Article 22.4.
 
                                                                                                                                                                                      223
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 1. Final payment -- Recoveries?
 
@@ -11214,7 +11214,7 @@ Calculation of the final grant amount:
                                  capped at the CFS threshold stated in the Data Sheet minus one euro.
 
                                                                                                                                                                                          224
-                                                                      EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                      EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
                                Example: The beneficiary requested in total EUR 490 000 as EU funding for
                                costs. According to the Data Sheet, a CFS is necessary if the requested EU
@@ -11280,7 +11280,7 @@ Step 3 -- No-profit rule (if applicablesee Data Sheet, Point 4.2)
      by the system and the profit (if any) will be deducted from the amount resulting from
 
                                                                                                                                                                                    225
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
           Step 2 in proportion to the final rate of reimbursement of eligible costs (i.e. not the
           entire profit is deducted, only an amount proportionate to the EU share of funding the
@@ -11333,21 +11333,21 @@ Maximum grant amount in Annex 2: EUR 1 000 000
 Funding rate: 70%
 Accepted eligible cost: EUR 1 700 000
 Revenue: EUR 800 000
-Step 1 ­ Total accepted EU contribution: With a funding rate of 70% applied to the accepted
+Step 1 â€“ Total accepted EU contribution: With a funding rate of 70% applied to the accepted
 eligible cost of EUR 1 700 000, the maximum EU contribution to costs would be
 EUR 1 700 000 x 0.7 = EUR 1 190 000.
-Step 2 ­ Limit to maximum grant amount: However, the accepted EU contribution of EUR 1 190
+Step 2 â€“ Limit to maximum grant amount: However, the accepted EU contribution of EUR 1 190
 000 amount is capped by the maximum grant amount to EUR 1 000 000.
-Step 3 ­ No­Profit: The profit would be EUR 1 000 000 [EU grant from step 2 amount] + EUR 800
-000 [revenue] ­ EUR 1 700 000 [accepted eligible cost] = EUR 100 000
+Step 3 â€“ Noâ€“Profit: The profit would be EUR 1 000 000 [EU grant from step 2 amount] + EUR 800
+000 [revenue] â€“ EUR 1 700 000 [accepted eligible cost] = EUR 100 000
 The amount to be deducted would be the profit multiplied by the final rate of reimbursement:
 EUR 100 000 [profit] x (EUR 1 000 000 [step 2 amount] / EUR 1 700 000 [accepted eligible cost]).
 That is EUR 100 000 [profit] x 58,82% [final rate of reimbursement] = EUR 58 820
-Final grant amount = EUR 1 000 000 [step 2 amount] ­ EUR 58 820 [profit deduction] = EUR 941
+Final grant amount = EUR 1 000 000 [step 2 amount] â€“ EUR 58 820 [profit deduction] = EUR 941
 180
 
                                                                                                                                                                                          226
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Specific cases (final payment):
 
@@ -11412,7 +11412,7 @@ debt is calculated using the formula:
        divided by
 
                                                                                                                                                                                          227
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
        total accepted EU contribution for the action)
        multiplied by
@@ -11441,19 +11441,19 @@ Final grant amount:
 Total accepted costs: EUR 3 080 000.
 Application of the funding rate: 100% = EUR 3 430 000 (total accepted EU contribution).
 Grant reduction of EUR 400 000
-Accepted EU contribution: 3 080 0­0 - 400 000 = EUR 2 680 000.
+Accepted EU contribution: 3 080 0â€“0 - 400 000 = EUR 2 680 000.
 Limit to maximum grant amount: not applicable (because maximum grant amount > accepted EU
 contribution)
 No receipts/profit.
 Final grant amount: EUR 2 680 000
 Balance & MIM release:
 Payments made: EUR 2 700 000.
-Balance: EUR 2 680 000 (final grant amoun­) - EUR 2 700 000 (payments made) = EUR -20 000 (excess
+Balance: EUR 2 680 000 (final grant amounâ€“) - EUR 2 700 000 (payments made) = EUR -20 000 (excess
 payments of EUR 20 000).
-Compensating against MIM and release: EUR 150 000 ­ 20 000 = EUR 130 000.
+Compensating against MIM and release: EUR 150 000 â€“ 20 000 = EUR 130 000.
 
                                                                                                                                                                                          228
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 22.3.5 Audit implementation after final payment
 
@@ -11506,7 +11506,7 @@ beneficiary's share in the final grant amount (i.e. at the final payment of the 
 beneficiary's revised final grant amount (i.e. amount entitled to after the audit).
 
                                                                                                                                                                                          229
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Calculation of the revised final grant amount:
 
@@ -11565,7 +11565,7 @@ For the recovery process, see Article 22.2. If the beneficiary does not pay the 
 granting authority will enforce the recovery using the mechanisms set out in Article 22.4.
 
                                                                                                                                                                                          230
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 22.4 Enforced recoveries
 
@@ -11621,7 +11621,7 @@ General > Article 22.4 Enforced recoveries
            2007/64/EC (OJ L 337, 23.12.2015, p. 35).
 
                                                                                                                                                                                          231
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 1. Enforced recoveries
 
@@ -11683,7 +11683,7 @@ order to safeguard the EU financial interests (see Article 102(1) Financial Regu
 29 See Article 100(2) of the Financial Regulation 2018/1046.
 
                                                                                                                                                                                          232
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 If the offsetting takes place after the deadline for payment has expired, the interest must
 also be offset. The interest is normally offset first, before the principal amount.
@@ -11727,7 +11727,7 @@ Grant Agreement). Offsetting for international organisations will therefore be s
 contractual means for dispute settlement (i.e. arbitration; see Article 43.2).
 
                                                                                                                                                                                          233
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 22.5 Consequences of non-compliance
 
@@ -11774,7 +11774,7 @@ Late-payment interest paid are paid separately and on top of the grant amounts.
   amounts in the context of a recovery and are late with this payment (see Article 22.2).
 
                                                                                                                                                                                          234
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 23 -- Guarantees
 
@@ -11830,7 +11830,7 @@ How? Pre-financing guarantees usually take the form of a guarantee by a bank or 
 approved financial institution established in the EU. The costs for obtaining such a guarantee
 
                                                                                                                                                                                          235
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 can be declared as eligible cost under the Grant Agreement. If accepted by the granting
 authority, guarantees can also be obtained from other providers (e.g. subsidiaries may obtain
@@ -11839,7 +11839,7 @@ The pre-financing guarantee must be sent by the coordinator as original (by regi
 with proof of delivery OR courier service) to the postal address of the granting authority.
 
                                                                                                                                                                                           236
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 General > Article 24 -- Certificates
 
 ARTICLE 24 -- CERTIFICATES
@@ -11874,7 +11874,7 @@ Grant Agreement. If needed, the granting authority will provide guidance directl
 beneficiaries.
 
                                                                                                                                                                                          237
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 24.2 CFS
 
@@ -11919,7 +11919,7 @@ with, the participant is free to choose a qualified external auditor, including 
 external auditor:
 
                                                                                                                                                                                          238
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - `qualified' means qualified in accordance with national legislation implementing
           Directive 2006/4330 (or any EU legislation that replaces this Directive)
@@ -11979,7 +11979,7 @@ audits. Neither does the reimbursement of costs covered by a certificate preclud
       repealing Council Directive 84/253/EEC (OJ L 157, 9.6.2006, p. 87).
 
                                                                                                                                                                                          239
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 granting authority, the European Commission, the European Anti-Fraud Office (OLAF), the
 European Public Prosecutor's Office (EPPO) or the European Court of Auditors from carrying
@@ -11996,7 +11996,7 @@ assessed by the European Commission in accordance with Article 154(3) of the Fin
 Regulation 2018/1046 (see Article 10.3).
 
                                                                                                                                                                                          240
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 24.3 CoMUC
 
@@ -12042,7 +12042,7 @@ with, the participant is free to choose a qualified external auditor, including 
 external auditor:
 
                                                                                                                                                                                          241
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - `qualified' means qualified in accordance with national legislation implementing
           Directive 2006/4331 (or any EU legislation that replaces this Directive)
@@ -12101,7 +12101,7 @@ Specific case (CoMUC):
       repealing Council Directive 84/253/EEC (OJ L 157, 9.6.2006, p. 87).
 
                                                                                                                                                                                          242
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Public bodies -- Public bodies can choose an external auditor or an independent public
 officer. In this case, independence is usually defined as independence `in fact and in
@@ -12114,7 +12114,7 @@ assessed by the European Commission in accordance with Article 154(3) of the Fin
 Regulation 2018/1046 (see Article 10.3).
 
                                                                                                                                                                                          243
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 General > Article 24.4 SPA
 
 24.4 Systems and process audit (SPA)
@@ -12147,7 +12147,7 @@ programmes required). If needed, the granting authority will provide guidance di
 beneficiaries concerned.
 
                                                                                                                                                                                          244
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 General > Article 24.5 Consequences of non-compliance
 
 24.5 Consequences of non-compliance
@@ -12169,7 +12169,7 @@ costs will be capped at the CFS threshold in the Data Sheet minus one Euro.
        capped at EUR 429 999.
 
                                                                                                                                                                                          245
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 25 -- Checks, reviews, audits and investigations
 
@@ -12229,7 +12229,7 @@ In this case, the granting authority will ensure that there is no conflict of in
 the expert(s) to sign a declaration.
 
                                                                                                                                                                                          246
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 If the check shows ineligible costs or contributions or serious breach of obligations, this may
 lead to rejection or grant reduction and, if necessary, recovery (see Articles 27, 28 and 22.2)
@@ -12238,7 +12238,7 @@ If a more in-depth examination is required, the granting authority may start a r
 audit.
 
                                                                                                                                                                                          247
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 25.1.2 Granting authority project reviews
 
@@ -12294,7 +12294,7 @@ experts) of the progress of the action, and in particular:
     - whether the objectives of the action are still relevant
 
                                                                                                                                                                                          248
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
     - how resources were planned and used in relation to the achieved progress, and if their
 
@@ -12357,7 +12357,7 @@ The granting authority operational services (authorising officers) will analyse 
 received and decide on the follow-up, if any.
 
                                                                                                                                                                                           249
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 25.1.3 Granting authority audits
 
@@ -12411,7 +12411,7 @@ beneficiaries must ensure that the granting authority can exercise its rights al
 those other participants (affiliated entities, associated partners, subcontractors and recipients
 
                                                                                                                                                                                          250
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 of financial support to third parties (FSTP) and, for HE, also third parties providing in-kind
 contributions) by including appropriate clauses in their contracts with them, see Articles 8
@@ -12477,7 +12477,7 @@ supporting documents (in the format and within the deadline specified).
        normally require an electronic version.
 
                                                                                                                                                                                           251
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Objections based on data protection or confidentiality will NOT be accepted. Where the
 records and documentation contain personal data, the granting authority will process it in
@@ -12507,7 +12507,7 @@ the granting authority for the follow-up, if any.
   have another possibility to submit observations.
 
                                                                                                                                                                                          252
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 General > Article 25.2 Commission checks, reviews and audits in grants of other granting authorities
 
 25.2 European Commission checks, reviews and audits in grants of other granting
@@ -12528,7 +12528,7 @@ another granting authority, the guidance provided above applies mutatis mutandis
 Articles 25.1.1, 25.1.2, 25.1.3.
 
                                                                                                                                                                                          253
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 General > Article 25.3 Access to records for assessing simplified forms of funding
 
 25.3 Access to records for assessing simplified forms of funding
@@ -12546,7 +12546,7 @@ Even if the actual costs turn out to be lower than the simplified form of fundin
 lead to a rejection of costs.
 
                                                                                                                                                                                          254
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 25.4 OLAF, EPPO and ECA audits and investigations
 
@@ -12604,7 +12604,7 @@ check, review, audit or investigation from any of the following:
           also third parties providing in-kind contributions).
 
                                                                                                                                                                                          255
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
           Depending on the outcome, the results of such an audit may be notified to the
           beneficiary.
@@ -12618,7 +12618,7 @@ to suspension, termination, cost rejection, grant reduction and recovery (see Ar
 Article 34).
 
                                                                                                                                                                                          256
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 25.5 Consequences of checks, reviews, audits and investigations -- Extension procedures
 
@@ -12652,7 +12652,7 @@ Moreover, findings leading to OLAF or EPPO investigations may also lead to crimi
 prosecution under national law.
 
                                                                                                                                                                                          257
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 25.5.2 Extension from other grants
 
@@ -12709,7 +12709,7 @@ Point 6), and the findings have:
             recording systems for personnel). The beneficiary has used the same practice in all EU grants.
 
                                                                                                                                                                                          258
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
     - `similar conditions', meaning that the other grant contains obligations that are
 
@@ -12749,7 +12749,7 @@ projects for the follow-up, if any.
        have another possibility to submit observations.
 
                                                                                                                                                                                          259
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 General > Article 25.5.2 Consequences of non-compliance
 
 25.5.2 Consequences of non-compliance
@@ -12772,7 +12772,7 @@ considered ineligible and rejected (see Article 27). In addition (or if there is
 specific costs or contributions), the grant may be reduced (see Article 28).
 
                                                                                                                                                                                          260
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 General > Article 26 -- Impact evaluations
 
 ARTICLE 26 -- IMPACT EVALUATIONS
@@ -12800,7 +12800,7 @@ use by any of the programmes using the General Model Grant Agreement. If needed,
 granting authority will provide guidance directly to the beneficiaries.
 
                                                                                                                                                                                          261
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 CHAPTER 5 CONSEQUENCES OF NON-COMPLIANCE
 SECTION 1 REJECTIONS AND GRANT REDUCTION
@@ -12849,7 +12849,7 @@ extension of audit findings (see Article 25.5) from other grants, if:
           applicable)
 
                                                                                                                                                                                          262
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - the ineligibility is:
 
@@ -12915,7 +12915,7 @@ directed either at the coordinator or the beneficiary concerned:
           coordinator
 
                                                                                                                                                                                           263
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - for rejections after beneficiary termination and after final payment: normally the
           beneficiary concerned.
@@ -12949,7 +12949,7 @@ revised final grant amount for the beneficiary. This may be followed by a recove
 needed (see Article 22.3.5).
 
                                                                                                                                                                                          264
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 28 -- Grant reduction
 
@@ -13004,7 +13004,7 @@ procedure, it may reduce the grant in proportion to the seriousness of the findi
        corrective steps to bring the action implementation back into line with the Grant Agreement.
 
                                                                                                                                                                                          265
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      Grounds for grant reduction:
 
@@ -13071,7 +13071,7 @@ Formally speaking, the procedure is slightly different:
           apayment review procedure.
 
                                                                                                                                                                                          266
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 The difference in the two procedures is in the timing. In case of recoveries, there is nothing
 to pay out, so the procedure foresees a standard contradictory procedure. In case of positive
@@ -13137,7 +13137,7 @@ If the granting authority makes a reduction after the final payment, it will ded
 amount reduced from the accepted EU contribution for the beneficiary at the final payment
 
                                                                                                                                                                                           267
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 and calculate a revised final grant amount. This may be followed by a recovery if needed
 (see Article 22.3.5).
@@ -13145,7 +13145,7 @@ and calculate a revised final grant amount. This may be followed by a recovery i
             For more guidance on grant reductions, see the Guidance on grant reductions.
 
                                                                                                                                                                                          268
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 SECTION 2 SUSPENSION AND TERMINATION
 
@@ -13201,7 +13201,7 @@ The payment deadline may be suspended temporarily on the grounds listed in this 
      Grounds for suspension of the payment deadline (by the EU):
 
                                                                                                                                                                                          269
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
           Payment request is incomplete or requires clarification.
 
@@ -13264,7 +13264,7 @@ verifications (e.g. an audit), it will lift the suspension and inform the coordi
        consortium has satisfactorily addressed ALL the reasons.
 
                                                                                                                                                                                           270
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 30 -- Payment suspension
 
@@ -13319,7 +13319,7 @@ agreement). Check the correct guidance
 1. Suspension of payments (by the EU)
 
                                                                                                                                                                                          271
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 What? The granting authority may suspend pre-financing, interim and final payments (for
 one or more beneficiaries), on the grounds listed in this Article.
@@ -13385,7 +13385,7 @@ procedure:
                      may be granted on justified request -- if submitted within the 30 days.
 
                                                                                                                                                                                          272
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      Step 3 -- The granting authority analyses the observations and either stops the
                      procedure or confirms it.
@@ -13413,7 +13413,7 @@ final calculations for ALL consortium members, i.e. including the suspended bene
        will be made only after the payment suspensions are lifted.
 
                                                                                                                                                                                          273
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 31 -- GA suspension
 
@@ -13468,7 +13468,7 @@ this Article.
                   and computers used for the action and containing the action results. The beneficiaries
 
                                                                                                                                                                                          274
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
                   therefore request that the part of the action that is affected by this is suspended until the
                   premises are restored.
@@ -13533,7 +13533,7 @@ the decision awarding the grant or breach the principle of equal treatment (see 
 Article 39).
 
                                                                                                                                                                                          275
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 If the action or a significant part of it can NOT be continued (or the granting authority does
 not approve the amendment; see Article 39), the Grant Agreement (or the participation of
@@ -13551,7 +13551,7 @@ the costs for the reports (see Article 6.1).
              - costs incurred for the submission of the first periodic report and the final report.
 
                                                                                                                                                                                          276
-                                 EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                 EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 31.2 EU-initiated GA suspension
 
@@ -13621,7 +13621,7 @@ Grant suspension does not affect the granting authority's right to terminate the
 Article 32) or reduce the grant (see Article 28).
 
                                                                                                                    277
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 EU grants provide for different types of suspensions (suspension of the payment deadline
 (specific pending payment), suspension of all future payments and suspension of the grant
@@ -13681,7 +13681,7 @@ listed in this Article.
                   beneficiary's part of the action until the issue is resolved.
 
                                                                                                                                                                                          278
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
           If provided in the Grant Agreement: the linked action (see Article 3) has not
                 started as specified in Annex 1, has been suspended or can no longer contribute
@@ -13747,7 +13747,7 @@ and Missions) -- The granting authority may suspend the action, if the action ha
 relevance as part of the Portfolio for which it has been initially selected.
 
                                                                                                                                                                                          279
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 2. Procedure
 
@@ -13793,7 +13793,7 @@ authority may also impose administrative sanctions (i.e. exclusion and/or financ
 see Article 34).
 
                                                                                                                                                                                          280
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 32 -- GA or beneficiary termination
 
@@ -13843,7 +13843,7 @@ Grant Agreement would only be terminated if it turns out later that implementati
 resumed anymore.
 
                                                                                                                                                                                          281
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
       Example: A fire devastates premises where most of the technical equipment and computers used in
       the action are stored. If the beneficiaries consider that the premises can be replaced and the action
@@ -13908,7 +13908,7 @@ The amendment request must include:
 3. Effects
 
                                                                                                                                                                                          282
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 The coordinator must -- within 60 days -- submit the necessary reports (i.e. a periodic
 report for the open reporting period until termination).
@@ -13975,12 +13975,12 @@ the action.
                 Annex 5)
 
                                                                                                                                                                                          283
-                                                               EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                               EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
  No assignment of claims for payment (see Article 42)
 
                                                                                                                                                                             284
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 32.2 Consortium-requested beneficiary termination
 
@@ -14028,7 +14028,7 @@ the action.
         - the beneficiary concerned must not repay any amount to the coordinator.
 
                                                                                                                                                                                          285
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
    If the second request for amendment is accepted by the granting authority, the Agreement is amended to
    introduce the necessary changes (see Article 39).
@@ -14076,7 +14076,7 @@ with the consortium agreement. The granting authority will not get involved in i
 disputes; it is the coordinator's responsibility to handle partner terminations correctly.
 
                                                                                                                                                                                          286
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             For beneficiaries that are involved in several EU Grant Agreements, withdrawal from one
   Grant Agreement does NOT necessarily imply that it has to also withdraw from the others.
@@ -14142,7 +14142,7 @@ The coordinator must -- within 60 days -- submit the following:
           coordinator, etc.).
 
                                                                                                                                                                                          287
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
           Best practice: If possible, the two amendments should be combined and done
           together.
@@ -14208,9 +14208,9 @@ procedure as for coordinator termination without its agreement should be used (s
 and Article 39).
 
                                                                                                                                                                                          288
-EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
                                                                                                             289
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 32.3 EU-initiated GA or beneficiary termination
 
@@ -14278,7 +14278,7 @@ and Article 39).
              (j) and to reallocate its tasks, or
 
                                                                                                                                                                                          290
-                                                                        EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                        EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      (m) other:
               (i) [OPTION 1 by default: linked action issues: not applicable] [OPTION 2 for programmes
@@ -14327,7 +14327,7 @@ in the notification; `termination date').
           41 (assignment of claims)) continue to apply.
 
                                                                                                                                                                                      291
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
         (b) for beneficiary termination:
              The coordinator must -- within 60 days from when termination takes effect -- submit:
@@ -14381,7 +14381,7 @@ What? The granting authority may terminate the Grant Agreement or the participat
                 beneficiaries did not accede to the Grant Agreement (i.e. did not sign the
 
                                                                                                                                                                                          292
-                                                               EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                               EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      Accession Form within 30 days after the entry into force of the Grant Agreement or
      did not provide the requested declaration on joint and several liability).
@@ -14447,7 +14447,7 @@ What? The granting authority may terminate the Grant Agreement or the participat
      grant or breach the principle of the equal treatment of applicants; see Article 39).
 
                                                                                                                                                                             293
-                                                               EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                               EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      The Grant Agreement may be directly terminated if beneficiary termination
      would call into question the decision awarding the grant or breach the principle of
@@ -14514,7 +14514,7 @@ What? The granting authority may terminate the Grant Agreement or the participat
      one of its persons having powers of representation, decision-making or control, or
 
                                                                                                                                                                             294
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
                 one of its persons essential for the award/implementation of the grant) has been
                 found guilty of grave professional misconduct (proven by any means).
@@ -14576,7 +14576,7 @@ What? The granting authority may terminate the Grant Agreement or the participat
       465/11, ECLI:EU:C:2012:801.
 
                                                                                                                                                                                          295
-                                                               EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                               EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      under a different jurisdiction with the intent to circumvent fiscal, social or other
      legal obligations in the country of origin (or one of its persons having powers of
@@ -14643,7 +14643,7 @@ What? The granting authority may terminate the Grant Agreement or the participat
                 suspension of business activities or other similar proceedings;
 
                                                                                                                                                                             296
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
                      - grave professional misconduct
 
@@ -14709,7 +14709,7 @@ observations.Contradictory procedure:
                      days.
 
                                                                                                                                                                                          297
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      Step 3 -- The granting authority analyses the observations and either stops the
                      procedure or confirms it.
@@ -14774,7 +14774,7 @@ the action (see Article 32.3.3).
                 see Articles 25 and 26)
 
                                                                                                                                                                                          298
-                                                               EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                               EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
  Complying with the rules on management of intellectual property, background and
      results (see Article 16 and Annex 5)
@@ -14787,7 +14787,7 @@ the action (see Article 32.3.3).
  No assignment of claims for payment (see Article 42)
 
                                                                                                                                                                             299
-                                          EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                          EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 SECTION 3 OTHER  CONSEQUENCES:                 DAMAGES  AND
 
@@ -14831,7 +14831,7 @@ the action (i.e. affiliated entities, associated partners, subcontractors and re
 financial support to third parties (FSTP)).
 
                                                                                                                   300
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 33.2 Liability of the beneficiaries
    33.2 Liability of the beneficiaries
@@ -14858,7 +14858,7 @@ How? For liability cases, the granting authority will follow the normal procedur
 claims (i.e. bringing an action for contractual damages before the EU courts (General Court)).
 
                                                                                                                                                                                          301
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 34 -- Administrative sanctions and other measures
 
@@ -14919,7 +14919,7 @@ the possibility to submit observations (-- except if it is necessary to preserve
 confidentiality of an investigation or of national judicial proceedings).
 
                                                                                                                                                                                          302
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 SECTION 4 FORCE MAJEURE
 
@@ -14979,7 +14979,7 @@ but it will normally be the beneficiaries that will have to bear them (since the
 budgeted in the proposal and the maximum grant amount in Annex 2 cannot be increased).
 
                                                                                                                                                                                          303
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 If a task for the action could not be executed due to a situation of force majeure but certain
 costs were incurred for that task and could not have been avoided, those costs may still be
@@ -15000,7 +15000,7 @@ The beneficiary concerned must quickly put in place all possible measures to lim
 damage caused by the force majeure, including measures to limit related costs.
 
                                                                                                                                                                                          304
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 CHAPTER 6 FINAL PROVISIONS
 
@@ -15047,7 +15047,7 @@ ARTICLE 36 -- COMMUNICATION BETWEEN THE PARTIES
    exchange system
 
                                                                                                                                                                                          305
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 All communications (information, requests, submissions, `formal notifications', etc) between
 the consortium and the granting authority -- before and after the payment of the balance --
@@ -15113,7 +15113,7 @@ linked to user roles (e.g. LEAR, PLSIGN or PFSIGN).
        save forms, nor submit information to the coordinator or the granting authority.
 
                                                                                                                                                                                          306
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 More details on My Area and access and roles in the Portal are explained in the Online Manual
 > My Area.
@@ -15174,7 +15174,7 @@ If exceptionally, the communication is on paper, the addresses are as follows:
           Register.
 
                                                                                                                                                                                          307
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 General > Article 37 -- Interpretation of the Agreement
 
 ARTICLE 37 -- INTERPRETATION OF THE AGREEMENT
@@ -15202,7 +15202,7 @@ of precedence:
                 b. Annex 1
 
                                                                                                                                                                                          308
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 38 -- Calculation of periods and deadlines
 
@@ -15258,7 +15258,7 @@ month (e.g. 30 of April).
       2023 and ends on 1 March 2025.
 
                                                                                                                                                                                          309
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 39 -- Amendments
 
@@ -15303,7 +15303,7 @@ changes impacting the project outcome, changes that affect the description of th
 Annex 1, etc.
 
                                                                                                                                                                                          310
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             The general terms and conditions of the Grant Agreement that apply to all EU grants can
        NOT be changed via an amendment. Only project-specific data (e.g. duration of the reporting
@@ -15362,7 +15362,7 @@ change the Grant Agreement (including changes to its Annexes).
 33 See Article 201(1) EU Financial Regulation 2018/1046.
 
                                                                                                                                                                                          311
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 The amendment clauses that are available in the Portal Amendment tool are called `AT
 clauses'.
@@ -15428,7 +15428,7 @@ Sample list (non-exhaustive) of cases where an amendment is necessary:
           options may be needed (AT16, AT17).
 
                                                                                                                                                                                          312
-                                                                      EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                      EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
  Addition of an affiliated entity/associated partner (AT2, AT3; see Article 8 and
      9.1)
@@ -15493,7 +15493,7 @@ Sample list (non-exhaustive) of cases where an amendment is necessary:
      also have to be removed (with effect from the same date) (AT6, AT7).
 
                                                                                                                                                                                    313
-                                                                      EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                      EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      If the coordinator is removed, the amendment will also have to propose a new
      coordinator and coordinator bank account (AT11, AT12).
@@ -15549,7 +15549,7 @@ Sample list (non-exhaustive) of cases where an amendment is necessary:
      future) OR the date of entry into force of the amendment.
 
                                                                                                                                                                                    314
-                                                                      EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                      EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
                   The handover date should be the date when the new coordinator takes over (and the
         former coordinator stops acting as coordinator).
@@ -15615,7 +15615,7 @@ Sample list (non-exhaustive) of cases where an amendment is necessary:
                 etc.).
 
                                                                                                                                                                                    315
-                                                                      EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                      EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      What not? Changes to the due date of a deliverable normally do not require an
      amendment.
@@ -15681,7 +15681,7 @@ Sample list (non-exhaustive) of cases where an amendment is necessary:
      beneficiaries should contact the granting authority.
 
                                                                                                                                                                                    316
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
           Combinations
 
@@ -15744,7 +15744,7 @@ accepted or formally rejected).
 The other party must -- within 45 days -- agree or disagree.
 
                                                                                                                                                                                          317
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 The deadline may exceptionally be extended by the receiving party, for a period to be
 determined case-by-case and if necessary for the assessment of the request (e.g. a review is
@@ -15808,7 +15808,7 @@ principle and normally do NOT need an amendment (see Article 5.5).
       Examples (no need for amendment):
 
                                                                                                                                                                                          318
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
       1. During the action implementation, a beneficiary that declared its direct personnel costs as actual
       costs decides to change this and instead to declare them as unit costs in accordance with its usual
@@ -15872,7 +15872,7 @@ exceptionally sufficient to just change the bank account for payments (AT12) wit
 changing the coordinator.
 
                                                                                                                                                                                          319
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 If the coordinator ceased business operations and will not be able to continue participating in
 the project, a coordinator change amendment will be needed. If the coordinator is no longer
@@ -15937,7 +15937,7 @@ partial takeovers:
             Z), one of which will absorb the mobile phone division and the other the remaining divisions.
 
                                                                                                                                                                                          320
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             For some grants there will be a transfer of rights and obligations from X to Y, for other grants it
             will be from X to Z.
@@ -15984,7 +15984,7 @@ amendment, if needed).
        authority. The same applies if the universal takeover concerns an affiliated entity.
 
                                                                                                                                                                                          321
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 40 -- Accession and addition of new beneficiaries
 
@@ -16038,7 +16038,7 @@ the Portal.
 What? In justified cases, the beneficiaries may request adding a new beneficiary.
 
                                                                                                                                                                                          322
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 The new beneficiary must comply with the eligibility criteria of the call conditions, have
 sufficient operational and financial capacity to perform the proposed tasks, comply with the
@@ -16077,7 +16077,7 @@ accession date may be set before the termination date (of the beneficiary that i
 so that both can incur costs for a certain period.
 
                                                                                                                                                                                          323
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 41 -- GA transfer
 
@@ -16129,7 +16129,7 @@ The amendment request must include:
           not justify the transfer, it may reject the request
 
                                                                                                                                                                                          324
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - the accession form in Annex 3 (i.e. the statement to take over all rights and
           obligations under the Grant Agreement) of the new beneficiary (signed directly in the
@@ -16144,7 +16144,7 @@ The transfer will take effect on the day of accession specified in the accession
 Annex 3).
 
                                                                                                                                                                                          325
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 42 -- Assignments of claims for payment against the granting authority
 
@@ -16192,7 +16192,7 @@ If the assignment is linked to bankruptcy, the approval will also be subject to 
 national law.
 
                                                                                                                                                                                          326
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 43 -- Applicable law and settlement of disputes
 
@@ -16245,7 +16245,7 @@ standard clause (EU +        Arbitration Involving International Organisations a
 
 34 See Article 201(2) EU Financial Regulation 2018/1046.
                                                                                                                                                                                          327
-Belgian law)                EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+Belgian law)                EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
               - only other MS or EFTA country law
               - only general principles governing law of IOs + rules of general
@@ -16269,7 +16269,7 @@ standard clause (EU +        Arbitration Involving International Organisations a
                    of IOs + rules of general international law
 
                                                                                            328
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 43.2 Dispute settlement
 
@@ -16322,7 +16322,7 @@ court and NOT under Article 272).
 Specific cases (dispute settlement):
 
                                                                                                                                                                                          329
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Non-EU beneficiaries -- Contractual disputes must be brought before the courts of
 Brussels, Belgium. The only exception concerns non-EU beneficiaries which are for the
@@ -16340,7 +16340,7 @@ TFEU or decisions on administrative sanctions (see Article 34). Offsetting remai
 also against international organisations (as contractual measure, see Article 22.4).
 
                                                                                                                                                                                          330
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Article 44 -- Entry into force
 
@@ -16374,7 +16374,7 @@ deadline set out in Article 40.1 will be terminated (removed from the grant thro
 consortium-initiated amendment; see Article 40).
 
                                                                                                                                             331
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 ANNEX 5
 
@@ -16426,7 +16426,7 @@ They cover sensitive information with security recommendations and EU classified
 information.
 
                                                                                                                                                                                          332
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 2. Sensitive information with a security recommendation (HE)
 
@@ -16490,7 +16490,7 @@ Only entities listed in the security section of Annex 1 can have access to EU cl
 information used or generated by the project. Before disclosure or dissemination to a third
 
                                                                                                                                                                                           333
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 party (including other participants involved in the action), the beneficiaries must inform the
 coordinator, which must request written approval from the granting authority.
@@ -16514,7 +16514,7 @@ conditions):
   and Guidelines on the classification of information in Digital Europe projects.
 
                                                                                                                                                                                          334
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Annex 5 > Ethics
 
@@ -16562,7 +16562,7 @@ ANNEX 5 SPECIFIC RULES ON ETHICS (HE, RFCS, DEP, EDF, EMFAF, EU4H,
    applications.
 
                                                                                                                                                                                          335
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
    The beneficiaries must ensure that the activities under the action do not:
         - aim at human cloning for reproductive purposes
@@ -16614,7 +16614,7 @@ ANNEX 5 SPECIFIC RULES ON ETHICS (HE, RFCS, DEP, EDF, EMFAF, EU4H,
 1. Specific rules on ethics (HE, RFCS, DEP, EDF, EMFAF, EU4H, AMIF/ISF/BMVI)
 
                                                                                                                                                                                          336
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Some programmes with ethics-sensitive calls (HE, RFCS, DEP, EDF, EMFAF, EU4H,
 AMIF/ISF/BMVI) also have specific provisions on ethics in Annex 5.
@@ -16680,7 +16680,7 @@ military intervention).
 Prohibited activities may not take place under the action.
 
                                                                                                                                                                                          337
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Activities that involve human embryos (hE) or human embryonic stem cells (hESC) can only
 be funded, if:
@@ -16740,7 +16740,7 @@ documents exist and are not contrary to the Code.
       185/01).
 
                                                                                                                                                                                          338
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 6. Activities raising ethics issues (HE, RFCS, DEP, EDF, EMFAF, EU4H,
    AMIF/ISF/BMVI)
@@ -16779,7 +16779,7 @@ the related declaration in their application.
             For more guidance on ethics, see How to complete your ethics self-assessment.
 
                                                                                                                                                                                           339
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Annex 5 > Values
 
@@ -16831,7 +16831,7 @@ The beneficiaries should:
        sexual harassment.
 
                                                                                                                                                                                          340
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             This is a best effort obligation: The beneficiaries must aim -- to the extent possible -- for a
        gender balance at all levels of personnel assigned to the action, including at the supervisory and
@@ -16882,7 +16882,7 @@ targets:
      - measures against gender-based violence, including sexual harassment.
 
                                                                                                                                                                                          341
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Costs relating to the GEP (including for its implementation/updates) are NOT eligible (since
 they relate to an eligibility criterion for participating).
@@ -16890,7 +16890,7 @@ they relate to an eligibility criterion for participating).
             More information on the GEP in Horizon Europe is available here and in these FAQ.
 
                                                                                                                                                                                          342
-             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Annex 5 > IPR
 
@@ -16961,7 +16961,7 @@ RIGHTS AND RIGHTS OF USE (-- ARTICLE 16) (DEP, EDF)
 Definitions
 
 Access rights -- Rights to use results or background.                                                                  343
-                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Dissemination -- The public disclosure of the results by appropriate means, other than resulting from
                         protecting or exploiting the results, including by scientific [or professional] publications
@@ -17031,7 +17031,7 @@ efforts to exploit their results directly or to have them exploited indirectly b
 through transfer or licensing.
 
                                                                                                                                                                                      344
-                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 [Where the call conditions restrict participation or control due to security or EU strategic autonomy reasons
 (and unless otherwise agreed with the granting authority), the beneficiaries must produce a significant
@@ -17105,7 +17105,7 @@ communication, dissemination and publicity purposes, using any of the following 
           or `open data' portals or similar repositories), whether free of charge or not]
 
                                                                                                                                                                                      345
-                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - [[insert additional option]].
 
@@ -17178,7 +17178,7 @@ In this case, access is subject to a bilateral agreement to define specific cond
      - appropriate confidentiality obligations are in place.]
 
                                                                                                                                                                                       346
-                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 INTELLECTUAL PROPERTY RIGHTS (IPR) -- BACKGROUND AND RESULTS -- ACCESS
 RIGHTS AND RIGHTS OF USE (-- ARTICLE 16) (HE, RFCS)
@@ -17229,7 +17229,7 @@ Ownership of results
 Results are owned by the beneficiaries that generate them.[[...]]
 
                                                                                                                                                                                      347
-                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 [However, two or more beneficiaries own results jointly if:
      - they have jointly generated them and
@@ -17278,7 +17278,7 @@ products and services at fair and reasonable conditions. This provision applies 
 of the action (see Data Sheet, Point 1).]
 
                                                                                                                                                                                      348
-                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Additional information obligation relating to standards
 Where the call conditions impose additional informationobligations relating to possible standardisation,the
@@ -17327,7 +17327,7 @@ beneficiary concerned within 60 days of receiving notification (or any additiona
 requested).
 
                                                                                                                                                                                       349
-                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 No transfer or licensing may take place in the following cases:
      - pending the granting authority decision, within the period set out above
@@ -17379,7 +17379,7 @@ conditions(or, if applicable, are controlled by such countries or entities from 
 have requested and received prior approval by the granting authority.
 
                                                                                                                                                                                       350
-                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 The request must:
      - identify the specific results concerned
@@ -17429,7 +17429,7 @@ Requests for access must be made --unless agreed otherwise in writing --up to on
 action (see Data Sheet, Point 1).]
 
                                                                                                                                                                                       351
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
    [Access rights for the granting authority, EU institutions, bodies, offices or agencies and national authorities
    to results for policy purposes [-- Horizon Europe actions]
@@ -17478,7 +17478,7 @@ provisions that may vary from programme to programme.
 2. List of background (some programmes)
 
                                                                                                                                                                                          352
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Programmes with actions that rely a lot on pre-existing data, know-how or information
 including linked intellectual property rights, have a provision obliging the beneficiaries to
@@ -17542,7 +17542,7 @@ the third party to generate the results.
        kind of `professor's privilege' system (according to which researchers may have some rights to the
 
                                                                                                                                                                                          353
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
        results of university research); employees or students who carry out work for the action (if they
        have rights under national law or their contract); beneficiaries for which affiliated entities carry out
@@ -17606,7 +17606,7 @@ least 45 days advance notice (together with sufficient information, to check if 
 compensation is fair and reasonable). Such licences may not include sub-licensing.
 
                                                                                                                                                                                          354
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 The joint owners may agree in writing not to continue with joint ownership and apply another
 regime.
@@ -17628,9 +17628,9 @@ may also become joint owners if they specifically agree on it.
 
 `Beneficiaries having received funding under the grant' must:
 
-     ­ examine the possibility of protecting their results and
+     â€“ examine the possibility of protecting their results and
 
-     ­ if possible and justified taking into account all relevant considerations, protect them.
+     â€“ if possible and justified taking into account all relevant considerations, protect them.
 
        Examples (no protection necessary): If protection is impossible under EU or national law or not
        justified (in view of the absence of potential for commercial or industrial exploitation, if the action's
@@ -17672,7 +17672,7 @@ Costs related to protection are eligible, if they fulfil the cost eligibility co
 6.1).
 
                                                                                                                                                                                          355
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 When deciding on protection, the beneficiaries must also consider the other beneficiaries'
 legitimate interests. Any other beneficiary invoking legitimate interests must demonstrate
@@ -17735,7 +17735,7 @@ manufacturing and marketing a product or process, creating and providing a servi
 standardisation activities.
 
                                                                                                                                                                                          356
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             Exploitation can also be non commercial, for example use in non-commercial research or
        non-commercial teaching activities. When results of the action are used to influence R&I policy or
@@ -17797,7 +17797,7 @@ indirectly at fair and reasonable conditions. In most cases the obligation will 
 probably remain dormant.
 
                                                                                                                                                                                          357
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 In case of activation of the public emergency provision by a request of the granting authority,
 the duration of the obligations and the fairness and reasonability of the licences will be
@@ -17862,7 +17862,7 @@ Horizon Results Platform may be waived.
             directly or indirectly, but awaits a marketing authorisation before being able to do so.
 
                                                                                                                                                                                          358
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             2. Two beneficiaries owning results are close to finalising an agreement with a third party to
             exploit certain key exploitable results
@@ -17918,7 +17918,7 @@ effects on the exercise of its access rights.
 Granting licences:
 
                                                                                                                                                                                          359
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 The beneficiaries may grant licences to their results, including on an exclusive basis, provided
 this does not affect compliance with their obligations under this Agreement (e.g. they must in
@@ -17980,7 +17980,7 @@ established in a non-associated third country if the granting authority consider
 transfer or licence is not in line with EU interests.
 
                                                                                                                                                                                           360
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             This provision is intended to be broadly used and may therefore already be activated generally
        in the General Annexes of the HE Work Programme for all calls under a given work programme
@@ -18043,7 +18043,7 @@ conditions (or, if applicable, are controlled by such countries or entities from
 9. Access rights to background & results (HE)
 
                                                                                                                                                                                          361
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 What & When? The beneficiaries must provide access to background and results, if it is
 needed:
@@ -18107,7 +18107,7 @@ the same conditions as from active beneficiaries. Similarly, if a beneficiary is
 involved in the action, this does not affect its obligations to grant access.
 
                                                                                                                                                                                          362
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 If applicable, for entities established in a EU Member State or a HE associated country and
 under the direct or indirect control, or under the same direct or indirect the same control as
@@ -18138,9 +18138,9 @@ Royalty free -- Fair and reasonable conditions
 
 Access to results must be given:
 
-     ­ for the implementation of action tasks: royalty-free
+     â€“ for the implementation of action tasks: royalty-free
 
-     ­ for the exploitation of results: under fair and reasonable conditions.
+     â€“ for the exploitation of results: under fair and reasonable conditions.
 
             Examples (monetary compensation): A lump sum, a royalty percentage, or a combination
             of both.
@@ -18157,7 +18157,7 @@ percentages in case certain milestones are reached.
 The conditions for access to background are slightly different. Unless restrictions apply,
 access must be given:
 
-     ­ for the implementation of action tasks: the default rule is royalty-free
+     â€“ for the implementation of action tasks: the default rule is royalty-free
 
           However, if agreed by the beneficiaries before the grant is signed, for background
           other conditions may apply.
@@ -18173,9 +18173,9 @@ access must be given:
           if explicitly agreed by all beneficiaries before grant signature (see Article 6.2.C.3).
 
                                                                                                                                                                                          363
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
-     ­ for the exploitation of results: under fair and reasonable conditions.
+     â€“ for the exploitation of results: under fair and reasonable conditions.
 
 Scope of access:
 
@@ -18238,7 +18238,7 @@ The granting authority, EU institutions, bodies, offices or agencies (and/or EU 
 national authorities for Horizon Europe actions under the cluster `Civil security for Society')
 
                                                                                                                                                                                          364
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 have specific access rights for policy purposes. Such access does not extend to beneficiaries'
 background.
@@ -18268,7 +18268,7 @@ also be respected and access granted.
          Example: Additional access rights for the beneficiaries of linked actions.
 
                                                                                                                                                                                          365
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 General > Annex 5 > Communication, dissemination and visibility
 
@@ -18326,7 +18326,7 @@ ANNEX 5 SPECIFIC RULES ON COMMUNICATION, DISSEMINATION AND
    arrangements to the granting authority for approval.]
 
                                                                                                                                                                                          366
-                                                                        EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                        EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 COMMUNICATION, DISSEMINATION AND VISIBILITY (-- ARTICLE 17) (RFCS, DEP)
 
@@ -18380,7 +18380,7 @@ A beneficiary that intends to disseminate its results must give at least 15 days
 beneficiaries (unless agreed otherwise), together with sufficient information on the results it will disseminate.
 
                                                                                                                                                                                      367
-                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Any other beneficiary may object within (unless agreed otherwise) 15 days of receiving notification, if it can
 show that its legitimate interests in relation to the results or background would be significantly harmed. In
@@ -18446,7 +18446,7 @@ with the FAIR principles and by taking all of the following actions:
                data), this must be justified in the DMP
 
                                                                                                                                                                                      368
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
   - provide information via therepository about any research output or any other tools and instruments
         needed to re-use or validate the data.
@@ -18496,7 +18496,7 @@ plan (-- in addition to the key elements that already need to be part of each pr
 Annex 1).
 
                                                                                                                                                                                          369
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             For more guidance and communication best practices, see Communicating about your EU-
     funded project and the HE Social Media Guide.
@@ -18557,7 +18557,7 @@ dissemination of the results (see below) and proportionate to the impact expecte
 action.
 
                                                                                                                                                                                          370
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 When deciding on dissemination, the beneficiaries must also consider the other beneficiaries'
 legitimate interests.
@@ -18621,7 +18621,7 @@ one independent expert external to the publisher or to the series scientific edi
 theses and habitations for professorial degrees are considered peer-reviewed, if they are
 
                                                                                                                                                                                          371
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 formally published through a publisher. Book chapters are NOT considered long-text formats
 but are treated similarly to articles.
@@ -18683,7 +18683,7 @@ and not in hybrid venues. Publication fees may, in particular, include peer revi
 including where the peer review service has been provided by an organisation different from
 
                                                                                                                                                                                           372
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 the one providing the publishing venue. Peer review fees for publications are eligible for
 reimbursement only for the first round of peer reviewers.
@@ -18746,7 +18746,7 @@ Trusted repositories can be grouped into three categories which may overlap:
                    service including funding, etc)
 
                                                                                                                                                                                          373
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
              - provide broad, equitable and ideally open access to content free at the point of
                    use, as appropriate, and respect applicable legal and ethical limitations. They
@@ -18810,7 +18810,7 @@ the repository) about any research output or any other tools and instruments nee
 validate the conclusions of the scientific publication. Research outputs, tools and instruments
 
                                                                                                                                                                                          374
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 may include data, software, algorithms, protocols, models, workflows, electronic notebooks
 and others. Information should include a detailed description of the research
@@ -18873,7 +18873,7 @@ data management plans (DMPs), if they form part of their research and to the ext
 possible.
 
                                                                                                                                                                                          375
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Best practice: Beneficiaries are encouraged to manage research outputs other than
 publications and research data also in line with the FAIR principles and to adequately describe
@@ -18936,7 +18936,7 @@ This does not entail that data must be made open, but rather that it is deposite
 metadata information is available and hence information about the data is findable. In
 
                                                                                                                                                                                          376
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 exceptional cases in which specific constraints apply (e.g. security rules), deposition can be
 delayed beyond the end of the project.
@@ -19001,7 +19001,7 @@ research output/tool/instrument, how to access it, any dependencies on commercia
 products, potential version/type, potential parameters, etc.
 
                                                                                                                                                                                          377
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Best practice: Beneficiaries are encouraged to provide open access to these research outputs,
 tools and instruments -- unless legitimate interests or constraints apply.
@@ -19062,7 +19062,7 @@ taken into account (for example through agreements with relevant confidentiality
 and unless they already provided the (open) access at the time of publication.
 
                                                                                                                                                                                          378
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             This provision is intended to be broadly used and may therefore already be activated generally
        in the General Annexes of the HE Work Programme for all calls under a given work programme
@@ -19123,7 +19123,7 @@ innovations. If exploitation is expected primarily in non-associated third count
 explaining how that exploitation is still in the EU interest.
 
                                                                                                                                                                                          379
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 This plan must be updated as required under the Grant Agreement (at least once before the
 end of the project), in alignment with the project's progress. Changes on the dissemination,
@@ -19136,7 +19136,7 @@ and on the project results through the Portal Continuous Reporting tool, which w
 accessible.
 
                                                                                                                                                                                          380
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 General > Annex 5 > Specific rules for carrying out the action
 
 ANNEX 5 SPECIFIC RULES FOR CARRYING OUT THE ACTION (all programmes)
@@ -19158,7 +19158,7 @@ for ESF actions (ESF), specific rules for information and promotion campaigns fo
 products (AGRIP)).
 
                                                                                                                                                                                          381
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Specific rules for the implementation in case of restrictions due to strategic
 assets, interests, autonomy or security of the EU and its Member States (HE, DEP,
@@ -19207,7 +19207,7 @@ includes but is not limited to cooperations that could negatively impact the pro
 exploitation of the results.
 
                                                                                                                                                                                          382
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Specific rules for the recruitment and working conditions for researchers (HE,
 RFCS)
@@ -19251,7 +19251,7 @@ applicants. It includes obligations for employers and funders.
       a Code of Conduct for the Recruitment of Researchers (OJ L 75/67 , 22.3.2005, p. 67).
 
                                                                                                                                                                                          383
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             This is a best effort obligation: The beneficiaries must be proactive and take specific steps
        to address conflicts between their policies and practices and the principles set out in the European
@@ -19295,7 +19295,7 @@ that relate to recruitment, working conditions and career development.
                 researcher's status)
 
                                                                                                                                                                                          384
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
           Value of mobility
           Access to career advice
@@ -19326,7 +19326,7 @@ relationship (e.g. award of a research fellowship).
 37 Available at http://ec.europa.eu/euraxess/jobs
 
                                                                                                                                                                                          385
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Specific rules for access to research infrastructure (HE)
 
@@ -19397,7 +19397,7 @@ Specific rules for access to research infrastructure (HE)
    61 See Article 2(1) of the Horizon Europe Framework Programme Regulation 2021/695.
 
                                                                                                                                                                                          386
-                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
                     - have not previously used the installation and
                     - are working in countries where no equivalent research infrastructure exist.
@@ -19450,7 +19450,7 @@ authentication and/or by authorization or by other means that allows for analysi
 of access provided.
 
                                                                                                                                                                                      387
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 1. Specific rules for access to research infrastructure activities (HE)
 
@@ -19499,7 +19499,7 @@ If they are declared as actual costs, they must be declared under the other budg
       access in Research Infrastructure actions.
 
                                                                                                                                                                                          388
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 the type of cost in question (e.g. costs for other goods and services must also fulfil the
 specific eligibility conditions for the cost category C.3 Other goods, works and services).
@@ -19561,7 +19561,7 @@ Only user groups that are allowed to disseminate the results they will generate 
 action may benefit from the access (-- unless the users are working for SMEs).
 
                                                                                                                                                                                          389
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 User groups in which all or most users work in non-associated third countries may ONLY
 have access for up to 20 % of the total number of units of access provided under the grant.
@@ -19625,7 +19625,7 @@ beneficiaries must ensure that the granting authority, the European Court of Aud
 and the European Anti-Fraud Office (OLAF) have the right to carry out checks, reviews, audits
 
                                                                                                                                                                                          390
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 and investigations on the users (see Article 25), and in particular to audit proper
 implementation of action tasks. If access is denied by the user, the costs will be rejected.
@@ -19682,7 +19682,7 @@ general eligibility conditions and the specific conditions for that budget categ
       access in Research Infrastructure actions.
 
                                                                                                                                                                                          391
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 If they are declared as actual costs, they must be declared under the other budget categories
 (see Article 6). They must fulfil the general eligibility conditions and the specific conditions for
@@ -19723,7 +19723,7 @@ The assessment reports must already be foreseen in the proposal (as deliverables
 application form) and be included in Annex 1 of the Grant Agreement.
 
                                                                                                                                                                                          392
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Specific rules for PCP and PPI procurements (HE)
 
@@ -19773,7 +19773,7 @@ They summarise the key requirements from General Annex H of the HE Work Programm
 the beneficiaries that are part of the buyers group (procurers).
 
                                                                                                                                                                                          393
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             Formally speaking, the Annex 5 provisions apply ONLY for calls that run as PCP/PPI type of
        action (i.e. where also the specific cost category in Article 6.2.D.5 applies).
@@ -19835,7 +19835,7 @@ The transparency requirements apply both before, during and after the end of the
 procurement. They aim to ensure that all potentially interested providers are informed well
 
                                                                                                                                                                                           394
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 in advance to be able to make an offer and to disseminate the results of the PCP/PPI
 procurement in line with the Horizon Europe policy on dissemination.
@@ -19894,7 +19894,7 @@ They must pay particular attention to:
        foundations, NGOs, research organisations, etc).
 
                                                                                                                                                                                          395
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - not to provide information in a discriminatory manner that may give some
           tenderers/providers an advantage over others
@@ -19957,7 +19957,7 @@ For PCP procurements, the beneficiaries must reserve the rights to:
           this happened. By obtaining the IPR ownership, the public procurers can ensure
 
                                                                                                                                                                                          396
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
           commercial exploitation of the results in line with the public interest. It will be for
           exceptional cases.
@@ -20021,7 +20021,7 @@ sourcing can be useful for the deployment of solutions in PPIs for a number of r
           levels and assurances in the supply of goods or services
 
                                                                                                                                                                                          397
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - security of supply: multiple sourcing removes the dependency on only one supplier to
           deliver all solutions and can guarantee that there is at all times security of supply of
@@ -20084,7 +20084,7 @@ clearances, and that all communications and deliverables are submitted and handl
 according to the applicable rules for handling classified information.
 
                                                                                                                                                                                          398
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 In addition, the security rules may impact the procurement procedures in terms of limiting
 the information that be disclosed (both in terms of IPR, deliverables of the procurement,
@@ -20137,7 +20137,7 @@ performance obligation is performed (by the providers and their subcontractors) 
 eligible countries or target countries set out in the call conditions
 
                                                                                                                                                                                          399
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
             For PCP, a more general minimum condition regarding place of performance is also set out
        in the General Annex H of the HE Work Programme, i.e. That the majority (i.e. at least 50%) of
@@ -20202,7 +20202,7 @@ specified in those agreements (-- except for calls that are restricted due to st
 interests, autonomy or security reasons, provided that the restriction also falls under a
 
                                                                                                                                                                                          400
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 specific exemption in those agreements, e.g. exemptions for public security and public
 health).
@@ -20229,7 +20229,7 @@ public health).
        States.
 
                                                                                                                                                                                          401
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Specific rules for Co-funded Partnerships (HE)
 
@@ -20276,7 +20276,7 @@ Specific rules for Co-funded Partnerships (HE)
                                             who must make a report.
 
                                                                                                                                                                                          402
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
    Where the financial support is implemented through implementing partners, the beneficiaries must:
         - ensure that the partners comply with the same rules, standards and procedures for implementing the
@@ -20330,7 +20330,7 @@ other departments of the beneficiary). In this case, the consortium will be aske
 preparation to:
 
                                                                                                                                                                                          403
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
      - -propose a clear list of beneficiaries (or which department of a beneficiary, where
            applicable) that will have the responsibility of drafting call texts, and managing the
@@ -20394,7 +20394,7 @@ for Horizon Europe proposals. Depending on the type of action, General Annex D o
 Work Programme should be applied.
 
                                                                                                                                                                                          404
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 5. Two-step selection procedure (HE)
 
@@ -20407,13 +20407,13 @@ for:
 
      and that in Step 2:
 
-           ­ proposals must be evaluated with the assistance of at least three independent
+           â€“ proposals must be evaluated with the assistance of at least three independent
                  experts
 
-           ­ proposals must be ranked according to the evaluation results and the selection
+           â€“ proposals must be ranked according to the evaluation results and the selection
                  must be made on the basis of this ranking
 
-           ­ the selection procedure must be followed by an independent expert observer, who
+           â€“ the selection procedure must be followed by an independent expert observer, who
                  must make a report.
 
 Only entities/consortia that are eligible for funding under BOTH Horizon Europe rules and
@@ -20456,7 +20456,7 @@ of the periodic report (see Article 21.2).
    to final recipients (HE)
 
                                                                                                                                                                                           405
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 The implementation of the transnational projects by final recipients will follow in principle the
 rules of the cascade grant agreements they sign with the beneficiaries (e.g. usually national
@@ -20483,7 +20483,7 @@ recipients, and in particular to audit the payments received. If access is denie
 recipient, the costs will be rejected.
 
                                                                                                                                                                                          406
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Specific rules for ERC Grants (HE)
 
@@ -20527,7 +20527,7 @@ Specific rules for ERC Grants (HE)
                        practices
 
                                                                                                                                                                                          407
-                                                                 EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                 EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
           - the obligation of the principal investigator to inform the beneficiary immediately of any
                 events or circumstances likely to affect the Grant Agreement, such as:
@@ -20587,7 +20587,7 @@ Specific rules for ERC Grants (HE)
                 to the principal investigator
 
                                                                                                                                                                              408
-                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                         EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
               - periodic reporting, especially providing timely and clear financial information (for actual
                     costs)
@@ -20658,7 +20658,7 @@ For ERC Proof of Concept Grants, the specific rules on reporting (scientific and
 special conditions for the principal investigator and their team do not apply.]
 
                                                                                                                                                                                       409
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 1. Specific rules for ERC Grants (HE)
 
@@ -20710,7 +20710,7 @@ The scientific reporting is done separately from the periodic reporting (i.e. in
 financial reports which are needed to receive interim and final payments).
 
                                                                                                                                                                                          410
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 Normally, the two types of reports alternate between them. At the end of the action, they are
 submitted together in a single periodic report, in order to receive the final payment.
@@ -20730,15 +20730,15 @@ The scientific reports must be submitted through the Portal (Scientific Reportin
 
 These scientific reports include:
 
-     ­ information about the scientific progress of the work
+     â€“ information about the scientific progress of the work
 
-     ­ the achievements and results of the action
+     â€“ the achievements and results of the action
 
-     ­ information on whether and how open access has been provided to the results
+     â€“ information on whether and how open access has been provided to the results
 
-     ­ information on how the results have been disseminated
+     â€“ information on how the results have been disseminated
 
-     ­ a summary of the achievements of the action, for publication by the granting
+     â€“ a summary of the achievements of the action, for publication by the granting
           authority.
 
 Financial reports (periodic reports):
@@ -20747,19 +20747,19 @@ The financial reports are available directly through the Portal (Periodic Report
 
 These financial reports include:
 
-     ­ an overview of the action implementation indicating in particular any significant
+     â€“ an overview of the action implementation indicating in particular any significant
           deviation in relation to the DoA Annex 1
 
-     ­ a narrative containing information on the eligible costs, including an explanation on
+     â€“ a narrative containing information on the eligible costs, including an explanation on
           the use of resources (or detailed cost reporting table, if required)
 
-     ­ an individual financial statement
+     â€“ an individual financial statement
 
-     ­ a consolidated financial statement, created automatically by the IT system (on the
+     â€“ a consolidated financial statement, created automatically by the IT system (on the
           basis of all financial statements submitted by the beneficiaries and affiliated entities
           for the reporting period), which counts as the request of payment
 
-     ­ the certificates on the financial statements (CFS) (when required by the Grant
+     â€“ the certificates on the financial statements (CFS) (when required by the Grant
           Agreement; see Article 24.2 and Data Sheet, Point 4.3).
 
 3. Host and engage the PI (HE)
@@ -20775,7 +20775,7 @@ Normally the PI will be employed by the host institution, but there may be cases
 PI's employer is a third party who makes the PI available to work for the host institution,
 
                                                                                                                                                                                           411
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 where the PI is self-employed, or where the PI has a particular status in the HI (e.g.
 `emeritus').
@@ -20840,7 +20840,7 @@ content:
                 affect the Grant Agreement
 
                                                                                                                                                                                          412
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
           Ensure the visibility of EU funding
 
@@ -20905,7 +20905,7 @@ The calculation should be done as follows:
           employment, maternity leave, sick leave...).
 
                                                                                                                                                                                          413
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
           The total work of the PI will be determined by adding up all their days of remunerated
           work, including under contracts with entities other than the host institution.
@@ -20967,7 +20967,7 @@ Portability transfers are done directly in the Portal Amendment tool as in/out a
 39; new for 2021-2027).
 
                                                                                                                                                                                           414
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 The procedure is therefore in principle the one for consortium-initiated partner terminations
 (see Article 32).
@@ -21030,7 +21030,7 @@ the project. If it does so, it may declare the costs of this purchase (and any o
 costs, i.e. dismantling, transfer and installation), if they fulfil the eligibility conditions set out
 
                                                                                                                                                                                          415
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 in Article 6. In particular, the purchase price should not be higher than the net accounting
 value of the equipment at the former host institution (i.e. initial value of the asset minus
@@ -21094,13 +21094,13 @@ Costs for `teaching buy-outs' -- The host institution must support the PI and pr
 administrative assistance. However, if the host institution hires substitutes to perform some
 
                                                                                                                                                                                          416
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 of the PI's duties that are not linked to the ERC grant (e.g. teaching), these costs are NOT
 eligible.
 
                                                                                                                                                                                          417
-                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0­ 01.05.2024
+                                                                             EU Grants: AGA -- Annotated Grant Agreement: V1.0â€“ 01.05.2024
 
 ISSUES APPLICABLE TO PARTICULAR COUNTRIES
 
