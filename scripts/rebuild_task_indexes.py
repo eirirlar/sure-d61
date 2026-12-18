@@ -131,8 +131,11 @@ def main(argv: list[str] | None = None) -> int:
         return 1
 
     tasks_idx, arch_idx = regenerate()
-    TASKS_INDEX.write_text(tasks_idx, encoding="utf-8")
-    ARCHIVE_INDEX.write_text(arch_idx, encoding="utf-8")
+    # LF on every platform: the repo stores text with LF (.gitattributes), and the
+    # default text mode would write CRLF on Windows.
+    for path, text in ((TASKS_INDEX, tasks_idx), (ARCHIVE_INDEX, arch_idx)):
+        with open(path, "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(text)
     print(f"Wrote {TASKS_INDEX.name} and {ARCHIVE_INDEX.name}.", file=sys.stderr)
     return 0
 

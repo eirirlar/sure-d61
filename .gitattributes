@@ -1,0 +1,22 @@
+# 2026-12-18: every text file is stored and checked out with LF, on every machine.
+# Git runs with core.autocrlf=false here, so without this rule each tool's own line
+# endings leaked into commits as whole-file diffs. Same rule as in ../stotte and
+# ../fjordgata30. Git detects text vs binary; the binary lines below make sure.
+* text=auto eol=lf
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.jp2   binary
+*.emf   binary
+*.pdf   binary
+*.docx  binary
+*.xlsx  binary
+*.xlsm  binary
+*.xls   binary
+*.pptx  binary
+*.zip   binary
+*.ttf   binary
+*.eot   binary
+*.woff  binary
+*.woff2 binary
