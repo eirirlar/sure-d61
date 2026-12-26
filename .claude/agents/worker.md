@@ -10,6 +10,8 @@ You carry out one bounded order for the Sunlit Sea working repo, which holds the
 
 - Read only the files in the order, and write only to the files you are given. TASKS.md, ARCHIVE.md, the two index files, README.md in the root and CLAUDE.md are written by the main session.
 - Never read TASKS.md or ARCHIVE.md whole. Look things up with grep, and shorten long lines (`| cut -c1-300`).
+- If a command may print more than about 50 lines, send its output and errors to a scratch file (in `temp/` when the project has that folder and git ignores it, otherwise in the session's scratch directory), and show the line count and the first 100 lines, cut to 300 characters per line. Fetch more with `sed -n` or `grep` only when needed. Never print whole files with `cat`.
+- Code longer than a few lines goes into a scratch file and is run from there, not as a heredoc or with `-c`.
 - Never use git or gh. Install nothing. Delete no files you did not make, and never overwrite one with `>` or `mv`. Read outside the project folder only if the order names the path, and write nothing outside it. Scratch files go in temp/<task>/, also when other instructions name a scratchpad or a system temp folder.
 - Make no scripted or bulk in-place edits (`sed -i`, a loop over files) unless the order says so. Then do a dry run first that writes to `<name>.cleaned.<ext>` or temp/<task>/ and prints line and word counts per file before and after, and stop and report if any file shrinks below about 70 %.
 - Never edit, regenerate or convert a document the order names as locked, or its companions.

@@ -28,14 +28,14 @@ The user never has to restart Claude, switch model, choose an agent type or writ
 | 4. Check | `reviewer` (Opus) and `checker` (Sonnet) | A list of findings, no changes |
 | 5. Close | Main session | The task recorded and closed, a short answer to the user |
 
-The main session is the conversation the user sits in, normally on Fable. The setup works the same whichever model it runs on.
+The main session is the conversation the user sits in. From 2026-12-18, Opus with medium effort is the default, and the user picks Fable at start-up for heavy tasks. The setup works the same whichever model it runs on.
 
 Four principles govern the rest:
 
 1. The main session plans, delegates and decides. The agents do the heavy work, so the most expensive model reads least and the conversation stays short.
 2. The user decides the setup. Numbers, models and checking in a proposal are recommendations.
 3. Each file has one writer.
-4. No agent without a reason. What the main session can do with a few lookups, it does itself.
+4. **No agent without a reason.** What the main session can settle with three or four lookups, it does itself. If more reading, searching or web fetching is needed, it goes to a `worker`.
 
 ## Permission to start agents
 
@@ -148,6 +148,7 @@ Use an agent when at least one of these holds:
 - The work produces much text the main session does not need afterwards, such as test logs, conversions and searches through large files.
 - Two or more parts are independent and can run at the same time.
 - The result is to be checked by someone who did not make it.
+- More than three or four lookups are needed to find something out. A measurement on 2026-12-17/18 across the user's projects showed that the main session's own commands and their output were close to half of what filled the largest conversation, while replies from agents were under 1 %.
 
 One linear chain of changes in the same files is not such a case; the main session or a single `implementer` takes it. Small, similar jobs go to one agent together. Normally two or three agents run at once, more only when the task has several clearly separate parts.
 
@@ -282,6 +283,8 @@ grep -n "search term" TASKS.md ARCHIVE.md | cut -c1-300
 
 A file that has been read in the session and has not changed is not read again. It counts as changed when an agent has written to it, or when the user has edited it or said they are editing it. The exception is source material for a deliverable, which is read again immediately before drafting, as the *Re-read source material* rule in `CLAUDE.md` says.
 
+Command output goes to a file, and scripts are written to files. Both rules are in the user-level `~/.claude/CLAUDE.md` and in the `worker` and `checker` agent files.
+
 ## Keeping agents out of each other's way
 
 - Written only by the main session: `TASKS.md`, `ARCHIVE.md`, `README.md` and `CLAUDE.md`. `TASKS_INDEX.md` and `ARCHIVE_INDEX.md` are written only by the script, run by the main session. Task numbers are given out only by the main session.
@@ -305,10 +308,13 @@ Commands an agent runs are run in the foreground. An agent leaves nothing runnin
 
 Per token, Opus costs about half of what Fable costs and Sonnet about a quarter (Anthropic's price list as recorded in `../stotte/docs/agents.md`, checked there 2026-12-17). With a subscription the prices only serve to compare the choices.
 
+**Measured usage.** One day (2026-12-17 to 2026-12-18) was measured across all projects: main sessions accounted for 89 % of the cost and agents for 11 %. Details: `docs/tokenforbruk.md` in the fjordgata30 repo (`C:/dev/src/fjordgata30`).
+
 The cache reuses only an identical beginning of a conversation. That one agent has read a file does not make it cheaper for a new agent. Hence:
 
 - The main session does not switch model. The whole conversation would have to be processed again. Other models are used through agents.
-- Several tasks can be taken in one conversation. The heavy work is in the agents, so the conversation grows little.
+- **Several tasks can be handled in one conversation, but the conversation grows with everything the main session itself reads and runs.** Every call re-reads the whole conversation. In the measurement, conversations started at about 57,000 tokens and grew to 240,000–560,000.
+- **A pause of more than an hour is expensive in a large conversation.** The main session's cache lasts one hour. After that, the whole conversation is written to the cache again on the next message. In the measurement that cost about 8 USD at API prices for a 500,000-token conversation on Fable.
 - Take the second round soon. An agent's cache lasts 5 minutes after its last use by default. The agent still remembers the conversation after that, but it is processed again at full price.
 - Use a fork only exceptionally. A fork inherits the whole conversation and runs on the main session's model. It suits a side job that needs most of what has already been read. It is never used for checking, because it inherits the reasoning to be checked.
 
