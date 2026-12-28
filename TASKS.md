@@ -2035,3 +2035,92 @@ Backups and the one-off script under `temp/t174/` deleted.
 **Actual effort:** about 4 minutes (wall-clock), against 13 estimated. The clock ran from the start of the round, 5m 27s in all, which includes the inbox clean-up done before the task was filed.
 
 **Agents:** 1 checker. Material findings: none. Rounds: 1. No worktrees left.
+
+---
+
+### T175 `[x]` [FUND] Telemark Utviklingsfond — revise the Skien havn application to show local development and jobs in Telemark under the Prosolar licence model
+
+**Filed 2026-12-26** on the user's instruction ("Lag task på å revidere søknaden, revider den på samme måte som originalen ble skrevet, med flere agenter, iterasjoner osv.").
+
+**Goal.** A revised application text for Telemark Utviklingsfond (Skien havn, 350 kWp, applicant Prosolar AS) that shows that the product is developed further in Telemark, and how Sunlit Sea's licence to Prosolar for installation, operation and maintenance creates lasting jobs in Telemark.
+
+**Background.** The draft from T172 (the application to Telemark Utviklingsfond for Skien havn) has no job figures, does not mention the licence model, and says nothing about development taking place in Telemark. Of the project cost of 4 945 000 kr, about 1.3 million kr is local work in the draft; floats and panels (2 240 000 kr) are imported. The plant alone therefore employs few people, and the case has to rest on what the pilot releases. The fund's strategy (`funding/background/2026-04-30_tuf_strategi_soknadsbehandling.md`) gives priority to «Sysselsettingseffekt for Telemark» and «Utløsende effekt» (lines 47–55), to value chains where Telemark has strengths in technology, industry and industry-related services (line 59), and to all parts of Telemark, with weak municipalities first (lines 33 and 37). It does not pay wages for creating positions (line 139) and wants to avoid distorting competition (lines 47–55). Prosolar's own 2025 application (2025-0039) gave job figures: 3 to 4 full-time in sales and engineering and 6 to 8 in construction, operation and maintenance (`gammel_tuf_soknad_2025_0039.md` line 68).
+
+**Decided with the user (2026-12-26).**
+
+- Sunlit Sea licenses its product to Prosolar for installation and for operation and maintenance. The fund is said to accept this model; the statement was oral and is not stored in the repo. The application states the model plainly and does not argue that it is acceptable.
+- Operation and maintenance expands to nearby parts of Norway from a base in Grenland.
+- The application must show the local development and how it creates jobs in Telemark.
+
+Calls made by the main session when filing, for the user to overrule: the application makes no claim of exclusivity for Prosolar (the competition criterion, and the second electrical contractor planned for Gunneklevfjorden); job figures are estimates with their derivation in the solution, for Prosolar to correct when it approves the text; no commitment is written on behalf of a named third party unless a stored source carries it; the budget, the amount applied for and the financing stay as in T172, and SuRE and Enova stay out.
+
+**Read.**
+
+- `funding/deliverables/2026-12-14_tuf_soknad_skien_havn.md` — the text to revise, one heading per field in Regionalforvaltning.
+- `funding/background/2026-04-30_tuf_strategi_soknadsbehandling.md` — the fund's criteria.
+- `funding/background/2026-08-21_vollsfjorden_solkraftanlegg/gammel_tuf_soknad_2025_0039.md` — the field structure and Prosolar's 2025 job figures.
+- `docs/project_facts.md` — Prosolar, Skien havn, Gunneklevfjorden, Herøya, the fund (lines 60–65 and 98–106).
+- T172 in `TASKS.md` — the decisions of 14 December that still stand.
+
+**Steps.**
+
+1. The main session records the licence model in `docs/project_facts.md`.
+2. The application is revised in place, field by field, and the job figures are derived.
+3. Verification.
+4. Checking, corrections, and a second round on the corrections.
+5. Close.
+
+**Division of work.** One Opus agent revises the application and writes the solution text (`temp/T175/solution.md`). No Sonnet agent is needed for extraction; the sources are few and named. The main session writes `TASKS.md` and `docs/project_facts.md`.
+
+**Checking.** Level 3, as for the original (T172 used a case officer, a board member, genre and language, and a fact check, in two rounds). Two Opus agents: one as case officer at the fund, scoring against the strategy, and one as a member of the fund's board, which makes the decision and weighs jobs and the spread across Telemark. Two Sonnet agents: one checks figures and statements against the budget, the sources, the strategy and `docs/project_facts.md`; one checks genre, the form of each field, translated terms and number format. The second round goes to the same agents and covers the corrections only.
+
+**Stop and ask.** No conversion to PDF or docx; the PDF from 14 December is not regenerated. No change to amounts. Nothing in the locked D8.4 or its companions is touched.
+
+**Verification.**
+
+1. The cost plan and the financing plan are unchanged from the T172 version: 4 945 000 kr, 1 730 000 kr and 3 215 000 kr.
+2. Every job figure in the application has its derivation in the solution text.
+3. The `check-deliverable` skill on the revised file.
+
+**Done when** the application names the licence model, the development work at Skien havn, and job figures by stage (Skien havn, Gunneklevfjorden, operation from the base in Grenland); the verification is green; and the material findings from the checking are corrected or rejected with a reason.
+
+**Estimated effort:** 34 minutes.
+
+**Depends on / delivers to.** Delivers to T172 (the application to Telemark Utviklingsfond for Skien havn), which stays `[~]` until Prosolar has approved and submitted the text.
+
+**Files affected.** `funding/deliverables/2026-12-14_tuf_soknad_skien_havn.md`, `docs/project_facts.md`, `TASKS.md`.
+
+**Solution (2026-12-26).** The application in `funding/deliverables/2026-12-14_tuf_soknad_skien_havn.md` is revised in place, 1 832 words against 1 391. The cost plan and financing plan are byte-identical with the version of 14 December (checked with `diff` after each round). The PDF beside it was regenerated on 2026-12-28 on Eirik's order, with the settings of 14 December (pandoc and xelatex, Segoe UI, 10 pt, 2 cm margins, no Sunlit Sea profile since the applicant is Prosolar): 5 pages, against 4 before. The licence model is recorded in `docs/project_facts.md` (Prosolar).
+
+What the text now says:
+
+- The licence: Sunlit Sea develops the float technology and sells floats and engineering; Prosolar installs, operates and maintains the plants on licence, employs the fitters and operating technicians and has the income from that work. Nothing on fee, exclusivity or territory.
+- Local development: Skien havn is the first plant with CONNECT; Prosolar supervises, takes part in the winter inspection and feeds back the assembly experience; Sunlit Sea's engineer works from Grenland and trains Prosolar's employees; the product and the assembly method are improved before the next plant.
+- Jobs by stage, as Prosolar's own estimate: about 1 man-year building Skien havn and 0.25 in the first year of operation; 4–5 man-years building Gunneklevfjorden in 2028; 6–8 lasting man-years in Telemark in 2032.
+- Operation and maintenance expands from a base in Grenland to nearby parts of the country, so that services are sold out of the county.
+- The job figures replace those in application 2025-0039, which rested on global distribution and sales with the earlier supplier.
+
+Derivation of the job figures (not in the application): 1.5 million kr of local work, equipment and vessels included, per man-year (an assumption with no stored source). Skien havn: 1 265 000 kr in the two budget rows for mooring and electrical work (25.6 %), about 1.72 million kr with estimated assembly and laying of wavebreakers, which gives 1.15 man-years; 56 estimated days of operation and inspection give 0.25. Gunneklevfjorden: the same share of 25–30 million kr is about 7 million kr, 4.3–5.1 man-years; a bottom-up count from the unit costs in the financial plan of 22 November gives 4.7. 2032: one new plant of that size each year from 2028 gives five plants in operation: about 4 in building, 1–2 operating technicians and 1–2 in project development and sales. With a plant every second year the figure is about 4.
+
+Checking, two rounds. Round one: case officer and board member (Opus), figures and facts, genre and language (Sonnet). Round two: the case officer and both checkers on the corrections. Taken in: the licence was stated five times and Effekter was too long; who employs whom; the 2025 figures; Prosolar's earlier solar installations (from the 2025 application); the roles at Gunneklevfjorden; cost per watt (about 14 kr against 8–9 kr); the reason for the equity; that the two years of the permit count the time the plant is in place; "bedrifter i Telemark" in sub-goal 4; a presentation of the results to the municipalities behind the fund; one set of job categories; årsverk throughout. Rejected: removing the SUREWAVE sentence (it stood in the version of 14 December, and the T172 decision removed SuRE); moving Gunneklevfjorden to 2029 (2028 is Eirik's correction of 2026-11-22); removing the 8 TWh sentence and the first sentence of Effekter. Settled by the main session after round two: the clause on the fund's 2025 signal was taken out again, because it reminds the fund of a pilot phase that was never run; the wave test in Oslofjorden and the sentence that the project owner covers overruns were put back from the version of 14 December; the summary now names Gunneklevfjorden as the next plant with its size.
+
+Open, for Eirik and Prosolar (carried to T172, the application to Telemark Utviklingsfond for Skien havn):
+
+1. The permit from Kystverket covers 9 and then 54 floats, 1 890 m² in two phases, with the earlier float type and without wavebreakers. Whether it covers the present 350 kWp plant has to be asked of Kystverket and Skien kommune.
+2. The financial plan of 22 November (line 168) has the SuRE extension covering 135 000 EUR of marine works and grid connection that are part of the Skien havn plant cost. If both grants are given, the same cost may be supported twice and public support may pass 35 %.
+3. Orders are placed in the first quarter of 2027 by the time plan. The stored strategy has no rule on starting before the decision; the fund's other guidance is not stored.
+4. Whether the licence is exclusive. The application is silent. Both reviewers wanted it stated that it is not, which would also answer the competition criterion.
+5. Facts only Prosolar has: the source of the equity, employees and turnover today, named customers or sites after Gunneklevfjorden, the marine contractor, support letters from the municipality or the business bodies the strategy names, and what secures delivery from the supplier.
+6. The plans written on Prosolar's behalf: apprentices, tenders from other local firms, the presentation to the municipalities, and that analysis, product improvement and training are outside the project cost.
+
+**Actual effort:** 14m 50s (wall-clock), against 34 estimated, from the filing of the task to the final check. The lookup and the brainstorm before the task was filed are not included.
+
+**Agents:** 1 implementer, 2 reviewers, 2 checkers, and 1 worker for the lookup before filing. Material findings: 23 in round one (16 taken in wholly or partly, 2 rejected, 5 left for facts from the applicant) and 1 in round two, taken in. Rounds: 2. No worktrees left.
+
+**Corrections after reading (2026-12-28).** Three comments from Eirik on the PDF, taken in by the main session without a new checking round:
+
+- The expansion at Skien havn to about 1 MWp if the pilot goes well is named in Prosjektbeskrivelse, sub-goal 3, activity 6, Resultat, Effekter and Tidsplan, and is recorded in `docs/project_facts.md`. The job estimate for it, one to two man-years in building, scales the 1.15 man-years of the 350 kWp plant with the added 650 kWp (2.1) and takes a lower bound for economies of scale.
+- The field "Mottatt offentlig støtte tidligere" now answers its own question and ties the request for de minimis support to it: no earlier public support, so no earlier de minimis support to be counted together with the fund's.
+- Grid relief from a plant behind the meter that is sized to the offtaker's consumption, as against one that feeds straight into the grid, is set out in Bakgrunn and named in Kort beskrivelse, Prosjektbeskrivelse and Effekter.
+
+The text is now 1 981 words. A plant of about 1 MWp would produce close to the whole annual consumption of Aaltvedt Betong (350 kWp gives about 30 %); the expansion is therefore to be assessed together with a battery (Eirik 2026-12-28), and Prosjektbeskrivelse says so. The PDF was regenerated after these corrections on 2026-12-28 (5 pages), and a docx was made with plain pandoc on Eirik's order the same day.
