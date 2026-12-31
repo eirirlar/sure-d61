@@ -69,26 +69,47 @@ def build(input_md: Path, output_pdf: Path) -> None:
     mermaid_filter = shutil.which("mermaid-filter.cmd") or shutil.which("mermaid-filter")
     # TOC on by default; a YAML frontmatter line `toc: false` skips it.
     include_toc = True
+    # Language: English by default; a YAML frontmatter line such as `lang: nb`
+    # sets the language of the contents heading, figure labels and hyphenation.
+    lang = "en"
+    # Page orientation: a frontmatter line `landscape: true` turns the pages,
+    # for documents that are mostly wide tables.
+    landscape = False
+    # Contents page: heading levels shown; a frontmatter line `toc-depth: 3`
+    # also lists the `###` headings.
+    toc_depth = "2"
     try:
         head = input_md.read_text(encoding="utf-8").splitlines()
         if head and head[0].strip() == "---":
             for line in head[1:50]:
-                if line.strip() == "---":
+                stripped = line.strip()
+                if stripped == "---":
                     break
-                if line.strip().lower().startswith("toc:") and "false" in line.lower():
+                if stripped.lower().startswith("toc:") and "false" in stripped.lower():
                     include_toc = False
-                    break
+                if stripped.lower().startswith("landscape:") and "true" in stripped.lower():
+                    landscape = True
+                if stripped.lower().startswith("toc-depth:"):
+                    depth = stripped.split(":", 1)[1].strip()
+                    if depth in ("1", "2", "3", "4"):
+                        toc_depth = depth
+                if stripped.lower().startswith("lang:"):
+                    value = stripped.split(":", 1)[1].strip().strip("\"'")
+                    if value.replace("-", "").isalnum():
+                        lang = value
     except (OSError, UnicodeDecodeError):
         pass
     try:
         cmd = ["pandoc", str(input_md),
                "--pdf-engine=xelatex",
                f"--resource-path={input_md.parent}",
-               "-V", "lang=en",
+               "-V", f"lang={lang}",
                "-V", "documentclass=article",
                "--number-sections=false"]
+        if landscape:
+            cmd += ["-V", "classoption=landscape"]
         if include_toc:
-            cmd += ["--toc", "--toc-depth=2"]
+            cmd += ["--toc", f"--toc-depth={toc_depth}"]
         if mermaid_filter:
             cmd += ["-F", mermaid_filter]
         if prelude:

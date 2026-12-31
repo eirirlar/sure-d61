@@ -1,0 +1,10 @@
+{
+  "om": "Tilpasninger av løpende tekst i prosjektregnskapet for ENOVA2 fra ../stotte, brukt av scripts/build_enova2_revisorpakke.py før PDF-en lages. Tall og tabeller kan ikke endres her; de rettes i ../stotte. Hver tilpasning har feltene finn (teksten slik den står i regnskapet), erstatt (teksten slik den skal stå) og grunn.",
+  "tilpasninger": [
+    {
+      "finn": "Aktivitetene går over i hverandre, og timelistene skiller ikke mellom dem, så fordelingen av timene mellom aktivitet H og aktivitet A er et anslag.\n\n",
+      "erstatt": "",
+      "grunn": "Eirik 31.12.2026: setningen tas ut av regnskapet. Ingen regel hos Enova krever den der. Sluttrapporten (kapittel 3.2) sier at fordelingen mellom aktivitetene er et anslag."
+    }
+  ]
+}

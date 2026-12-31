@@ -8,6 +8,8 @@ Persistent helper scripts live in `scripts/` at the repo root — never scattere
 - [`md_to_letter.py`](#md_to_letterpy) — Markdown → DOCX/PDF on the Sunlit Sea letterhead
 - [`md_to_slides.py`](#md_to_slidespy) — Markdown → PDF slide deck in the Sunlit Sea visual profile
 - [`md_to_sunlit_report.py`](#md_to_sunlit_reportpy) — Markdown → PDF long-form report in the Sunlit Sea visual profile
+- [`build_enova2_aktivitetsliste.py`, `check_enova2_aktivitetslister.py`](#build_enova2_aktivitetslistepy-and-check_enova2_aktivitetslisterpy) — build and check the ENOVA2 hours list that `../stotte` imports
+- [`build_enova2_revisorpakke.py`](#build_enova2_revisorpakkepy) — assemble the ENOVA2 auditor package (cover, accounts, final report, basis documents) into one folder
 - [`md_to_surewave_docx.py`](#md_to_surewave_docxpy) — Markdown → SUREWAVE consortium branded DOCX (cover + body)
 - [`md_to_surewave_docx_from_delivered.py`](#md_to_surewave_docx_from_deliveredpy) — Markdown → SUREWAVE DOCX built on a copy of an accepted deliverable (default D7.4 v2.0)
 - [`md_to_template_pptx.py`](#md_to_template_pptxpy) — Markdown slides → pptx filled into a copy of a reference deck (keeps its layouts and footer)
@@ -135,6 +137,43 @@ Markdown conventions for the report:
 - Bulleted lists (`- item`) and bold-run-in paragraphs (`**label.** explanation…`) both render cleanly.
 - Raw LaTeX blocks (`\begin{tabular}{...}`) pass through.
 - Pandoc's TOC is enabled; the TOC title ("Contents") picks up Sunlit Sea styling automatically.
+
+Three optional lines in the YAML frontmatter change the output (added 2026-12-30 for the ENOVA2 final report and auditor package):
+
+- `toc: false` leaves out the contents page.
+- `lang: nb` (or another language code) sets the language of the contents heading ("Innhold"), the figure labels ("Figur") and the hyphenation. The default is English.
+- `landscape: true` turns the pages, for documents that are mostly wide tables.
+- `toc-depth: 3` also lists the `###` headings on the contents page. The default is 2.
+
+## `build_enova2_revisorpakke.py`
+
+Assembles the auditor package for ENOVA2 (Storavatnet FPV Utredning, Enova 25/30755) as a folder of separately numbered files, the way `../fjordgata30` delivers to the auditor: the cover document, the project accounts as PDF and spreadsheet, the final report, Enova's document on agreed-upon procedures, the signed grant letter, the extension, and the request about costs before the start.
+
+```bash
+python scripts/build_enova2_revisorpakke.py [--stotte ../stotte] [--out temp/enova2_revisorpakke]
+```
+
+- Reads from `../stotte` and never writes there: `out/sunlit_sea/reports/ENOVA2/enova2_prosjektregnskap.md` and `.xlsx`, `background/laws/funders/enova/kontrollhandlinger_v3.pdf`, and the originals in `legacy/sunlitsea/enova2/`.
+- Reads from this repo: `funding/deliverables/2026-12-30_enova2_revisorpakke.md` (cover), `2026-12-30_enova2_sluttrapport.md` and `2026-11-27_enova2_anmodning_kostnader_for_oppstart.md`.
+- Writes only into the output folder. PDFs are made with `md_to_sunlit_report.py`; the accounts are set in landscape with a smaller type size because they are mostly wide tables. The spreadsheet and the original PDFs are copied unchanged.
+- Wording of the running text in the accounts is adjusted here, not in `../stotte`: `stotte/tilpasning/enova2_prosjektregnskap.json` lists replacements (`finn`, `erstatt`, `grunn`), applied before the PDF is made. A replacement that touches a table row is refused, so no figure can be changed; one that no longer finds its text is reported. See `docs/rules/stotte-samarbeid.md`.
+- ENOVA2 was delivered and locked on 2026-12-31 (`TASKS.md`, "Locked documents"). The package as delivered is in `funding/deliverables/2026-12-31_enova2_levert/revisorpakke/`, and the script is not run again for ENOVA2 while the lock stands. It is kept as the pattern for the next package.
+- Document 4 (the bank proof, `enova2_kontoutskrift_betalinger.pdf`, made in `../stotte`) is copied unchanged when it exists. Document 10 (the application of 14.10.2025 and the change notice, from Enova's portal) is not in either repo. The script reports each as missing until the file is there; a file named `10_soknad_og_endringsmelding.pdf` placed in the output folder is kept between builds.
+
+## `build_enova2_aktivitetsliste.py` and `check_enova2_aktivitetslister.py`
+
+Build and check the hours list that `../stotte` imports for the ENOVA2 project accounts (`stotte/aktivitet/enova2_timer.csv`).
+
+```bash
+python scripts/build_enova2_aktivitetsliste.py ../stotte/docs/enova2_hours_person_month.csv stotte/aktivitet/enova2_timer.csv
+python scripts/check_enova2_aktivitetslister.py stotte/aktivitet/enova2_timer.csv stotte/aktivitet/enova2_bilag.csv \
+    ../stotte/docs/enova2_hours_person_month.csv ../stotte/docs/plan_sunlit_sea_enova2.md
+```
+
+- The builder reads the hours per person and month from `../stotte` and writes one row per person, month and activity letter. The texts say what the team did in the period; the timesheets carry no comments.
+- `NOKKEL` at the top of the builder divides each person-month between the activities (70 % on H, analysis of operating data and grid modelling; 30 % on A, adaptation of the solution and the module; the owner's estimate of 2026-12-31, rounded to half hours per person-month). It is an estimate, because the timesheets do not separate the tasks. A person can be given a division of their own there. Hours with a record of their own (`FASTE`, the 58 hours of maintenance at Skiftestjørna) are taken out before the key is applied, and `TOMME` lists the person-months left without text.
+- The check confirms that the hours per person and month equal `../stotte`'s list, that every row with text has a letter, and that the voucher list has the same vouchers as the plan. It prints the hours per letter and the rows without text, and ends with `OK` or `FEIL`.
+- Both read `../stotte` and write only the output file given. The voucher list (`enova2_bilag.csv`) is written by hand.
 
 ## `md_to_surewave_docx_from_delivered.py`
 

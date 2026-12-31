@@ -14,6 +14,10 @@ Blocked items are tagged **[BLOCKED — needs input from …]** with the specifi
 Documents listed here are delivered and frozen. Do not edit, regenerate, convert or "fix" them, and do not change their companions, until Eirik lifts the lock in writing. Other documents that disagree with a locked document are aligned to it, never the other way round.
 
 - D8.4, `surewave/deliverables/2026-09-28_surewave_d8.4_exploitation_pathways_business_plan.md` (version 0.1 of 24 November 2026, delivered). Locked by Eirik, 2026-11-24.
+- ENOVA2 final report (Storavatnet FPV Utredning, Enova 25/30755), delivered in Enova's portal on 31 December 2026. Locked by Eirik, 2026-12-31. The lock covers:
+  - the files as delivered, `funding/deliverables/2026-12-31_enova2_levert/` (`enova/`: the four files uploaded; `revisorpakke/`: the auditor package as it stood at delivery);
+  - the sources, `funding/deliverables/2026-12-30_enova2_sluttrapport.md` and `.pdf`, `2026-12-30_enova2_webskjema_sluttrapport.md` and `2026-12-30_enova2_revisorpakke.md`;
+  - their companions, `stotte/aktivitet/enova2_timer.csv`, `stotte/aktivitet/enova2_bilag.csv` and `stotte/tilpasning/enova2_prosjektregnskap.json`, and the scripts that build from them, `scripts/build_enova2_aktivitetsliste.py` and `scripts/build_enova2_revisorpakke.py`, which are not run again for ENOVA2.
 
 ## New items (unprocessed)
 
